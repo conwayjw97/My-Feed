@@ -1,0 +1,37 @@
+name: Update Daily Digest Feeds
+
+on:
+  schedule:
+    # Runs every day at 06:00 UTC and 18:00 UTC
+    - cron: "0 6,18 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-feeds:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Fetch RSS feeds
+        run: python scripts/fetch_feeds.py
+
+      - name: Commit updated feed data
+        run: |
+          if git diff --quiet data/; then
+            echo "No feed changes to commit."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/feeds.json data/feeds.js
+          git commit -m "chore: update daily art & finance feeds"
+          git push

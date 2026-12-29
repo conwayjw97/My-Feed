@@ -1,0 +1,406 @@
+#!/usr/bin/env python3
+"""
+Fetches free, non-paywalled Art & Financial RSS/Atom feeds using only the
+Python standard library, then writes normalized output to:
+  - data/feeds.json (for HTTP hosting / API consumption)
+  - data/feeds.js   (for direct file:// opening in browsers without a server)
+"""
+
+from __future__ import annotations
+
+import email.utils
+import html
+import json
+import os
+import re
+import ssl
+import sys
+import urllib.error
+import urllib.request
+import xml.etree.ElementTree as ET
+from datetime import datetime, timezone
+from pathlib import Path
+from typing import Any
+
+ROOT_DIR = Path(__file__).resolve().parent.parent
+DATA_DIR = ROOT_DIR / "data"
+JSON_PATH = DATA_DIR / "feeds.json"
+JS_PATH = DATA_DIR / "feeds.js"
+
+TIMEOUT_SECONDS = 15
+MAX_ITEMS_PER_FEED = 8
+USER_AGENT = (
+    "Mozilla/5.0 (compatible; DailyDigestRSS/1.0; "
+    "+https://github.com/example/daily-digest)"
+)
+
+FEEDS: list[dict[str, str]] = [
+    # Finance (free / non-paywalled)
+    {
+        "source": "BBC Business",
+        "category": "finance",
+        "url": "https://feeds.bbci.co.uk/news/business/rss.xml",
+    },
+    {
+        "source": "The Guardian Business",
+        "category": "finance",
+        "url": "https://www.theguardian.com/uk/business/rss",
+    },
+    {
+        "source": "CNBC",
+        "category": "finance",
+        "url": "https://www.cnbc.com/id/100003114/device/rss/rss.html",
+    },
+    {
+        "source": "NPR Business",
+        "category": "finance",
+        "url": "https://feeds.npr.org/1006/rss.xml",
+    },
+    # Art (free / non-paywalled)
+    {
+        "source": "Hyperallergic",
+        "category": "art",
+        "url": "https://hyperallergic.com/latest/rss/",
+    },
+    {
+        "source": "Colossal",
+        "category": "art",
+        "url": "https://www.thisiscolossal.com/feed/",
+    },
+    {
+        "source": "Artnet News",
+        "category": "art",
+        "url": "https://news.artnet.com/feed",
+    },
+    {
+        "source": "The Art Newspaper",
+        "category": "art",
+        "url": "https://www.theartnewspaper.com/rss.xml",
+    },
+    {
+        "source": "Smithsonian Arts",
+        "category": "art",
+        "url": "https://www.smithsonianmag.com/rss/arts-culture/",
+    },
+    # History & Archaeology
+    {
+        "source": "Smithsonian History",
+        "category": "history",
+        "url": "https://www.smithsonianmag.com/rss/history/",
+    },
+    {
+        "source": "Archaeology Magazine",
+        "category": "history",
+        "url": "https://archaeology.org/feed/",
+    },
+    {
+        "source": "World History Encyclopedia",
+        "category": "history",
+        "url": "https://www.worldhistory.org/rss/articles/",
+    },
+    # Anthropology
+    {
+        "source": "Sapiens",
+        "category": "anthropology",
+        "url": "https://www.sapiens.org/feed/",
+    },
+    {
+        "source": "ScienceDaily Anthropology",
+        "category": "anthropology",
+        "url": "https://www.sciencedaily.com/rss/fossils_ruins/anthropology.xml",
+    },
+    # Philosophy
+    {
+        "source": "Aeon",
+        "category": "philosophy",
+        "url": "https://aeon.co/feed.rss",
+    },
+    {
+        "source": "Daily Nous",
+        "category": "philosophy",
+        "url": "https://dailynous.com/feed/",
+    },
+    {
+        "source": "Blog of the APA",
+        "category": "philosophy",
+        "url": "https://blog.apaonline.org/feed/",
+    },
+    # Sociology
+    {
+        "source": "The Society Pages",
+        "category": "sociology",
+        "url": "https://thesocietypages.org/feed/",
+    },
+    # Computer Science
+    {
+        "source": "Quanta CS",
+        "category": "cs",
+        "url": "https://www.quantamagazine.org/tag/computer-science/feed/",
+    },
+    {
+        "source": "MIT News CS",
+        "category": "cs",
+        "url": "https://news.mit.edu/topic/mitcomputers-rss.xml",
+    },
+    {
+        "source": "ScienceDaily CS",
+        "category": "cs",
+        "url": "https://www.sciencedaily.com/rss/computers_math/computer_science.xml",
+    },
+    # Classics
+    {
+        "source": "Classical Wisdom",
+        "category": "classics",
+        "url": "https://classicalwisdom.com/feed/",
+    },
+    {
+        "source": "Kiwi Hellenist",
+        "category": "classics",
+        "url": "https://kiwihellenist.blogspot.com/feeds/posts/default",
+    },
+]
+
+TAG_RE = re.compile(r"<[^>]+>")
+WS_RE = re.compile(r"\s+")
+IMG_SRC_RE = re.compile(r"""<img[^>]+src=["']([^"']+)["']""", re.IGNORECASE)
+
+
+def local_name(tag: str) -> str:
+    return tag.split("}", 1)[-1].lower() if "}" in tag else tag.lower()
+
+
+def clean_text(raw: str | None, max_len: int = 240) -> str:
+    if not raw:
+        return ""
+    text = html.unescape(raw)
+    text = TAG_RE.sub(" ", text)
+    text = html.unescape(text)
+    text = WS_RE.sub(" ", text).strip()
+    if len(text) > max_len:
+        cut = text[:max_len].rsplit(" ", 1)[0]
+        text = (cut if len(cut) > max_len // 2 else text[:max_len]).rstrip(".,;:") + "…"
+    return text
+
+
+def parse_date(raw: str | None) -> datetime:
+    if not raw:
+        return datetime.fromtimestamp(0, tz=timezone.utc)
+    raw = raw.strip()
+    # RFC 2822 (RSS)
+    try:
+        dt = email.utils.parsedate_to_datetime(raw)
+        if dt.tzinfo is None:
+            dt = dt.replace(tzinfo=timezone.utc)
+        return dt.astimezone(timezone.utc)
+    except Exception:
+        pass
+    # ISO 8601 (Atom / dc:date)
+    try:
+        iso = raw.replace("Z", "+00:00")
+        dt = datetime.fromisoformat(iso)
+        if dt.tzinfo is None:
+            dt = dt.replace(tzinfo=timezone.utc)
+        return dt.astimezone(timezone.utc)
+    except Exception:
+        return datetime.fromtimestamp(0, tz=timezone.utc)
+
+
+def extract_image(elem: ET.Element, raw_html: str) -> str | None:
+    best_url: str | None = None
+    best_width = -1
+
+    for child in elem.iter():
+        name = local_name(child.tag)
+        if name in ("content", "thumbnail"):
+            url = child.attrib.get("url")
+            mime = child.attrib.get("type", "")
+            medium = child.attrib.get("medium", "")
+            if url and (
+                url.startswith("http")
+                and (not mime or mime.startswith("image/"))
+                and (not medium or medium == "image")
+            ):
+                try:
+                    width = int(child.attrib.get("width", "0"))
+                except ValueError:
+                    width = 0
+                if width > best_width or best_url is None:
+                    best_width = width
+                    best_url = url
+        elif name == "enclosure":
+            url = child.attrib.get("url")
+            mime = child.attrib.get("type", "")
+            if url and url.startswith("http") and mime.startswith("image/"):
+                if best_url is None:
+                    best_url = url
+                    best_width = 0
+
+    if best_url:
+        return best_url
+
+    match = IMG_SRC_RE.search(raw_html or "")
+    if match:
+        candidate = match.group(1)
+        if candidate.startswith("http"):
+            return candidate
+    return None
+
+
+def child_text(elem: ET.Element, names: tuple[str, ...]) -> str:
+    for child in elem:
+        if local_name(child.tag) in names and child.text:
+            return child.text
+    return ""
+
+
+def parse_feed(xml_bytes: bytes, feed_meta: dict[str, str]) -> list[dict[str, Any]]:
+    root = ET.fromstring(xml_bytes)
+    items: list[dict[str, Any]] = []
+
+    root_name = local_name(root.tag)
+    if root_name == "feed":
+        # Atom feed
+        entries = [el for el in root if local_name(el.tag) == "entry"]
+        for entry in entries[:MAX_ITEMS_PER_FEED]:
+            title = clean_text(child_text(entry, ("title",)), max_len=180)
+            link = ""
+            for child in entry:
+                if local_name(child.tag) == "link":
+                    href = child.attrib.get("href", "")
+                    rel = child.attrib.get("rel", "alternate")
+                    if href and rel in ("alternate", ""):
+                        link = href.strip()
+                        break
+            raw_summary = child_text(entry, ("summary", "content"))
+            summary = clean_text(raw_summary, max_len=240)
+            published_raw = child_text(entry, ("published", "updated"))
+            dt = parse_date(published_raw)
+            image = extract_image(entry, raw_summary)
+
+            if title and link:
+                items.append(
+                    {
+                        "title": title,
+                        "link": link,
+                        "source": feed_meta["source"],
+                        "category": feed_meta["category"],
+                        "summary": summary,
+                        "published": dt.isoformat() if dt.timestamp() > 0 else "",
+                        "image": image,
+                    }
+                )
+    else:
+        # RSS 2.0 / RDF
+        entries = [el for el in root.iter() if local_name(el.tag) == "item"]
+        for entry in entries[:MAX_ITEMS_PER_FEED]:
+            title = clean_text(child_text(entry, ("title",)), max_len=180)
+            link = child_text(entry, ("link",)).strip()
+            raw_desc = child_text(entry, ("description", "encoded", "summary"))
+            summary = clean_text(raw_desc, max_len=240)
+            published_raw = child_text(entry, ("pubdate", "date", "published"))
+            dt = parse_date(published_raw)
+            image = extract_image(entry, raw_desc)
+
+            if title and link:
+                items.append(
+                    {
+                        "title": title,
+                        "link": link,
+                        "source": feed_meta["source"],
+                        "category": feed_meta["category"],
+                        "summary": summary,
+                        "published": dt.isoformat() if dt.timestamp() > 0 else "",
+                        "image": image,
+                    }
+                )
+
+    return items
+
+
+def fetch_url(url: str) -> bytes:
+    req = urllib.request.Request(
+        url,
+        headers={
+            "User-Agent": USER_AGENT,
+            "Accept": "application/rss+xml, application/atom+xml, application/xml, text/xml;q=0.9, */*;q=0.5",
+        },
+    )
+    ctx = ssl.create_default_context()
+    with urllib.request.urlopen(req, timeout=TIMEOUT_SECONDS, context=ctx) as resp:
+        return resp.read()
+
+
+def main() -> int:
+    DATA_DIR.mkdir(parents=True, exist_ok=True)
+
+    all_items: list[dict[str, Any]] = []
+    seen_links: set[str] = set()
+    sources_status: list[dict[str, Any]] = []
+
+    for feed in FEEDS:
+        name = feed["source"]
+        url = feed["url"]
+        try:
+            xml_bytes = fetch_url(url)
+            parsed = parse_feed(xml_bytes, feed)
+            added = 0
+            for item in parsed:
+                norm_link = item["link"].split("?", 1)[0].rstrip("/").lower()
+                if norm_link in seen_links:
+                    continue
+                seen_links.add(norm_link)
+                all_items.append(item)
+                added += 1
+            sources_status.append(
+                {
+                    "source": name,
+                    "category": feed["category"],
+                    "url": url,
+                    "ok": True,
+                    "count": added,
+                }
+            )
+            print(f"[OK]   {name}: {added} items")
+        except (urllib.error.URLError, ET.ParseError, TimeoutError, Exception) as exc:
+            sources_status.append(
+                {
+                    "source": name,
+                    "category": feed["category"],
+                    "url": url,
+                    "ok": False,
+                    "error": str(exc),
+                    "count": 0,
+                }
+            )
+            print(f"[FAIL] {name}: {exc}", file=sys.stderr)
+
+    # Sort newest first; undated items at the end
+    all_items.sort(key=lambda x: x.get("published") or "", reverse=True)
+
+    payload: dict[str, Any] = {
+        "updatedAt": datetime.now(timezone.utc).isoformat(),
+        "totalItems": len(all_items),
+        "sources": sources_status,
+        "items": all_items,
+    }
+
+    if len(all_items) == 0 and JSON_PATH.exists():
+        print("No items fetched; keeping existing feeds.json", file=sys.stderr)
+        return 1
+
+    json_text = json.dumps(payload, indent=2, ensure_ascii=False)
+    JSON_PATH.write_text(json_text + "\n", encoding="utf-8")
+    JS_PATH.write_text(
+        f"window.DAILY_DIGEST_DATA = {json_text};\n",
+        encoding="utf-8",
+    )
+
+    print(
+        f"\nSaved {len(all_items)} articles from "
+        f"{sum(1 for s in sources_status if s['ok'])}/{len(sources_status)} sources."
+    )
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

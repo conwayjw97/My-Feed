@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>Daily Digest</title>
+  <link rel="stylesheet" href="styles.css?v=2">
+</head>
+<body>
+  <div class="page">
+    <header class="masthead">
+      <div class="masthead-top">
+        <span id="today-date" class="meta-text">Loading date…</span>
+        <div class="masthead-actions">
+          <span id="updated-at" class="meta-text muted"></span>
+          <button id="theme-toggle" class="icon-btn" type="button" aria-label="Toggle dark mode" title="Toggle theme">
+            <span id="theme-icon" aria-hidden="true">◐</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="title-block">
+        <h1>Daily Digest</h1>
+        <p class="subtitle">Finance, art, history &amp; archaeology, anthropology, philosophy, sociology, computer science &amp; classics</p>
+      </div>
+
+      <nav class="toolbar" aria-label="Filter articles">
+        <div class="tabs" role="tablist" aria-label="Categories">
+          <button class="tab active" type="button" role="tab" aria-selected="true" data-category="all">
+            All <span class="count" id="count-all">0</span>
+          </button>
+          <button class="tab" type="button" role="tab" aria-selected="false" data-category="finance">
+            Finance <span class="count" id="count-finance">0</span>
+          </button>
+          <button class="tab" type="button" role="tab" aria-selected="false" data-category="art">
+            Art <span class="count" id="count-art">0</span>
+          </button>
+          <button class="tab" type="button" role="tab" aria-selected="false" data-category="history">
+            History &amp; Archaeology <span class="count" id="count-history">0</span>
+          </button>
+          <button class="tab" type="button" role="tab" aria-selected="false" data-category="anthropology">
+            Anthropology <span class="count" id="count-anthropology">0</span>
+          </button>
+          <button class="tab" type="button" role="tab" aria-selected="false" data-category="philosophy">
+            Philosophy <span class="count" id="count-philosophy">0</span>
+          </button>
+          <button class="tab" type="button" role="tab" aria-selected="false" data-category="sociology">
+            Sociology <span class="count" id="count-sociology">0</span>
+          </button>
+          <button class="tab" type="button" role="tab" aria-selected="false" data-category="cs">
+            Computer Science <span class="count" id="count-cs">0</span>
+          </button>
+          <button class="tab" type="button" role="tab" aria-selected="false" data-category="classics">
+            Classics <span class="count" id="count-classics">0</span>
+          </button>
+        </div>
+
+        <label class="search-wrap" aria-label="Search headlines">
+          <span class="search-icon" aria-hidden="true">⌕</span>
+          <input id="search-input" type="search" placeholder="Search headlines or sources…" autocomplete="off">
+        </label>
+      </nav>
+    </header>
+
+    <main>
+      <section id="featured-section" class="featured-section" hidden>
+        <div id="featured-grid" class="featured-grid"></div>
+      </section>
+
+      <section class="feed-section" aria-live="polite">
+        <div id="source-filters" class="source-filters"></div>
+        <div id="articles-grid" class="articles-grid"></div>
+        <div id="empty-state" class="empty-state" hidden>
+          <p>No articles match your current filter.</p>
+          <button id="reset-filters" class="text-btn" type="button">Clear filters</button>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div id="sources-summary" class="sources-summary"></div>
+      <p class="footer-note">
+        Curated from open, non-paywalled RSS feeds. Automatically refreshes via GitHub Actions when hosted on GitHub Pages.
+      </p>
+    </footer>
+  </div>
+
+  <!-- Local fallback data so index.html works directly via file:// without a server -->
+  <script src="data/feeds.js?v=2"></script>
+  <script src="app.js?v=2"></script>
+</body>
+</html>
