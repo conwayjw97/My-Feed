@@ -19,6 +19,11 @@
     "on-this-day": "On This Day",
   };
 
+  const CATEGORY_GROUPS = {
+    uk: ["uk", "scotland", "edinburgh", "glasgow"],
+    italy: ["italy", "south-marche"],
+  };
+
   const state = {
     data: null,
     category: "all",
@@ -31,7 +36,9 @@
     updatedAt: document.getElementById("updated-at"),
     themeToggle: document.getElementById("theme-toggle"),
     themeIcon: document.getElementById("theme-icon"),
-    tabs: Array.from(document.querySelectorAll(".tab")),
+    directTabs: Array.from(document.querySelectorAll(".tab[data-category]")),
+    dropdowns: Array.from(document.querySelectorAll(".tab-dropdown")),
+    dropdownItems: Array.from(document.querySelectorAll(".dropdown-item[data-category]")),
     countAll: document.getElementById("count-all"),
     searchInput: document.getElementById("search-input"),
     sourceFilters: document.getElementById("source-filters"),
@@ -236,6 +243,18 @@
       }
     });
 
+    // Group totals for dropdown triggers
+    Object.entries(CATEGORY_GROUPS).forEach(([group, cats]) => {
+      const total = cats.reduce((sum, c) => sum + (categoryCounts[c] || 0), 0);
+      const groupEl = document.getElementById(`count-group-${group}`);
+      if (groupEl) {
+        const isGroupActive = cats.includes(state.category);
+        groupEl.textContent = String(isGroupActive ? (categoryCounts[state.category] || 0) : total);
+      }
+    });
+
+    updateActiveNav();
+
     // Filter
     const q = state.query.trim().toLowerCase();
     const filtered = items.filter((item) => {
@@ -284,19 +303,82 @@
     els.emptyState.hidden = totalShown > 0;
   }
 
+  function updateActiveNav() {
+    els.directTabs.forEach((t) => {
+      const active = t.dataset.category === state.category;
+      t.classList.toggle("active", active);
+      t.setAttribute("aria-selected", String(active));
+    });
+
+    els.dropdownItems.forEach((item) => {
+      const active = item.dataset.category === state.category;
+      item.classList.toggle("active", active);
+    });
+
+    els.dropdowns.forEach((dd) => {
+      const group = dd.dataset.group;
+      const cats = CATEGORY_GROUPS[group] || [];
+      const trigger = dd.querySelector(".dropdown-trigger");
+      const label = dd.querySelector(".dropdown-label");
+      const isActive = cats.includes(state.category);
+      trigger.classList.toggle("active", isActive);
+      const baseLabel = group === "uk" ? "UK" : "Italy";
+      if (isActive && state.category !== group) {
+        label.textContent = `${baseLabel} › ${CATEGORY_LABELS[state.category] || state.category}`;
+      } else {
+        label.textContent = baseLabel;
+      }
+    });
+  }
+
+  function closeAllDropdowns() {
+    els.dropdowns.forEach((dd) => {
+      dd.classList.remove("open");
+      const trigger = dd.querySelector(".dropdown-trigger");
+      if (trigger) trigger.setAttribute("aria-expanded", "false");
+    });
+  }
+
+  function selectCategory(cat) {
+    state.category = cat;
+    state.source = "all";
+    closeAllDropdowns();
+    render();
+  }
+
   function wireEvents() {
-    els.tabs.forEach((tab) => {
+    els.directTabs.forEach((tab) => {
       tab.addEventListener("click", () => {
-        const cat = tab.dataset.category || "all";
-        state.category = cat;
-        state.source = "all";
-        els.tabs.forEach((t) => {
-          const active = t === tab;
-          t.classList.toggle("active", active);
-          t.setAttribute("aria-selected", String(active));
-        });
-        render();
+        selectCategory(tab.dataset.category || "all");
       });
+    });
+
+    els.dropdowns.forEach((dd) => {
+      const trigger = dd.querySelector(".dropdown-trigger");
+      trigger.addEventListener("click", (e) => {
+        e.stopPropagation();
+        const isOpen = dd.classList.contains("open");
+        closeAllDropdowns();
+        if (!isOpen) {
+          dd.classList.add("open");
+          trigger.setAttribute("aria-expanded", "true");
+        }
+      });
+    });
+
+    els.dropdownItems.forEach((item) => {
+      item.addEventListener("click", (e) => {
+        e.stopPropagation();
+        selectCategory(item.dataset.category || "all");
+      });
+    });
+
+    document.addEventListener("click", () => {
+      closeAllDropdowns();
+    });
+
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape") closeAllDropdowns();
     });
 
     els.searchInput.addEventListener("input", () => {
@@ -305,16 +387,9 @@
     });
 
     els.resetFilters.addEventListener("click", () => {
-      state.category = "all";
-      state.source = "all";
       state.query = "";
       els.searchInput.value = "";
-      els.tabs.forEach((t) => {
-        const active = t.dataset.category === "all";
-        t.classList.toggle("active", active);
-        t.setAttribute("aria-selected", String(active));
-      });
-      render();
+      selectCategory("all");
     });
   }
 

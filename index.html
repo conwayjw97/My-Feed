@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="light dark">
   <title>My Feed</title>
-  <link rel="stylesheet" href="styles.css?v=5">
+  <link rel="stylesheet" href="styles.css?v=6">
 </head>
 <body>
   <div class="page">
@@ -24,6 +24,9 @@
         <div class="tabs" role="tablist" aria-label="Categories">
           <button class="tab active" type="button" role="tab" aria-selected="true" data-category="all">
             All <span class="count" id="count-all">0</span>
+          </button>
+          <button class="tab" type="button" role="tab" aria-selected="false" data-category="on-this-day">
+            On This Day <span class="count" id="count-on-this-day">0</span>
           </button>
           <button class="tab" type="button" role="tab" aria-selected="false" data-category="finance">
             Finance <span class="count" id="count-finance">0</span>
@@ -49,27 +52,50 @@
           <button class="tab" type="button" role="tab" aria-selected="false" data-category="classics">
             Classics <span class="count" id="count-classics">0</span>
           </button>
-          <button class="tab" type="button" role="tab" aria-selected="false" data-category="edinburgh">
-            Edinburgh <span class="count" id="count-edinburgh">0</span>
-          </button>
-          <button class="tab" type="button" role="tab" aria-selected="false" data-category="glasgow">
-            Glasgow <span class="count" id="count-glasgow">0</span>
-          </button>
-          <button class="tab" type="button" role="tab" aria-selected="false" data-category="scotland">
-            Scotland <span class="count" id="count-scotland">0</span>
-          </button>
-          <button class="tab" type="button" role="tab" aria-selected="false" data-category="uk">
-            UK <span class="count" id="count-uk">0</span>
-          </button>
-          <button class="tab" type="button" role="tab" aria-selected="false" data-category="italy">
-            Italy <span class="count" id="count-italy">0</span>
-          </button>
-          <button class="tab" type="button" role="tab" aria-selected="false" data-category="south-marche">
-            South Marche <span class="count" id="count-south-marche">0</span>
-          </button>
-          <button class="tab" type="button" role="tab" aria-selected="false" data-category="on-this-day">
-            On This Day <span class="count" id="count-on-this-day">0</span>
-          </button>
+
+          <div class="tab-dropdown" data-group="uk">
+            <button class="tab dropdown-trigger" type="button" aria-haspopup="true" aria-expanded="false">
+              <span class="dropdown-label">UK</span>
+              <span class="count" id="count-group-uk">0</span>
+              <span class="caret" aria-hidden="true">▾</span>
+            </button>
+            <div class="dropdown-menu" role="menu">
+              <button class="dropdown-item" type="button" role="menuitem" data-category="uk">
+                <span>UK</span>
+                <span class="count" id="count-uk">0</span>
+              </button>
+              <button class="dropdown-item indent-1" type="button" role="menuitem" data-category="scotland">
+                <span>Scotland</span>
+                <span class="count" id="count-scotland">0</span>
+              </button>
+              <button class="dropdown-item indent-2" type="button" role="menuitem" data-category="edinburgh">
+                <span>Edinburgh</span>
+                <span class="count" id="count-edinburgh">0</span>
+              </button>
+              <button class="dropdown-item indent-2" type="button" role="menuitem" data-category="glasgow">
+                <span>Glasgow</span>
+                <span class="count" id="count-glasgow">0</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="tab-dropdown" data-group="italy">
+            <button class="tab dropdown-trigger" type="button" aria-haspopup="true" aria-expanded="false">
+              <span class="dropdown-label">Italy</span>
+              <span class="count" id="count-group-italy">0</span>
+              <span class="caret" aria-hidden="true">▾</span>
+            </button>
+            <div class="dropdown-menu" role="menu">
+              <button class="dropdown-item" type="button" role="menuitem" data-category="italy">
+                <span>Italy</span>
+                <span class="count" id="count-italy">0</span>
+              </button>
+              <button class="dropdown-item indent-1" type="button" role="menuitem" data-category="south-marche">
+                <span>South Marche</span>
+                <span class="count" id="count-south-marche">0</span>
+              </button>
+            </div>
+          </div>
         </div>
 
         <label class="search-wrap" aria-label="Search headlines">
@@ -103,7 +129,7 @@
   </div>
 
   <!-- Local fallback data so index.html works directly via file:// without a server -->
-  <script src="data/feeds.js?v=5"></script>
-  <script src="app.js?v=5"></script>
+  <script src="data/feeds.js?v=6"></script>
+  <script src="app.js?v=6"></script>
 </body>
 </html>

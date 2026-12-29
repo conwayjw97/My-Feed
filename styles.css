@@ -251,6 +251,98 @@ body {
   opacity: 0.8;
 }
 
+/* Location dropdowns */
+.tab-dropdown {
+  position: relative;
+  display: inline-flex;
+}
+
+.caret {
+  font-size: 0.72rem;
+  opacity: 0.75;
+  margin-left: 0.1rem;
+}
+
+.dropdown-menu {
+  display: none;
+  position: absolute;
+  top: calc(100% + 0.35rem);
+  left: 0;
+  min-width: 195px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 0.35rem;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.18);
+  z-index: 40;
+  flex-direction: column;
+  gap: 0.15rem;
+}
+
+.tab-dropdown.open .dropdown-menu {
+  display: flex;
+}
+
+@media (hover: hover) {
+  .tab-dropdown:hover .dropdown-menu {
+    display: flex;
+  }
+}
+
+.dropdown-item {
+  appearance: none;
+  border: none;
+  background: transparent;
+  color: var(--text);
+  font-family: var(--font-sans);
+  font-size: 0.86rem;
+  font-weight: 500;
+  padding: 0.44rem 0.65rem;
+  border-radius: 5px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  text-align: left;
+  width: 100%;
+  transition: background 0.12s ease;
+}
+
+.dropdown-item:hover {
+  background: var(--bg);
+}
+
+.dropdown-item.active {
+  background: var(--text);
+  color: var(--surface);
+  font-weight: 600;
+}
+
+.dropdown-item.indent-1 {
+  padding-left: 1.35rem;
+}
+
+.dropdown-item.indent-2 {
+  padding-left: 2.25rem;
+  font-size: 0.83rem;
+}
+
+.dropdown-item.indent-1::before,
+.dropdown-item.indent-2::before {
+  content: "└";
+  opacity: 0.45;
+  margin-right: 0.35rem;
+  font-size: 0.78rem;
+}
+
+.dropdown-item.indent-1 > span:first-child,
+.dropdown-item.indent-2 > span:first-child {
+  display: inline-flex;
+  align-items: center;
+  margin-right: auto;
+}
+
 .search-wrap {
   position: relative;
   display: flex;
