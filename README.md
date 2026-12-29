@@ -1,6 +1,6 @@
-# Daily Digest — Art & Finance Homepage
+# My Feed
 
-A clean, distraction-free browser homepage dashboard pre-populated with free, non-paywalled **Art** and **Financial** news RSS feeds. Designed to work smoothly on both **desktop Firefox** and **mobile Chrome**.
+A clean, distraction-free browser homepage dashboard with free, non-paywalled topic and local news feeds plus Wikipedia **On This Day**. Designed to work smoothly on both **desktop Firefox** and **mobile Chrome**.
 
 ## Included Sources (Free / Non-Paywalled)
 
@@ -32,7 +32,7 @@ python scripts/fetch_feeds.py
 
 This lets both your **desktop Firefox** and **phone Chrome** share the exact same always-fresh homepage URL:
 
-1. Create a new public GitHub repository (e.g., `daily-digest`).
+1. Create a new public GitHub repository (e.g., `My-Feed`).
 2. Push this folder's contents to the `main` branch.
 3. In the repository on GitHub, go to **Settings → Pages**:
    - Source: **Deploy from a branch**

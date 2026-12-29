@@ -30,8 +30,8 @@ JS_PATH = DATA_DIR / "feeds.js"
 TIMEOUT_SECONDS = 15
 MAX_ITEMS_PER_FEED = 6
 USER_AGENT = (
-    "Mozilla/5.0 (compatible; DailyDigestRSS/1.0; "
-    "+https://github.com/example/daily-digest)"
+    "Mozilla/5.0 (compatible; MyFeedRSS/1.0; "
+    "+https://github.com/conwayjw97/My-Feed)"
 )
 
 FEEDS: list[dict[str, str]] = [
@@ -412,7 +412,7 @@ def fetch_wikipedia_on_this_day() -> list[dict[str, Any]]:
     req = urllib.request.Request(
         url,
         headers={
-            "User-Agent": "DailyDigestRSS/1.0 (https://github.com/conwayjw97/My-Feed)",
+            "User-Agent": "MyFeedRSS/1.0 (https://github.com/conwayjw97/My-Feed)",
             "Accept": "application/json",
         },
     )
