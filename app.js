@@ -10,6 +10,12 @@
     sociology: "Sociology",
     cs: "Computer Science",
     classics: "Classics",
+    edinburgh: "Edinburgh",
+    glasgow: "Glasgow",
+    scotland: "Scotland",
+    uk: "UK",
+    italy: "Italy",
+    "south-marche": "South Marche",
   };
 
   const state = {

@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="light dark">
   <title>Daily Digest</title>
-  <link rel="stylesheet" href="styles.css?v=2">
+  <link rel="stylesheet" href="styles.css?v=3">
 </head>
 <body>
   <div class="page">
@@ -22,7 +22,7 @@
 
       <div class="title-block">
         <h1>Daily Digest</h1>
-        <p class="subtitle">Finance, art, history &amp; archaeology, anthropology, philosophy, sociology, computer science &amp; classics</p>
+        <p class="subtitle">Topics &amp; local news across finance, art, humanities, CS, UK, Scotland &amp; Italy</p>
       </div>
 
       <nav class="toolbar" aria-label="Filter articles">
@@ -53,6 +53,24 @@
           </button>
           <button class="tab" type="button" role="tab" aria-selected="false" data-category="classics">
             Classics <span class="count" id="count-classics">0</span>
+          </button>
+          <button class="tab" type="button" role="tab" aria-selected="false" data-category="edinburgh">
+            Edinburgh <span class="count" id="count-edinburgh">0</span>
+          </button>
+          <button class="tab" type="button" role="tab" aria-selected="false" data-category="glasgow">
+            Glasgow <span class="count" id="count-glasgow">0</span>
+          </button>
+          <button class="tab" type="button" role="tab" aria-selected="false" data-category="scotland">
+            Scotland <span class="count" id="count-scotland">0</span>
+          </button>
+          <button class="tab" type="button" role="tab" aria-selected="false" data-category="uk">
+            UK <span class="count" id="count-uk">0</span>
+          </button>
+          <button class="tab" type="button" role="tab" aria-selected="false" data-category="italy">
+            Italy <span class="count" id="count-italy">0</span>
+          </button>
+          <button class="tab" type="button" role="tab" aria-selected="false" data-category="south-marche">
+            South Marche <span class="count" id="count-south-marche">0</span>
           </button>
         </div>
 
@@ -87,7 +105,7 @@
   </div>
 
   <!-- Local fallback data so index.html works directly via file:// without a server -->
-  <script src="data/feeds.js?v=2"></script>
-  <script src="app.js?v=2"></script>
+  <script src="data/feeds.js?v=3"></script>
+  <script src="app.js?v=3"></script>
 </body>
 </html>

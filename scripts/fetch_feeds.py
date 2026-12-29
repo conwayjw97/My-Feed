@@ -28,7 +28,7 @@ JSON_PATH = DATA_DIR / "feeds.json"
 JS_PATH = DATA_DIR / "feeds.js"
 
 TIMEOUT_SECONDS = 15
-MAX_ITEMS_PER_FEED = 8
+MAX_ITEMS_PER_FEED = 6
 USER_AGENT = (
     "Mozilla/5.0 (compatible; DailyDigestRSS/1.0; "
     "+https://github.com/example/daily-digest)"
@@ -157,6 +157,82 @@ FEEDS: list[dict[str, str]] = [
         "source": "Kiwi Hellenist",
         "category": "classics",
         "url": "https://kiwihellenist.blogspot.com/feeds/posts/default",
+    },
+    # Edinburgh
+    {
+        "source": "BBC Edinburgh",
+        "category": "edinburgh",
+        "url": "https://feeds.bbci.co.uk/news/scotland/edinburgh_east_and_fife/rss.xml",
+    },
+    {
+        "source": "Edinburgh Live",
+        "category": "edinburgh",
+        "url": "https://www.edinburghlive.co.uk/news/?service=rss",
+    },
+    # Glasgow
+    {
+        "source": "BBC Glasgow",
+        "category": "glasgow",
+        "url": "https://feeds.bbci.co.uk/news/scotland/glasgow_and_west/rss.xml",
+    },
+    {
+        "source": "Glasgow Live",
+        "category": "glasgow",
+        "url": "https://www.glasgowlive.co.uk/news/?service=rss",
+    },
+    # Scotland
+    {
+        "source": "BBC Scotland",
+        "category": "scotland",
+        "url": "https://feeds.bbci.co.uk/news/scotland/rss.xml",
+    },
+    {
+        "source": "The Guardian Scotland",
+        "category": "scotland",
+        "url": "https://www.theguardian.com/uk/scotland/rss",
+    },
+    # UK
+    {
+        "source": "BBC UK",
+        "category": "uk",
+        "url": "https://feeds.bbci.co.uk/news/uk/rss.xml",
+    },
+    {
+        "source": "The Guardian UK",
+        "category": "uk",
+        "url": "https://www.theguardian.com/uk-news/rss",
+    },
+    # Italy
+    {
+        "source": "ANSA Italy",
+        "category": "italy",
+        "url": "https://www.ansa.it/sito/ansait_rss.xml",
+    },
+    {
+        "source": "Wanted in Rome",
+        "category": "italy",
+        "url": "https://www.wantedinrome.com/?format=rss",
+    },
+    {
+        "source": "The Local Italy",
+        "category": "italy",
+        "url": "https://feeds.thelocal.com/rss/builder/it",
+    },
+    # South Marche, Italy
+    {
+        "source": "Cronache Picene",
+        "category": "south-marche",
+        "url": "https://www.cronachepicene.it/feed/",
+    },
+    {
+        "source": "Cronache Fermane",
+        "category": "south-marche",
+        "url": "https://www.cronachefermane.it/feed/",
+    },
+    {
+        "source": "ANSA Marche",
+        "category": "south-marche",
+        "url": "https://www.ansa.it/marche/notizie/marche_rss.xml",
     },
 ]
 
