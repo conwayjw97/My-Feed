@@ -406,6 +406,58 @@ def fetch_url(url: str) -> bytes:
         return resp.read()
 
 
+def fetch_wikipedia_on_this_day() -> list[dict[str, Any]]:
+    now = datetime.now(timezone.utc)
+    url = f"https://en.wikipedia.org/api/rest_v1/feed/onthisday/selected/{now.month:02d}/{now.day:02d}"
+    req = urllib.request.Request(
+        url,
+        headers={
+            "User-Agent": "DailyDigestRSS/1.0 (https://github.com/conwayjw97/My-Feed)",
+            "Accept": "application/json",
+        },
+    )
+    ctx = ssl.create_default_context()
+    with urllib.request.urlopen(req, timeout=TIMEOUT_SECONDS, context=ctx) as resp:
+        data = json.loads(resp.read().decode("utf-8"))
+
+    date_iso = now.replace(hour=0, minute=0, second=0, microsecond=0).isoformat()
+    items: list[dict[str, Any]] = []
+    for ev in data.get("selected", []):
+        text = clean_text(ev.get("text", ""), max_len=240)
+        year = ev.get("year")
+        pages = ev.get("pages") or []
+        if not pages or not text:
+            continue
+
+        page = pages[0]
+        link = page.get("content_urls", {}).get("desktop", {}).get("page", "")
+        if not link:
+            continue
+
+        page_title = page.get("titles", {}).get("normalized") or page.get("title", "").replace("_", " ")
+        title = f"{year} — {page_title}" if year and page_title else (page_title or text[:80])
+
+        image = None
+        thumb = page.get("thumbnail", {})
+        if isinstance(thumb, dict) and thumb.get("source"):
+            image = thumb["source"]
+        elif isinstance(page.get("originalimage"), dict) and page["originalimage"].get("source"):
+            image = page["originalimage"]["source"]
+
+        items.append(
+            {
+                "title": title,
+                "link": link,
+                "source": "Wikipedia",
+                "category": "on-this-day",
+                "summary": text,
+                "published": date_iso,
+                "image": image,
+            }
+        )
+    return items
+
+
 def main() -> int:
     DATA_DIR.mkdir(parents=True, exist_ok=True)
 
@@ -449,6 +501,40 @@ def main() -> int:
                 }
             )
             print(f"[FAIL] {name}: {exc}", file=sys.stderr)
+
+    # Wikipedia "On This Day"
+    try:
+        otd_items = fetch_wikipedia_on_this_day()
+        added = 0
+        for item in otd_items:
+            norm_link = item["link"].split("?", 1)[0].rstrip("/").lower()
+            if norm_link in seen_links:
+                continue
+            seen_links.add(norm_link)
+            all_items.append(item)
+            added += 1
+        sources_status.append(
+            {
+                "source": "Wikipedia On This Day",
+                "category": "on-this-day",
+                "url": "https://en.wikipedia.org/api/rest_v1/feed/onthisday/selected/",
+                "ok": True,
+                "count": added,
+            }
+        )
+        print(f"[OK]   Wikipedia On This Day: {added} items")
+    except Exception as exc:
+        sources_status.append(
+            {
+                "source": "Wikipedia On This Day",
+                "category": "on-this-day",
+                "url": "https://en.wikipedia.org/api/rest_v1/feed/onthisday/selected/",
+                "ok": False,
+                "error": str(exc),
+                "count": 0,
+            }
+        )
+        print(f"[FAIL] Wikipedia On This Day: {exc}", file=sys.stderr)
 
     # Sort newest first; undated items at the end
     all_items.sort(key=lambda x: x.get("published") or "", reverse=True)

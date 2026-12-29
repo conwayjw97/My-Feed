@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-29T21:26:55.228663+00:00",
-  "totalItems": 210,
+  "updatedAt": "2026-12-29T22:02:35.772642+00:00",
+  "totalItems": 222,
   "sources": [
     {
       "source": "BBC Business",
@@ -260,9 +260,43 @@
       "url": "https://www.ansa.it/marche/notizie/marche_rss.xml",
       "ok": true,
       "count": 6
+    },
+    {
+      "source": "Wikipedia On This Day",
+      "category": "on-this-day",
+      "url": "https://en.wikipedia.org/api/rest_v1/feed/onthisday/selected/",
+      "ok": true,
+      "count": 12
     }
   ],
   "items": [
+    {
+      "title": "House Democrats call Musk, Amodei, Altman, Zuckerberg to testify in February",
+      "link": "https://www.cnbc.com/2026/12/29/house-democrats-ai-hearing-musk-altman-zuckerberg.html",
+      "source": "CNBC",
+      "category": "finance",
+      "summary": "Incoming House Energy and Commerce Chair Frank Pallone, D-N.J., announced Tuesday that leading frontier AI CEOs would testify before his committee in February.",
+      "published": "2026-12-29T21:53:43+00:00",
+      "image": null
+    },
+    {
+      "title": "Why are there so many Yemeni coffeeshops popping up?",
+      "link": "https://www.npr.org/2026/12/29/nx-s1-6078533/why-are-there-so-many-yemeni-coffeeshops-popping-up",
+      "source": "NPR Business",
+      "category": "finance",
+      "summary": "Yemeni coffee shops are spreading fast around the country. Behind the trend is the story of how niche business knowledge transfers through generations and through diaspora connections.",
+      "published": "2026-12-29T21:44:59+00:00",
+      "image": null
+    },
+    {
+      "title": "What Trump’s Cuba strike could mean for China’s Taiwan plans",
+      "link": "https://www.cnbc.com/2026/12/29/trump-cuba-china-taiwan.html",
+      "source": "CNBC",
+      "category": "finance",
+      "summary": "Trump reportedly warned lawmakers over the holidays that a Chinese attack on Taiwan is \"inevitable\" now that an export controls bill has passed.",
+      "published": "2026-12-29T21:31:47+00:00",
+      "image": null
+    },
     {
       "title": "Google says attacker stole code of Gemini AI models in cyber breach",
       "link": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html",
@@ -334,15 +368,6 @@
       "summary": "SERIE C - Il tecnico romano torna sulla panchina dove aveva iniziato la carriera nel marzo 2002. Sarà affiancato da Luigi Voltattorni. Prende il posto del precedente allenatore, con la società che punta sulla sua esperienza per guidare la…",
       "published": "2026-12-29T19:04:10+00:00",
       "image": "https://www.cronachepicene.it/wp-content/uploads/2018/03/colantuono.jpg"
-    },
-    {
-      "title": "House Democrats call Musk, Amodei, Altman, Zuckerberg to testify in February",
-      "link": "https://www.cnbc.com/2026/12/29/house-democrats-ai-hearing-musk-altman-zuckerberg.html",
-      "source": "CNBC",
-      "category": "finance",
-      "summary": "Incoming House Energy and Commerce Chair Frank Pallone, D-N.J., announced Tuesday that leading frontier AI CEOs would testify before his committee in February.",
-      "published": "2026-12-29T19:01:43+00:00",
-      "image": null
     },
     {
       "title": "Lega Marche, Antonini tra i tre vice segretari: rinnovata la squadra regionale",
@@ -423,15 +448,6 @@
       "category": "history",
       "summary": "GRE FILLA, TURKEY—Türkiye Today reports that a rare Roman-era votive stele depicting a Mesopotamian god […] The post Rare Votive Stele Depicting Mesopotamian Moon God Identified in Turkey appeared first on Archaeology Magazine .",
       "published": "2026-12-29T18:30:00+00:00",
-      "image": null
-    },
-    {
-      "title": "The Saver’s Match starts in 2027. Here's who can get up to $1,000 for retirement",
-      "link": "https://www.cnbc.com/2026/12/29/savers-match-2027-eligibility.html",
-      "source": "CNBC",
-      "category": "finance",
-      "summary": "Eligible workers can claim a federal match of up to $1,000 when they file their 2027 tax returns in 2028. Here's what to know about the new Saver's Match.",
-      "published": "2026-12-29T18:28:32+00:00",
       "image": null
     },
     {
@@ -1137,6 +1153,114 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0aaa/live/d25d2d20-0377-11f2-857b-116d6e26972c.jpg"
     },
     {
+      "title": "2024 — Jeju Air Flight 2216",
+      "link": "https://en.wikipedia.org/wiki/Jeju_Air_Flight_2216",
+      "source": "Wikipedia",
+      "category": "on-this-day",
+      "summary": "Jeju Air Flight 2216 crashed at Muan International Airport while attempting to perform a belly-landing after losing engine thrust to a flock of Baikal teal.",
+      "published": "2026-12-29T00:00:00+00:00",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Jeju_Air_flight_2216%2C_Muan_Int%27l_Airport%2C_29_December_2024_16.png/330px-Jeju_Air_flight_2216%2C_Muan_Int%27l_Airport%2C_29_December_2024_16.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "title": "1975 — 1975 LaGuardia Airport bombing",
+      "link": "https://en.wikipedia.org/wiki/1975_LaGuardia_Airport_bombing",
+      "source": "Wikipedia",
+      "category": "on-this-day",
+      "summary": "Planted by unknown perpetrators, a bomb exploded (aftermath pictured) at LaGuardia Airport in New York City, killing 11 people and seriously injuring 74 others.",
+      "published": "2026-12-29T00:00:00+00:00",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Trans_World_Airlines_terminal_at_LaGuardia_Airport_following_1975_bombing.jpg/330px-Trans_World_Airlines_terminal_at_LaGuardia_Airport_following_1975_bombing.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "title": "1959 — Richard Feynman",
+      "link": "https://en.wikipedia.org/wiki/Richard_Feynman",
+      "source": "Wikipedia",
+      "category": "on-this-day",
+      "summary": "American physicist Richard Feynman gave a speech entitled \"There's Plenty of Room at the Bottom\" at Caltech, anticipating the field of nanotechnology.",
+      "published": "2026-12-29T00:00:00+00:00",
+      "image": "https://thumb.wikimedia.org/wikipedia/en/thumb/4/42/Richard_Feynman_Nobel.jpg/330px-Richard_Feynman_Nobel.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "title": "1940 — World War II",
+      "link": "https://en.wikipedia.org/wiki/World_War_II",
+      "source": "Wikipedia",
+      "category": "on-this-day",
+      "summary": "Second World War: The Luftwaffe began a major night bombing raid on the British capital as part of the Blitz, beginning what was later called the Second Great Fire of London (pictured).",
+      "published": "2026-12-29T00:00:00+00:00",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Bundesarchiv_Bild_101I-646-5188-17%2C_Flugzeuge_Junkers_Ju_87.jpg/330px-Bundesarchiv_Bild_101I-646-5188-17%2C_Flugzeuge_Junkers_Ju_87.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "title": "1928 — Northern Expedition",
+      "link": "https://en.wikipedia.org/wiki/Northern_Expedition",
+      "source": "Wikipedia",
+      "category": "on-this-day",
+      "summary": "The Northern Expedition, a military campaign by the National Revolutionary Army of the Kuomintang, ended with the complete control of the Republic of China.",
+      "published": "2026-12-29T00:00:00+00:00",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Northern_Expedition_collage.jpg/330px-Northern_Expedition_collage.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "title": "1915 — World War I",
+      "link": "https://en.wikipedia.org/wiki/World_War_I",
+      "source": "Wikipedia",
+      "category": "on-this-day",
+      "summary": "First World War: The French parliament passed a law granting the land occupied by British war graves as \"the free gift of the French people\".",
+      "published": "2026-12-29T00:00:00+00:00",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Bataille_de_Verdun_1916.jpg/330px-Bataille_de_Verdun_1916.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "title": "1913 — Cecil B. DeMille",
+      "link": "https://en.wikipedia.org/wiki/Cecil_B._DeMille",
+      "source": "Wikipedia",
+      "category": "on-this-day",
+      "summary": "Cecil B. DeMille started filming Hollywood's first feature film, The Squaw Man.",
+      "published": "2026-12-29T00:00:00+00:00",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Demille_-_c1920_%283x4_cropped%29.JPG/330px-Demille_-_c1920_%283x4_cropped%29.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "title": "1890 — Sioux Wars",
+      "link": "https://en.wikipedia.org/wiki/Sioux_Wars",
+      "source": "Wikipedia",
+      "category": "on-this-day",
+      "summary": "Sioux Wars: The United States Army killed 250 to 300 Lakota men, women and children at the Wounded Knee Massacre, beginning the Ghost Dance War.",
+      "published": "2026-12-29T00:00:00+00:00",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Charles_Marion_Russell_-_The_Custer_Fight_%281903%29.jpg/330px-Charles_Marion_Russell_-_The_Custer_Fight_%281903%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "title": "1876 — Ashtabula River railroad disaster",
+      "link": "https://en.wikipedia.org/wiki/Ashtabula_River_railroad_disaster",
+      "source": "Wikipedia",
+      "category": "on-this-day",
+      "summary": "A railway bridge collapsed over the Ashtabula River in Ohio, killing 92 people and injuring 64 others on a Lake Shore and Michigan Southern Railway train.",
+      "published": "2026-12-29T00:00:00+00:00",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Ashtabula_Bridge_disaster.jpg/330px-Ashtabula_Bridge_disaster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "title": "1860 — French Navy",
+      "link": "https://en.wikipedia.org/wiki/French_Navy",
+      "source": "Wikipedia",
+      "category": "on-this-day",
+      "summary": "To counter the French Navy's Gloire, the world's first ironclad warship, the Royal Navy launched HMS Warrior, the world's first iron-hulled armoured warship.",
+      "published": "2026-12-29T00:00:00+00:00",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/LOGO_MARINE_NATIONALE_2021.svg/330px-LOGO_MARINE_NATIONALE_2021.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "title": "1845 — Republic of Texas",
+      "link": "https://en.wikipedia.org/wiki/Republic_of_Texas",
+      "source": "Wikipedia",
+      "category": "on-this-day",
+      "summary": "The Republic of Texas was annexed by the United States, becoming the 28th state to be admitted to the Union.",
+      "published": "2026-12-29T00:00:00+00:00",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Flag_of_the_Republic_of_Texas_%281836%E2%80%931839%29.svg/330px-Flag_of_the_Republic_of_Texas_%281836%E2%80%931839%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "title": "1812 — War of 1812",
+      "link": "https://en.wikipedia.org/wiki/War_of_1812",
+      "source": "Wikipedia",
+      "category": "on-this-day",
+      "summary": "War of 1812: In a three-hour single-ship action, HMS Java was captured by USS Constitution off the coast of Brazil.",
+      "published": "2026-12-29T00:00:00+00:00",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/War_of_1812_Montage.jpg/330px-War_of_1812_Montage.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
       "title": "The 5 Roy Lichtenstein Paintings That Define His Market",
       "link": "https://news.artnet.com/market/top-lots-roy-lichtenstein-2693524",
       "source": "Artnet News",
@@ -1539,15 +1663,6 @@
       "category": "finance",
       "summary": "The price of diesel hit an all-time high in September, driven up by the wars in Iran and Ukraine. What's bringing the price down now?",
       "published": "2026-12-24T08:43:50+00:00",
-      "image": null
-    },
-    {
-      "title": "U.S. and China agree to extend their trade truce for 6 months",
-      "link": "https://www.npr.org/2026/12/24/nx-s1-6091110/u-s-china-extend-trade-truce",
-      "source": "NPR Business",
-      "category": "finance",
-      "summary": "The world's two largest economies agreed to keep tariff rates low and ease export restrictions, such as on China's rare earth elements that are essential to the manufacturing of products ranging from electric vehicles to fighter jets and…",
-      "published": "2026-12-24T06:33:05+00:00",
       "image": null
     },
     {
