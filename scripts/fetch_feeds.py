@@ -337,16 +337,21 @@ FEEDS: list[dict[str, str]] = [
         "category": "south-marche",
         "url": "https://www.ansa.it/marche/notizie/marche_rss.xml",
     },
-    # Events — Edinburgh
+    # Events — Edinburgh (cinema, theatre, gigs & arts)
     {
-        "source": "Edinburgh Live What's On",
+        "source": "Edinburgh Guide",
         "category": "events-edinburgh",
-        "url": "https://www.edinburghlive.co.uk/best-in-edinburgh/?service=rss",
+        "url": "https://www.edinburghguide.com/rss.xml",
     },
     {
-        "source": "The Edinburgh Reporter",
+        "source": "SNACK Mag",
         "category": "events-edinburgh",
-        "url": "https://theedinburghreporter.co.uk/feed/",
+        "url": "https://snackmag.co.uk/feed",
+    },
+    {
+        "source": "The Wee Review",
+        "category": "events-edinburgh",
+        "url": "https://theweereview.com/feed/",
     },
     # Events — Glasgow
     {

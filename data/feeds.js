@@ -1,6 +1,6 @@
 window.DAILY_DIGEST_DATA = {
-  "updatedAt": "2026-12-30T12:29:47.076681+00:00",
-  "totalItems": 414,
+  "updatedAt": "2026-12-30T12:59:56.331774+00:00",
+  "totalItems": 422,
   "sources": [
     {
       "source": "BBC Business",
@@ -329,7 +329,7 @@ window.DAILY_DIGEST_DATA = {
       "category": "scotland",
       "url": "https://feeds.bbci.co.uk/news/scotland/rss.xml",
       "ok": true,
-      "count": 3
+      "count": 2
     },
     {
       "source": "The Guardian Scotland",
@@ -402,16 +402,23 @@ window.DAILY_DIGEST_DATA = {
       "count": 6
     },
     {
-      "source": "Edinburgh Live What's On",
+      "source": "Edinburgh Guide",
       "category": "events-edinburgh",
-      "url": "https://www.edinburghlive.co.uk/best-in-edinburgh/?service=rss",
+      "url": "https://www.edinburghguide.com/rss.xml",
       "ok": true,
-      "count": 3
+      "count": 6
     },
     {
-      "source": "The Edinburgh Reporter",
+      "source": "SNACK Mag",
       "category": "events-edinburgh",
-      "url": "https://theedinburghreporter.co.uk/feed/",
+      "url": "https://snackmag.co.uk/feed",
+      "ok": true,
+      "count": 6
+    },
+    {
+      "source": "The Wee Review",
+      "category": "events-edinburgh",
+      "url": "https://theweereview.com/feed/",
       "ok": true,
       "count": 6
     },
@@ -488,22 +495,148 @@ window.DAILY_DIGEST_DATA = {
   ],
   "items": [
     {
-      "title": "Women found dead following house fire in Edinburgh",
-      "link": "https://theedinburghreporter.co.uk/2026/12/women-found-dead-following-house-fire-in-edinburgh/",
-      "source": "The Edinburgh Reporter",
-      "category": "events-edinburgh",
-      "summary": "PHOTO ©2021 The Edinburgh Reporter \" data-large-file=\"https://i0.wp.com/theedinburghreporter.co.uk/wp-content/uploads/2021/07/04072021TERNelsonStSFRS-8.jpg?fit=696%2C464&ssl=1\" /> Police have confirmed that a woman was pronounced dead at…",
-      "published": "2026-12-30T12:23:47+00:00",
-      "image": "https://i0.wp.com/theedinburghreporter.co.uk/wp-content/uploads/2021/07/04072021TERNelsonStSFRS-8.jpg?fit=300%2C200&amp;ssl=1"
-    },
-    {
       "title": "Family sentenced for keeping 84 dogs in squalor",
       "link": "https://www.bbc.co.uk/news/articles/c9vg2z41vn68o?at_medium=RSS&at_campaign=rss",
       "source": "BBC England",
       "category": "england",
-      "summary": "David Parkes, together with his wife and son, kept 84 dogs in poor conditions in Doncaster.",
-      "published": "2026-12-30T12:22:57+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c9b1/live/894c14d0-f2f5-11f1-9563-dd8fe5256796.png"
+      "summary": "David Parkes, together with his wife and son, are indefinitely banned from keeping animals.",
+      "published": "2026-12-30T12:58:44+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f379/live/3f933980-044e-11f2-83aa-1be806eb3ef7.jpg"
+    },
+    {
+      "title": "A Stocking Full of Noodles",
+      "link": "https://snackmag.co.uk/a-stocking-full-of-noodles",
+      "source": "SNACK Mag",
+      "category": "events-edinburgh",
+      "summary": "In a season of enforced positivity, sometimes the only way to stay sane is to crank up something incredibly strange ... The post A Stocking Full of Noodles appeared first on SNACK: Music, film, arts and culture magazine for Scotland .",
+      "published": "2026-12-30T12:57:46+00:00",
+      "image": null
+    },
+    {
+      "title": "Travel warning as snow and ice expected across most of Scotland",
+      "link": "https://www.bbc.co.uk/news/articles/c5399vd1znp3o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Edinburgh",
+      "category": "edinburgh",
+      "summary": "The Met Office has issued a yellow warning for snow and ice that lasts until midnight.",
+      "published": "2026-12-30T12:57:43+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d22a/live/cd6f2480-044e-11f2-b858-7d969661e661.jpg"
+    },
+    {
+      "title": "Mini-Heap",
+      "link": "https://dailynous.com/2026/12/30/mini-heap-745/",
+      "source": "Daily Nous",
+      "category": "philosophy",
+      "summary": "Recent additions to the Heap of Links… Mini-Heap posts usually appear when several new items accumulate in the Heap of Links, a collection of items from […] The post Mini-Heap appeared first on Daily Nous .",
+      "published": "2026-12-30T12:56:31+00:00",
+      "image": null
+    },
+    {
+      "title": "26-year-old Linux glibc flaw gives hackers root on most distros",
+      "link": "https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/",
+      "source": "BleepingComputer",
+      "category": "cybersecurity",
+      "summary": "A 26-year-old local privilege escalation flaw in the GNU C Library (glibc) allows unprivileged local attackers to gain root on default installations of major Linux distributions. [...]",
+      "published": "2026-12-30T12:51:52+00:00",
+      "image": null
+    },
+    {
+      "title": "Comunità energetiche ad Ascoli, Fioravanti 'associazione nel primo semestre'",
+      "link": "https://www.ansa.it/marche/notizie/2026/12/30/comunita-energetiche-ad-ascoli-fioravanti-associazione-nel-primo-semestre_5a549fd1-28e7-4c6c-bd82-ffdcfca7b54f.html",
+      "source": "ANSA Marche",
+      "category": "south-marche",
+      "summary": "Tredici impianti solari tra cimiteri e strutture sportive: procedura di gara in corso",
+      "published": "2026-12-30T12:47:33+00:00",
+      "image": null
+    },
+    {
+      "title": "Rissa in uno chalet a Porto Recanati a giugno, sei denunciati",
+      "link": "https://www.ansa.it/marche/notizie/2026/12/30/rissa-in-uno-chalet-a-porto-recanati-a-giugno-sei-denunciati_bc2715f8-55c4-4c49-9a3c-b07e44a67a35.html",
+      "source": "ANSA Marche",
+      "category": "south-marche",
+      "summary": "Tutti di età compresa tra i 18 e i 24 anni. Dovranno rispondere del reato rissa aggravata",
+      "published": "2026-12-30T12:46:29+00:00",
+      "image": null
+    },
+    {
+      "title": "Bilancio 2026 Carabinieri di Ascoli Piceno, 86 arresti e oltre mille denunce",
+      "link": "https://www.ansa.it/marche/notizie/2026/12/30/bilancio-2026-carabinieri-di-ascoli-piceno-86-arresti-e-oltre-mille-denunce_e86147d6-2221-43f2-b94b-9bbceda30337.html",
+      "source": "ANSA Marche",
+      "category": "south-marche",
+      "summary": "Più controlli sul territorio, reati predatori in calo e maxi sequestro di cocaina",
+      "published": "2026-12-30T12:45:58+00:00",
+      "image": null
+    },
+    {
+      "title": "Glasgow police investigate assault on woman at protest over US attack on Cuba",
+      "link": "https://www.theguardian.com/uk-news/2026/dec/30/glasgow-police-investigate-assault-woman-protest-us-attack-on-cuba",
+      "source": "The Guardian Scotland",
+      "category": "scotland",
+      "summary": "Scuffles broke out in Glasgow between pro-Cuba demonstrators and masked counter-protesters after US strikes on Havana Police are investigating the suspected assault of a woman in Glasgow following disorder during protests over the US’s…",
+      "published": "2026-12-30T12:45:42+00:00",
+      "image": "https://i.guim.co.uk/img/media/e578b8a947847553c5b78b9d4a7561e56b92b9c5/390_0_4320_3456/master/4320.jpg?width=700&quality=85&auto=format&fit=max&s=90cfddf9c3bf2d3fb06e697dec6d402f"
+    },
+    {
+      "title": "Deportation review hearing for mother of Henry Nowak killer",
+      "link": "https://www.bbc.co.uk/news/articles/cm2dd4wnnnpko?at_medium=RSS&at_campaign=rss",
+      "source": "BBC England",
+      "category": "england",
+      "summary": "The review hearing for the mother of Henry Nowak's killer is due next week.",
+      "published": "2026-12-30T12:45:14+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d3d2/live/00bb1510-041d-11f2-a84e-25f0ef83c790.jpg"
+    },
+    {
+      "title": "Quoting Helen Toner",
+      "link": "https://simonwillison.net/2026/Dec/30/helen-toner/",
+      "source": "Simon Willison",
+      "category": "ai",
+      "summary": "If Google's model weights were not stolen, they should make that crystal clear immediately. The current announcement makes it sound like the weights might indeed have been taken, which would be the first known case of this happening to a…",
+      "published": "2026-12-30T12:44:22+00:00",
+      "image": null
+    },
+    {
+      "title": "FCA cash access rules now apply to 14 banks as review demands six key changes",
+      "link": "https://www.glasgowlive.co.uk/news/fca-cash-access-rules-now-35118484",
+      "source": "Glasgow Live",
+      "category": "glasgow",
+      "summary": "A major review warns existing provision falls short and calls for urgent statutory change",
+      "published": "2026-12-30T12:38:29+00:00",
+      "image": "https://i2-prod.glasgowlive.co.uk/news/article35118483.ece/ALTERNATES/s615/0_Banking-Hub-In-Alnwick-Northumberland.jpg"
+    },
+    {
+      "title": "European Union's landmark deforestation law comes into force",
+      "link": "https://www.thelocal.it/20261230/european-unions-landmark-deforestation-law-comes-into-force",
+      "source": "The Local Italy",
+      "category": "italy",
+      "summary": "The European Union's landmark anti-deforestation law, billed as a major step by environmental activists, came into force Wednesday after years of delay.",
+      "published": "2026-12-30T12:33:42+00:00",
+      "image": "https://assets.thelocal.com/cdn-cgi/plain/https://apiwp.thelocal.com/wp-content/uploads/2026/12/AFP__20140218__Par2379896__v1001__MidRes__FranceWeatherStorm.jpg@webp"
+    },
+    {
+      "title": "Luxury group Kering’s shares fall after CEO says top customers are milked like cows – business live",
+      "link": "https://www.theguardian.com/business/live/2026/dec/30/uk-house-price-growth-interest-rates-stock-markets-latest-news-updates",
+      "source": "The Guardian Business",
+      "category": "finance",
+      "summary": "Kering’s shares hit 10-year low after CEO says highest-spending customers are ‘crazies’ In London, the stock market is ending the year on the front foot. The FTSE 100 index of blue-chip shares is up 29 points, or 0.26%, at 10,974 points…",
+      "published": "2026-12-30T12:27:36+00:00",
+      "image": "https://i.guim.co.uk/img/media/b6413c58a7eebac07ada6d5c0e094766d9840dfd/519_435_6025_4823/master/6025.jpg?width=700&quality=85&auto=format&fit=max&s=d56c25182f6486b1f8b58574eeddb399"
+    },
+    {
+      "title": "Brother of Scottish woman murdered by abusive ex scatters ashes on Christmas Day",
+      "link": "https://www.edinburghlive.co.uk/news/edinburgh-news/brother-scottish-woman-murdered-abusive-35118308",
+      "source": "Edinburgh Live",
+      "category": "edinburgh",
+      "summary": "\"It seemed fitting to leave a little piece of her there\"",
+      "published": "2026-12-30T12:25:10+00:00",
+      "image": "https://i2-prod.edinburghlive.co.uk/incoming/article35118273.ece/ALTERNATES/s615/0_Screenshot-647.png"
+    },
+    {
+      "title": "Concerto di Alessandrini in piazza Matteotti, pattinaggio e solidarietà. I primi appuntamenti del nuovo anno",
+      "link": "https://www.cronachefermane.it/2026/12/30/concerto-di-alessandrini-in-piazza-matteotti-pattinaggio-e-solidarieta-i-primi-appuntamenti-del-nuovo-anno/807738/",
+      "source": "Cronache Fermane",
+      "category": "south-marche",
+      "summary": "PORTO SAN GIORGIO - Ecco gli eventi in programma a ridosso del Capodanno",
+      "published": "2026-12-30T12:24:27+00:00",
+      "image": null
     },
     {
       "title": "Met Office warns of ice, snow and delays across Greater Manchester for New Year’s Eve: full forecast & how to get around",
@@ -517,20 +650,29 @@ window.DAILY_DIGEST_DATA = {
     {
       "title": "Police investigating after rival groups clash at Cuba demonstration in Glasgow",
       "link": "https://www.bbc.co.uk/news/articles/cwz003011407o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Scotland",
-      "category": "scotland",
+      "source": "BBC Glasgow",
+      "category": "glasgow",
       "summary": "Scuffles broke out around the city's Buchanan Galleries and Royal Concert Hall on Tuesday, where protestors had gathered for an organised demonstration.",
       "published": "2026-12-30T12:21:35+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0b06/live/bc82e990-0444-11f2-857b-116d6e26972c.jpg"
     },
     {
-      "title": "Emergency services at scene of crash on Chambers Street",
-      "link": "https://theedinburghreporter.co.uk/2026/12/emergency-services-at-scene-of-crash-on-chambers-street/",
-      "source": "The Edinburgh Reporter",
-      "category": "events-edinburgh",
-      "summary": "jrh \" data-image-caption=\" Police Scotland. Photo: Martin P. McAdam www.martinmcadam.com \" data-large-file=\"https://i0.wp.com/theedinburghreporter.co.uk/wp-content/uploads/2020/04/PoliceScotland2020SA907035.jpg?fit=696%2C464&ssl=1\" />…",
-      "published": "2026-12-30T12:17:09+00:00",
-      "image": "https://i0.wp.com/theedinburghreporter.co.uk/wp-content/uploads/2020/04/PoliceScotland2020SA907035.jpg?fit=300%2C200&amp;ssl=1"
+      "title": "Il bilancio approda in Consiglio, tariffe ed imposte bloccate per il 2027. Dai parcheggi 160mila euro per le casse comunali",
+      "link": "https://www.cronachefermane.it/2026/12/30/il-bilancio-approda-in-consiglio-tariffe-ed-imposte-bloccate-per-il-2027-dai-parcheggi-160mila-euro-per-le-casse-comunali/807736/",
+      "source": "Cronache Fermane",
+      "category": "south-marche",
+      "summary": "PORTO SAN GIORGIO - Bruciate le tappe, il bilancio 2027 approda questa sera in Consiglio comunale. L'ultimo bilancio prima delle elezioni amministrative. Non ci sono grosse sorprese all'orizzonte per i contribuenti. L'indirizzo che si è…",
+      "published": "2026-12-30T12:21:23+00:00",
+      "image": null
+    },
+    {
+      "title": "Bet365 boss receives £276m in pay and dividends, taking lifetime earnings past £3bn",
+      "link": "https://www.theguardian.com/business/2026/dec/30/bet365-boss-pay-dividends-earnings-denise-coates-gambling",
+      "source": "The Guardian Business",
+      "category": "finance",
+      "summary": "Denise Coates’s gambling firm reports record revenue of just above £4bn in year to end of March 2026 Britain’s richest businesswoman, the Bet365 tycoon Denise Coates, has awarded herself £276m in pay and dividends, taking her lifetime…",
+      "published": "2026-12-30T12:18:25+00:00",
+      "image": "https://i.guim.co.uk/img/media/0f22f8d4a9fe1bf2427889753ad338156f3b557f/460_1076_1876_1499/master/1876.jpg?width=700&quality=85&auto=format&fit=max&s=e3ce44491d52612d163cc08c1cbc3544"
     },
     {
       "title": "Glasgow hit with further snow warning as Scotland-wide alert in place for Hogmanay",
@@ -549,15 +691,6 @@ window.DAILY_DIGEST_DATA = {
       "summary": "The area has been cordoned off.",
       "published": "2026-12-30T12:14:59+00:00",
       "image": "https://i2-prod.edinburghlive.co.uk/incoming/article35118267.ece/ALTERNATES/s615/0_Screenshot-2026-12-30-120639.png"
-    },
-    {
-      "title": "Travel warning as snow and ice expected across most of Scotland",
-      "link": "https://www.bbc.co.uk/news/articles/c5399vd1znp3o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Edinburgh",
-      "category": "edinburgh",
-      "summary": "The Met Office has issued a yellow warning for snow and ice from 03:00 on Wednesday until midnight.",
-      "published": "2026-12-30T12:02:39+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/038e/live/6b3ea250-0448-11f2-b2f2-99ab563de293.jpg"
     },
     {
       "title": "The Irish Cockneys: An exhibition explores the London’s Irish roots",
@@ -596,15 +729,6 @@ window.DAILY_DIGEST_DATA = {
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7c9d/live/3b146c50-0447-11f2-b2f2-99ab563de293.jpg"
     },
     {
-      "title": "Luxury group Kering’s shares fall after CEO says top customers are milked like cows – business live",
-      "link": "https://www.theguardian.com/business/live/2026/dec/30/uk-house-price-growth-interest-rates-stock-markets-latest-news-updates",
-      "source": "The Guardian Business",
-      "category": "finance",
-      "summary": "Kering’s shares hit 10-year low after CEO says highest-spending customers are ‘crazies’ In London, the stock market is ending the year on the front foot. The FTSE 100 index of blue-chip shares is up 29 points, or 0.26%, at 10,974 points…",
-      "published": "2026-12-30T11:53:39+00:00",
-      "image": "https://i.guim.co.uk/img/media/d4d3190de977ac69d734cfc431916a140032d1de/692_0_4588_3670/master/4588.jpg?width=700&quality=85&auto=format&fit=max&s=9f667aa577442d560db9aba6168da724"
-    },
-    {
       "title": "Five things to never pour down the sink including big pasta mistake",
       "link": "https://www.glasgowlive.co.uk/news/five-things-never-pour-down-35118038",
       "source": "Glasgow Live",
@@ -614,6 +738,15 @@ window.DAILY_DIGEST_DATA = {
       "image": "https://i2-prod.glasgowlive.co.uk/news/article35118037.ece/ALTERNATES/s615/0_Plumber-Repairing-Bathroom-Sink-Pipes-Under-Countertop-With-Wrench-and-Hands-in-Low-Light.jpg"
     },
     {
+      "title": "Liberi nel Vento, si chiude una super stagione 2026",
+      "link": "https://www.cronachefermane.it/2026/12/30/liberi-nel-vento-si-chiude-una-super-stagione-2026/807721/",
+      "source": "Cronache Fermane",
+      "category": "south-marche",
+      "summary": "VELA - Tante le iniziative nel 2027 per festeggiare i 25 anni di attività",
+      "published": "2026-12-30T11:45:55+00:00",
+      "image": null
+    },
+    {
       "title": "New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions",
       "link": "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html",
       "source": "The Hacker News",
@@ -621,6 +754,15 @@ window.DAILY_DIGEST_DATA = {
       "summary": "Cybersecurity researchers have disclosed a new macOS information stealer named RPG Stealer that masquerades as a Google Chrome updater and can harvest a wide range of data from compromised Macs. According to Jamf Threat Labs, the malware…",
       "published": "2026-12-30T11:42:48+00:00",
       "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjgIMvNFeFYpTESKFed9mq736kzf_AsSvjVlPg3SkWI_fzVcGjirEIrABDmHguQ1pfiKnW2RN_ZhXB8QfHkMmbghZ0GIzYEFYfIka3pfAIhIG5e8hnRAXpUbZxfo_Nu2XDFEYYJwDZrU3no1HUwGroklmJnlMcd7l_8sBbPHXFBvqIWnjfwyTLSbeSuk2sT/s1600/chrome-macos.jpg"
+    },
+    {
+      "title": "Bilancio da oltre 5 miliardi, Marcozzi: «Sanità, lavoro e investimenti. Nessuna aumento tasse, la Zes grande opportunità»",
+      "link": "https://www.cronachefermane.it/2026/12/30/bilancio-da-oltre-5-miliardi-marcozzi-sanita-lavoro-e-investimenti-nessuna-aumento-tasse-la-zes-grande-opportunita/807717/",
+      "source": "Cronache Fermane",
+      "category": "south-marche",
+      "summary": "REGIONE - La capogruppo regionale di Forza Italia e presidente della I Commissione Bilancio, Jessica Marcozzi: «Una manovra di responsabilità e sviluppo. Importante il lavoro svolto nel percorso di costruzione del bilancio, con priorità…",
+      "published": "2026-12-30T11:41:38+00:00",
+      "image": null
     },
     {
       "title": "Lavori pubblici, Falconara guarda al 2027: dal Fanesi al nuovo polo scolastico",
@@ -677,15 +819,6 @@ window.DAILY_DIGEST_DATA = {
       "image": "https://i2-prod.glasgowlive.co.uk/news/glasgow-news/article35117751.ece/ALTERNATES/s615/0_Walk-like-a-penguin-BRJPG.jpg"
     },
     {
-      "title": "Hibs announce the departure of Sporting Director Malky Mackay",
-      "link": "https://theedinburghreporter.co.uk/2026/12/hibs-announce-the-departure-of-sporting-director-malky-mackay/",
-      "source": "The Edinburgh Reporter",
-      "category": "events-edinburgh",
-      "summary": "Malky Mackay Hibs Sporting Director \" data-large-file=\"https://i0.wp.com/theedinburghreporter.co.uk/wp-content/uploads/2024/07/Untitled-design-43.png?fit=696%2C464&ssl=1\" /> Hibs Sporting Director Malky Mackay has left the Club. The…",
-      "published": "2026-12-30T11:07:59+00:00",
-      "image": "https://i0.wp.com/theedinburghreporter.co.uk/wp-content/uploads/2024/07/Untitled-design-43.png?fit=300%2C200&amp;ssl=1"
-    },
-    {
       "title": "Partoanalgesia: all’Ast di Fermo nel 2026 una crescita del 28% sul 2025",
       "link": "https://www.cronachefermane.it/2026/12/30/partoanalgesia-allast-di-fermo-nel-2026-una-crescita-del-28-sul-2025/807709/",
       "source": "Cronache Fermane",
@@ -731,15 +864,6 @@ window.DAILY_DIGEST_DATA = {
       "image": "https://storage.ghost.io/c/51/f8/51f871d8-b6be-4a73-b958-0ca4fff0110a/content/images/2026/12/IMG_2948.jpg"
     },
     {
-      "title": "The baby names which remain in fashion",
-      "link": "https://theedinburghreporter.co.uk/2026/12/the-baby-names-which-remain-in-fashion/",
-      "source": "The Edinburgh Reporter",
-      "category": "events-edinburgh",
-      "summary": "Looking west towards St Mary’s Episcopal Cathedral with West Register House Edinburgh glinting in the sunshine. West Register House is a building of the National Records of Scotland, located on Charlotte Square in Edinburgh, Scotland…",
-      "published": "2026-12-30T11:00:00+00:00",
-      "image": "https://i0.wp.com/theedinburghreporter.co.uk/wp-content/uploads/2025/05/SCT_WESTREGISTER04.jpg?fit=300%2C213&amp;ssl=1"
-    },
-    {
       "title": "Documenta, Skulptur Projekte Münster and Site Santa Fe: our pick of the biennials, triennials and festivals of 2027",
       "link": "https://www.theartnewspaper.com/2026/12/30/documenta-skulptur-projekte-munster-and-site-santa-fe-our-pick-of-the-biennials-triennials-and-festivals-of-2027",
       "source": "The Art Newspaper",
@@ -774,15 +898,6 @@ window.DAILY_DIGEST_DATA = {
       "summary": "The Bishop Auckland family's haul was returned on Christmas Day, according to Durham Police.",
       "published": "2026-12-30T10:54:22+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/76ae/live/83684650-043a-11f2-867a-3f6d23f2a099.jpg"
-    },
-    {
-      "title": "Bet365 boss receives £276m in pay and dividends, taking lifetime earnings past £3bn",
-      "link": "https://www.theguardian.com/business/2026/dec/30/bet365-boss-pay-dividends-earnings-denise-coates-gambling",
-      "source": "The Guardian Business",
-      "category": "finance",
-      "summary": "Denise Coates’s gambling firm reports record revenue of just above £4bn in year to end of March 2026 Britain’s richest businesswoman, the Bet365 tycoon Denise Coates, has taken her lifetime earnings beyond £3bn from the global online…",
-      "published": "2026-12-30T10:49:18+00:00",
-      "image": "https://i.guim.co.uk/img/media/0f22f8d4a9fe1bf2427889753ad338156f3b557f/460_1076_1876_1499/master/1876.jpg?width=700&quality=85&auto=format&fit=max&s=e3ce44491d52612d163cc08c1cbc3544"
     },
     {
       "title": "Google says cutting-edge AI code stolen in Christmas hack",
@@ -828,15 +943,6 @@ window.DAILY_DIGEST_DATA = {
       "summary": "The MCA Chicago has made strenuous efforts to give minority artists due prominence but in the wider art world, there is a long way to go",
       "published": "2026-12-30T10:42:26+00:00",
       "image": "https://cdn.sanity.io/images/cxgd3urn/production/55dfff494dba197a47f45d5a78d12baa83b544c8-2000x1334.jpg?w=460"
-    },
-    {
-      "title": "Glasgow Film Theatre shares city's most popular movies after record-breaking year",
-      "link": "https://www.glasgowlive.co.uk/news/glasgow-news/glasgow-film-theatre-shares-citys-35117338",
-      "source": "Glasgow Live",
-      "category": "glasgow",
-      "summary": "The independent cinema saw more than 230,000 admissions in 2026.",
-      "published": "2026-12-30T10:39:48+00:00",
-      "image": "https://i2-prod.glasgowlive.co.uk/incoming/article35117459.ece/ALTERNATES/s615/0_JS180734961-1.jpg"
     },
     {
       "title": "Rome mayor bans fireworks on New Year's Eve",
@@ -893,15 +999,6 @@ window.DAILY_DIGEST_DATA = {
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/33ff/live/f691f330-0433-11f2-b462-6bbda1ac84cb.jpg"
     },
     {
-      "title": "HippFest 2027 to include international film tour",
-      "link": "https://theedinburghreporter.co.uk/2026/12/hippfest-2027-to-include-international-film-tour/",
-      "source": "The Edinburgh Reporter",
-      "category": "events-edinburgh",
-      "summary": "HippFest, Scotland’s only silent film festival set to live accompaniment, will launch an international tour alongside next year’s proceedings. The Festival, named after the Hippodrome Cinema in Bo’ness (recently awarded Cinema of the Year…",
-      "published": "2026-12-30T10:27:38+00:00",
-      "image": "https://i0.wp.com/theedinburghreporter.co.uk/wp-content/uploads/2026/12/Z2cTjKXe820jRES0.png?fit=300%2C200&amp;ssl=1"
-    },
-    {
       "title": "Edinburgh wheelchair users 'excluded' from free bus and tram travel on Hogmanay",
       "link": "https://www.edinburghlive.co.uk/news/edinburgh-news/edinburgh-wheelchair-users-excluded-free-35117387",
       "source": "Edinburgh Live",
@@ -929,15 +1026,6 @@ window.DAILY_DIGEST_DATA = {
       "image": null
     },
     {
-      "title": "Ruggeri (M5s), 'dopo parere Consulta serve nuova legge regionale sulla casa'",
-      "link": "https://www.ansa.it/marche/notizie/2026/12/30/ruggeri-m5s-dopo-parere-consulta-serve-nuova-legge-regionale-sulla_1e17914d-c8ef-4f1c-9a17-afb0d349e1ae.html",
-      "source": "ANSA Marche",
-      "category": "south-marche",
-      "summary": "\"Basta proroghe illegittime, la giunta si assuma le proprie responsabilità\"",
-      "published": "2026-12-30T10:18:03+00:00",
-      "image": null
-    },
-    {
       "title": "Man appears in court accused of murdering 73-year-old at house in North Lanarkshire",
       "link": "https://www.bbc.co.uk/news/articles/c62kkgqweje0o?at_medium=RSS&at_campaign=rss",
       "source": "BBC Glasgow",
@@ -954,24 +1042,6 @@ window.DAILY_DIGEST_DATA = {
       "summary": "CRONACA - Le Forze dell'Ordine a seguito della perquisizione di un autocarro, hanno denunciato in stato di libertà due persone per ricettazione in concorso",
       "published": "2026-12-30T10:17:03+00:00",
       "image": null
-    },
-    {
-      "title": "Ex Fim, previsto l’abbattimento della Cattedrale. L’iter e il futuro della struttura spiegati da Ciarpella",
-      "link": "https://www.cronachefermane.it/2026/12/30/ex-fim-previsto-labbattimento-della-cattedrale-liter-e-il-futuro-della-struttura-spiegati-da-ciarpella/807698/",
-      "source": "Cronache Fermane",
-      "category": "south-marche",
-      "summary": "Porto Sant’Elpidio pronta a salutare la sua “cattedrale sul mare”. La bonifica della ex FIM ad un passo cruciale, prevista nei prossimi mesi l’abbattimento della struttura. Ad annunciarlo nella consueta conferenza di fine anno è stato il…",
-      "published": "2026-12-30T10:16:45+00:00",
-      "image": null
-    },
-    {
-      "title": "Man arrested and charged after police officer injured in Glasgow",
-      "link": "https://www.bbc.co.uk/news/articles/cmdxxn795gewo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Glasgow",
-      "category": "glasgow",
-      "summary": "Pictures posted online showed a large police presence, with several vehicles and an ambulance in attendance.",
-      "published": "2026-12-30T10:07:27+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9b31/live/a93a5c50-02bf-11f2-8f7a-674c63c71558.jpg"
     },
     {
       "title": "Poison-resistant rats are surging in London – here’s what you can do to keep them out of your house",
@@ -1064,24 +1134,6 @@ window.DAILY_DIGEST_DATA = {
       "image": null
     },
     {
-      "title": "Edinburgh revellers gather for 'river of fire' as Hogmanay celebrations kick off",
-      "link": "https://www.edinburghlive.co.uk/news/edinburgh-news/edinburgh-revellers-gather-river-fire-35117148",
-      "source": "Edinburgh Live",
-      "category": "edinburgh",
-      "summary": "\"It was absolutely magical\"",
-      "published": "2026-12-30T09:41:48+00:00",
-      "image": "https://i2-prod.edinburghlive.co.uk/incoming/article35117154.ece/ALTERNATES/s615/0_JS427676949.jpg"
-    },
-    {
-      "title": "Uil Marche, 'anno di vertenze, conquiste sindacali e sfide per il territorio'",
-      "link": "https://www.ansa.it/marche/notizie/2026/12/30/uil-marche-anno-di-vertenze-conquiste-sindacali-e-sfide-per-il-territorio_0d3a3eb7-b0af-404d-a2e5-0e00ffca87a2.html",
-      "source": "ANSA Marche",
-      "category": "south-marche",
-      "summary": "Bilancio in chiaroscuro per il sindacato: \"Restano fragilità nel mercato del lavoro\"",
-      "published": "2026-12-30T09:34:11+00:00",
-      "image": null
-    },
-    {
       "title": "‘You’re risking your life’: experts warn against buying weight-loss drugs from unregulated sellers",
       "link": "https://www.theguardian.com/science/2026/dec/30/experts-warning-weight-loss-drugs-unregulated-online-sellers",
       "source": "The Guardian Business",
@@ -1089,15 +1141,6 @@ window.DAILY_DIGEST_DATA = {
       "summary": "Britons with goal of slimming down urged to resist opting for potentially dangerous, cut-price options While many Britons will start the new year with plans to lose weight, they could be putting their life at risk by sourcing slimming…",
       "published": "2026-12-30T09:33:30+00:00",
       "image": "https://i.guim.co.uk/img/media/4a1e391f4d9dae1e9b4631bcbf0e59aed2cb9281/466_0_4602_3682/master/4602.jpg?width=700&quality=85&auto=format&fit=max&s=23c74e8920f81023e8478568114d20a1"
-    },
-    {
-      "title": "Piceno, preghiera e solidarietà per l'arrivo del nuovo anno nelle diocesi",
-      "link": "https://www.ansa.it/marche/notizie/2026/12/30/piceno-preghiera-e-solidarieta-per-larrivo-del-nuovo-anno-nelle-diocesi_392d90da-1d21-4aab-a0a6-e064f6c8fba6.html",
-      "source": "ANSA Marche",
-      "category": "south-marche",
-      "summary": "Veglia, celebrazioni e Marcia della Pace: il vescovo Palmieri guida gli eventi locali",
-      "published": "2026-12-30T09:29:36+00:00",
-      "image": null
     },
     {
       "title": "Coinbase says Christmas Day hack didn't affect customer funds",
@@ -1118,15 +1161,6 @@ window.DAILY_DIGEST_DATA = {
       "image": "https://www.cronachepicene.it/wp-content/uploads/2026/12/monteprandone-natale-al-cento-per-cento.webp"
     },
     {
-      "title": "Cna Fermo scommette sulle giovani imprese, torna il Premio Cambiamenti",
-      "link": "https://www.cronachefermane.it/2026/12/30/cna-fermo-scommette-sulle-giovani-imprese-torna-il-premio-cambiamenti/807683/",
-      "source": "Cronache Fermane",
-      "category": "south-marche",
-      "summary": "Valorizzare le idee innovative, la creatività e il coraggio di chi ha scelto di fare impresa. È con questo obiettivo che torna il Premio Cambiamenti, il concorso promosso dalla Cna nazionale dedicato alle nuove imprese italiane, che…",
-      "published": "2026-12-30T09:14:16+00:00",
-      "image": null
-    },
-    {
       "title": "London councils maintain ‘inhumane’ policy of rehousing homeless families hundreds of miles away",
       "link": "https://www.theguardian.com/society/2026/dec/30/london-councils-maintain-inhumane-policy-of-rehousing-homeless-families-hundreds-of-miles-away",
       "source": "The Guardian UK",
@@ -1134,24 +1168,6 @@ window.DAILY_DIGEST_DATA = {
       "summary": "Exclusive: Despite PM’s pledge to ban long-distance, out-of-area placements, private sector discharge policy continues London councils have continued the “inhumane” practice of permanently rehousing homeless families hundreds of miles away…",
       "published": "2026-12-30T09:00:16+00:00",
       "image": "https://i.guim.co.uk/img/media/cc0d9d2950b9ec0e034b12720597a3e5e2416d07/375_0_3126_2501/master/3126.jpg?width=700&quality=85&auto=format&fit=max&s=facce771e01e63a261f4f8e1c1bf5110"
-    },
-    {
-      "title": "The seven best films of 2026",
-      "link": "https://theedinburghreporter.co.uk/2026/12/the-seven-best-films-of-2026/",
-      "source": "The Edinburgh Reporter",
-      "category": "events-edinburgh",
-      "summary": "The Odyssey, courtesy of Universal Pictures. \" data-large-file=\"https://i0.wp.com/theedinburghreporter.co.uk/wp-content/uploads/2026/07/IMG_6022-e1797589903169.jpeg?fit=696%2C312&ssl=1\" /> According to our film critic, Lucas V McQueen, the…",
-      "published": "2026-12-30T09:00:00+00:00",
-      "image": "https://i0.wp.com/theedinburghreporter.co.uk/wp-content/uploads/2026/07/IMG_6022-e1797589903169.jpeg?fit=300%2C135&amp;ssl=1"
-    },
-    {
-      "title": "Il Comando Provinciale Carabinieri di Fermo celebra il congedo del Capitano Pasquale di Muzio",
-      "link": "https://www.cronachefermane.it/2026/12/30/il-comando-provinciale-carabinieri-di-fermo-celebra-il-congedo-del-tenente-colonnello-maurizio-laurito/807682/",
-      "source": "Cronache Fermane",
-      "category": "south-marche",
-      "summary": "CARABINIERI - Una carriera che l’interessato ha definito come “Straordinaria”, sia per le esperienze professionali e personali vissute, che per le innumerevoli e gratificanti opportunità legate al servizio svolto",
-      "published": "2026-12-30T08:58:57+00:00",
-      "image": null
     },
     {
       "title": "Today in Italy: A roundup of the latest news on Wednesday",
@@ -1280,15 +1296,6 @@ window.DAILY_DIGEST_DATA = {
       "image": "https://www.cronachepicene.it/wp-content/uploads/2026/12/Acquedotto-Antisismico-dei-Sibillini4-Castelli-e-Perosa.jpg"
     },
     {
-      "title": "A Grottazzolina avvicendamento programmato nel ruolo di vicesindaco: entra Angelini, esce Alici",
-      "link": "https://www.cronachefermane.it/2026/12/30/a-grottazzolina-avvicendamento-programmato-nel-ruolo-di-vicesindaco-entra-angelini-esce-alici/807676/",
-      "source": "Cronache Fermane",
-      "category": "south-marche",
-      "summary": "CAMBIO - Come annunciato dal Sindaco Alberto Antognozzi il giorno dell'insediamento a giugno 2024, a metà mandato c'è stato l'avvicendamento nel ruolo di vicesindaco tra i due consiglieri che avevano ottenuto, a pari merito, il maggior…",
-      "published": "2026-12-30T07:10:40+00:00",
-      "image": null
-    },
-    {
       "title": "Bakerloo line extension gains political backing but new trains deadline looms",
       "link": "https://www.ianvisits.co.uk/articles/bakerloo-line-extension-gains-political-backing-but-new-trains-deadline-looms-95242/",
       "source": "IanVisits",
@@ -1347,7 +1354,7 @@ window.DAILY_DIGEST_DATA = {
       "link": "https://trinkle23897.github.io/beating-neural-nets/",
       "source": "Hacker News",
       "category": "cs",
-      "summary": "Article URL: https://trinkle23897.github.io/beating-neural-nets/ Comments URL: https://news.ycombinator.com/item?id=51115249 Points: 148 # Comments: 60",
+      "summary": "Article URL: https://trinkle23897.github.io/beating-neural-nets/ Comments URL: https://news.ycombinator.com/item?id=51115249 Points: 150 # Comments: 61",
       "published": "2026-12-30T06:35:19+00:00",
       "image": null
     },
@@ -1424,15 +1431,6 @@ window.DAILY_DIGEST_DATA = {
       "image": "https://i.guim.co.uk/img/media/ec63cb16f445d0edfab5627224295056e3e39a62/170_0_6501_5203/master/6501.jpg?width=700&quality=85&auto=format&fit=max&s=b0b722a1ec98135c6f1e2a97aedc3bff"
     },
     {
-      "title": "Sea tragedy survivor recalls horror of three people's deaths",
-      "link": "https://www.bbc.co.uk/news/articles/cqrlgg22jgr2o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC England",
-      "category": "england",
-      "summary": "Richard Shaw tried to help as a girl and two adults were swept to their deaths at Withernsea.",
-      "published": "2026-12-30T05:55:51+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e88e/live/587de3f0-fd37-11f1-bbf3-2f61110603a9.png"
-    },
-    {
       "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
       "link": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
       "source": "The Hacker News",
@@ -1442,11 +1440,20 @@ window.DAILY_DIGEST_DATA = {
       "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjCZZboCFvYOFu6neZitb0zbkVsR8g74jXsUWDbBypUMI1q9QWeYgtrH6tqfUmp23xG8qSuC1jB9yBzw7MDXiDQIxDT4L9cvH8MR69Okbmw0d8v_-MMH6Gaye1rzcwgZ5uiMK14MyXzcAil7qg3bZ7LW8iUPz6boZnA50Fnz_YhlM-COsPxOFJKUWV7VHKj/s1600/cisa-www.jpg"
     },
     {
+      "title": "How a horrific accident gave a Hollywood stuntwoman a new purpose",
+      "link": "https://www.bbc.co.uk/news/articles/cmge3p7j7x7go?at_medium=RSS&at_campaign=rss",
+      "source": "BBC England",
+      "category": "england",
+      "summary": "Olivia Jackson says she has come to terms with her life-changing injuries.",
+      "published": "2026-12-30T05:15:56+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/aa39/live/de7a8b60-f7cf-11f1-9602-df1e2a6c7f07.jpg"
+    },
+    {
       "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
       "link": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
       "source": "Hacker News",
       "category": "cs",
-      "summary": "Article URL: https://twitter.com/GeorgeLubaretsi/status/2138044288638337072 Comments URL: https://news.ycombinator.com/item?id=51114459 Points: 675 # Comments: 272",
+      "summary": "Article URL: https://twitter.com/GeorgeLubaretsi/status/2138044288638337072 Comments URL: https://news.ycombinator.com/item?id=51114459 Points: 695 # Comments: 280",
       "published": "2026-12-30T04:39:27+00:00",
       "image": null
     },
@@ -1869,7 +1876,7 @@ window.DAILY_DIGEST_DATA = {
       "link": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
       "source": "Hacker News",
       "category": "cs",
-      "summary": "Article URL: https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/ Comments URL: https://news.ycombinator.com/item?id=51111927 Points: 300 # Comments: 24",
+      "summary": "Article URL: https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/ Comments URL: https://news.ycombinator.com/item?id=51111927 Points: 302 # Comments: 24",
       "published": "2026-12-29T23:33:38+00:00",
       "image": null
     },
@@ -1932,7 +1939,7 @@ window.DAILY_DIGEST_DATA = {
       "link": "https://hkattelu.com/blog/why-is-everyone-making-the-same-game/",
       "source": "Hacker News",
       "category": "cs",
-      "summary": "Article URL: https://hkattelu.com/blog/why-is-everyone-making-the-same-game/ Comments URL: https://news.ycombinator.com/item?id=51110905 Points: 613 # Comments: 414",
+      "summary": "Article URL: https://hkattelu.com/blog/why-is-everyone-making-the-same-game/ Comments URL: https://news.ycombinator.com/item?id=51110905 Points: 616 # Comments: 417",
       "published": "2026-12-29T22:09:08+00:00",
       "image": null
     },
@@ -1959,7 +1966,7 @@ window.DAILY_DIGEST_DATA = {
       "link": "https://boppreh.com/strings",
       "source": "Hacker News",
       "category": "cs",
-      "summary": "Article URL: https://boppreh.com/strings Comments URL: https://news.ycombinator.com/item?id=51110347 Points: 203 # Comments: 98",
+      "summary": "Article URL: https://boppreh.com/strings Comments URL: https://news.ycombinator.com/item?id=51110347 Points: 206 # Comments: 100",
       "published": "2026-12-29T21:29:12+00:00",
       "image": null
     },
@@ -2099,6 +2106,15 @@ window.DAILY_DIGEST_DATA = {
       "image": null
     },
     {
+      "title": "Echo & The Bunnymen Live at Glasgow Barrowland (December 2026) Review",
+      "link": "https://snackmag.co.uk/echo-the-bunnymen-live-at-the-barrowland-december-2026-review",
+      "source": "SNACK Mag",
+      "category": "events-edinburgh",
+      "summary": "Forty-eight years after forming, Echo and the Bunnymen are still going strong on the live circuit. We caught them playing ... The post Echo & The Bunnymen Live at Glasgow Barrowland (December 2026) Review appeared first on SNACK: Music…",
+      "published": "2026-12-29T18:11:38+00:00",
+      "image": null
+    },
+    {
       "title": "Unusual Double-Doored Temple Unearthed in Greece",
       "link": "https://archaeology.org/news/2026/12/29/unusual-double-doored-temple-unearthed-in-greece/",
       "source": "Archaeology Magazine",
@@ -2126,6 +2142,15 @@ window.DAILY_DIGEST_DATA = {
       "image": null
     },
     {
+      "title": "TOP 5 MUSIC MOMENTS AT EDINBURGH’S HOGMANAY 26/27",
+      "link": "https://snackmag.co.uk/top-5-music-moments-at-edinburghs-hogmanay-26-27",
+      "source": "SNACK Mag",
+      "category": "events-edinburgh",
+      "summary": "UNDERWORLD Headline Hogmanay in the Gardens The UK dance duo are known best for their Trainspotting hit ‘Born Slippy (nuxx)’, ... The post TOP 5 MUSIC MOMENTS AT EDINBURGH’S HOGMANAY 26/27 appeared first on SNACK: Music, film, arts and…",
+      "published": "2026-12-29T17:33:49+00:00",
+      "image": null
+    },
+    {
       "title": "Water supplies restored to thousands of homes after water main burst",
       "link": "https://www.bbc.co.uk/news/articles/c6d9927nl8qpo?at_medium=RSS&at_campaign=rss",
       "source": "BBC Edinburgh",
@@ -2142,15 +2167,6 @@ window.DAILY_DIGEST_DATA = {
       "summary": "Beth Sweeney's mum Christine was diagnosed with MND in 2016, and her dad Phil was found to have a brain tumour two years later.",
       "published": "2026-12-29T17:17:24+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b2fb/live/06e816a0-03a4-11f2-9391-51c9875fea60.jpg"
-    },
-    {
-      "title": "Billionaire's staff cottages plans branded 'feudal'",
-      "link": "https://www.bbc.co.uk/news/articles/cr2kkgql1k2do?at_medium=RSS&at_campaign=rss",
-      "source": "BBC England",
-      "category": "england",
-      "summary": "The plans for Chris Rokos' estate are said to be required for staff who \"need to be available 24/7\".",
-      "published": "2026-12-29T17:03:23+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0d4f/live/fbacac20-0393-11f2-961e-b970dd85c568.jpg"
     },
     {
       "title": "niri v26.12 released",
@@ -2171,6 +2187,15 @@ window.DAILY_DIGEST_DATA = {
       "image": null
     },
     {
+      "title": "Celtic not in 'bad shape' for title run-in - Forrest",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cxj00q7r03rlo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Glasgow",
+      "category": "glasgow",
+      "summary": "Celtic are not in the \"bad shape\" they were at this time last season before going on to win the Scottish title, winger James Forrest has insisted despite falling further behind Rangers.",
+      "published": "2026-12-29T16:47:20+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3d7c/live/70233ed0-03a2-11f2-9391-51c9875fea60.jpg"
+    },
+    {
       "title": "Happy Public Domain Day! Starting in 2027, You Will Be Free to Summon Boris Karloff's 'Frankenstein' and Béla Lugosi's 'Dracula' From the Grave",
       "link": "https://www.smithsonianmag.com/arts-culture/happy-public-domain-day-starting-in-2027-you-will-be-free-to-summon-boris-karloffs-frankenstein-and-bela-lugosis-dracula-from-the-grave-180990117/",
       "source": "Smithsonian Arts",
@@ -2187,15 +2212,6 @@ window.DAILY_DIGEST_DATA = {
       "summary": "The State of Wyoming declared a state of emergency on Monday following multiple cyberattacks, the most recent of which affected government systems this month. [...]",
       "published": "2026-12-29T16:32:43+00:00",
       "image": null
-    },
-    {
-      "title": "Everything you need to know about Italy's 2027 winter sales",
-      "link": "https://www.thelocal.it/20261229/everything-you-need-to-know-about-italys-2027-winter-sales",
-      "source": "The Local Italy",
-      "category": "italy",
-      "summary": "Italy's winter sales period will begin in most regions on January 5th. Here's what you need to know about regional differences and the rules of the country's seasonal discounts.",
-      "published": "2026-12-29T16:21:03+00:00",
-      "image": "https://assets.thelocal.com/cdn-cgi/plain/https://apiwp.thelocal.com/wp-content/uploads/2024/08/Saldi-summer-sales-Italy.jpg@webp"
     },
     {
       "title": "Discount retailer Poundstretcher on brink of administration",
@@ -2339,15 +2355,6 @@ window.DAILY_DIGEST_DATA = {
       "category": "events-london",
       "summary": "You won't be able to catch a train from Angel tube station from this weekend onwards, as it will be an exit-only station at weekends until further notice. Read more ›",
       "published": "2026-12-29T15:00:50+00:00",
-      "image": null
-    },
-    {
-      "title": "Google confirms hackers stole Gemini 4 AI model code in breach",
-      "link": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
-      "source": "BleepingComputer",
-      "category": "cybersecurity",
-      "summary": "Google has disclosed a cybersecurity incident where a threat actor breached a cloud testing environment and stole code from two of its Gemini artificial intelligence models. [...]",
-      "published": "2026-12-29T15:00:16+00:00",
       "image": null
     },
     {
@@ -2529,15 +2536,6 @@ window.DAILY_DIGEST_DATA = {
       "summary": "In the final stretch of 2026, it seemed like every day brought news of another outage, breach, vulnerability, or cyberattack. Not even the world’s biggest companies or government agencies were immune. Over a single week in November…",
       "published": "2026-12-29T10:00:00+00:00",
       "image": null
-    },
-    {
-      "title": "EasyJet's new flight from Edinburgh to magical alternative to Lapland from £40",
-      "link": "https://www.edinburghlive.co.uk/news/easyjets-new-flight-edinburgh-magical-35113050",
-      "source": "Edinburgh Live What's On",
-      "category": "events-edinburgh",
-      "summary": "EasyJet has launched flights from Edinburgh to Tromso, Norway, from £40.99 per person one way, offering a magical Christmas alternative to Lapland with the chance to see the Northern Lights and explore a winter wonderland",
-      "published": "2026-12-29T09:49:46+00:00",
-      "image": "https://i2-prod.getreading.co.uk/incoming/article35113071.ece/ALTERNATES/s615/0_A-view-of-the-dock-at-Tromso-Norwayjpeg.jpg"
     },
     {
       "title": "The must-see exhibitions of 2027: from Rembrandt to Caravaggio and Frida Kahlo",
@@ -2801,15 +2799,6 @@ window.DAILY_DIGEST_DATA = {
       "image": null
     },
     {
-      "title": "'Ice hockey in the Hydro arena can become a festive tradition'",
-      "link": "https://www.bbc.co.uk/news/articles/c6lyy2nkvdd5o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Glasgow",
-      "category": "glasgow",
-      "summary": "The Glasgow Clan will play two fixtures in the Hydro on 30 December and Hogmanay, as part of a plan to grow the sport in Scotland.",
-      "published": "2026-12-28T09:56:33+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/99f8/live/e3a566d0-02e9-11f2-a4a7-53525c6acf58.jpg"
-    },
-    {
       "title": "Rare 140,000-year-old bone reveals new secrets of a mysterious human relative",
       "link": "https://www.sciencedaily.com/releases/2026/12/261220235624.htm",
       "source": "ScienceDaily Anthropology",
@@ -2826,6 +2815,15 @@ window.DAILY_DIGEST_DATA = {
       "summary": "Consumers have various rights for returns, exchanges or refunds - but shops often go the extra mile at this time of year.",
       "published": "2026-12-28T09:25:52+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3a3c/live/01c56390-f48f-11f1-95e4-7551c3b45a6e.jpg"
+    },
+    {
+      "title": "Four-Day Hogmanay Festival 2026-2027 Gets Ready to Fire Up the Torchlights",
+      "link": "https://edinburghguide.com/news/22200-four-day-hogmanay-festival-2026-2027-gets-ready-to-fire-up-the-torchlights",
+      "source": "Edinburgh Guide",
+      "category": "events-edinburgh",
+      "summary": "Four-Day Hogmanay Festival 2026-2027 Gets Ready to Fire Up the Torchlights Image edg Mon, 28 Dec '26 9.00am The vikings from Shetland’s South Mainland Up Helly Aa' Jarl Squad will be polishing up their helmets and unfurling their chain…",
+      "published": "2026-12-28T09:00:19+00:00",
+      "image": "https://edinburghguide.com/sites/default/files/styles/max_870/public/2026/20231231_EdHogmanay_02-Fireworks-10pm11pm_HR003-ed.jpg?itok=KWTzwpWy"
     },
     {
       "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
@@ -2882,15 +2880,6 @@ window.DAILY_DIGEST_DATA = {
       "image": null
     },
     {
-      "title": "Rail passengers urged to avoid Sunday travel across northern England and to Scotland",
-      "link": "https://www.theguardian.com/uk-news/2026/dec/27/rail-passengers-avoid-travel-northern-england-scotland",
-      "source": "The Guardian Scotland",
-      "category": "scotland",
-      "summary": "Strike action and train crew shortages expected to cause significant disruption, particularly on east coast mainline Rail passengers have been advised to avoid travelling on Sunday across northern England and on routes into Scotland due to…",
-      "published": "2026-12-27T15:28:41+00:00",
-      "image": "https://i.guim.co.uk/img/media/c6fc989eba21f3d77168bdf4281c4a09eea56b1a/70_0_4201_3361/master/4201.jpg?width=700&quality=85&auto=format&fit=max&s=7c87006ee863b2eaa919ce4356cdb69a"
-    },
-    {
       "title": "Exciting Hogmanay events in Glasgow with tickets still available",
       "link": "https://www.glasgowlive.co.uk/whats-on/exciting-hogmanay-events-glasgow-tickets-35109399",
       "source": "Glasgow Live What's On",
@@ -2942,15 +2931,6 @@ window.DAILY_DIGEST_DATA = {
       "category": "ai",
       "summary": "Endings and Beginnings Armin Ronacher's end-of-year review of the current state of agentic engineering and what needs to come next. There's a lot to think about in this one. I share Armin's concern that the people who have opted out of…",
       "published": "2026-12-27T11:54:04+00:00",
-      "image": null
-    },
-    {
-      "title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
-      "link": "https://simonwillison.net/2026/Dec/27/hn-51072289/",
-      "source": "Simon Willison",
-      "category": "ai",
-      "summary": "My comment on You Can't Force People to Fix Things: An Interview with Colin Percival — Hacker News. Since I started leaning hard into coding agents, I have noticed that my tolerance for technical debt has gone WAY down. It used to be that…",
-      "published": "2026-12-27T10:05:56+00:00",
       "image": null
     },
     {
@@ -3071,24 +3051,6 @@ window.DAILY_DIGEST_DATA = {
       "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltc7b6e3fa835daba6/6b2c208f41cbf41d5ea3816e/boring-easy-freshsplash-getty-1496098052.jpg?width=720&quality=80&disable=upscale"
     },
     {
-      "title": "Three Edinburgh restaurants named in new Michelin Guide as Scottish eateries shine",
-      "link": "https://www.edinburghlive.co.uk/best-in-edinburgh/restaurants-bars/three-edinburgh-restaurants-named-new-35103054",
-      "source": "Edinburgh Live What's On",
-      "category": "events-edinburgh",
-      "summary": "Three Edinburgh restaurants made the Guide.",
-      "published": "2026-12-24T14:28:18+00:00",
-      "image": "https://i2-prod.edinburghlive.co.uk/incoming/article35103013.ece/ALTERNATES/s615/1_Screenshot-2026-12-24-at-134925-Picsart-CropImage.jpg"
-    },
-    {
-      "title": "Mini-Heap",
-      "link": "https://dailynous.com/2026/12/24/mini-heap-744/",
-      "source": "Daily Nous",
-      "category": "philosophy",
-      "summary": "New links… Mini-Heap posts usually appear when several new items accumulate in the Heap of Links, a collection of items from around the web that may […] The post Mini-Heap appeared first on Daily Nous .",
-      "published": "2026-12-24T13:55:44+00:00",
-      "image": null
-    },
-    {
       "title": "Crime and Punishment in Maigret",
       "link": "https://blog.apaonline.org/2026/12/24/crime-and-punishment-in-maigret/",
       "source": "Blog of the APA",
@@ -3132,6 +3094,15 @@ window.DAILY_DIGEST_DATA = {
       "summary": "Everybody weighs up risks, whether trivial or life-changing. Here’s a radically better way to understand what risk is - by Duncan Pritchard Read on Aeon",
       "published": "2026-12-24T11:00:00+00:00",
       "image": "https://images.aeonmedia.co/images/911607cc-e88d-4daf-b39e-5da431d46957/essay-dynamite.jpg?width=1200&quality=75&format=auto"
+    },
+    {
+      "title": "Scrooge The Musical (Review) 4 Stars",
+      "link": "https://snackmag.co.uk/scrooge-the-musical-review-4-stars",
+      "source": "SNACK Mag",
+      "category": "events-edinburgh",
+      "summary": "In a show that is the epitome of lavish, Christmas Carol, an often performed alternative to pantomime sweeps in its ... The post Scrooge The Musical (Review) 4 Stars appeared first on SNACK: Music, film, arts and culture magazine for…",
+      "published": "2026-12-24T10:10:06+00:00",
+      "image": null
     },
     {
       "title": "Ashurbanipal's Collection of Sumerian and Babylonian Proverbs: Preserving the Knowledge of the Past for the Future",
@@ -3314,15 +3285,6 @@ window.DAILY_DIGEST_DATA = {
       "image": "https://images.aeonmedia.co/images/379a23d7-0e71-4f26-8863-d3bb6ed9c6f3/penny-here-landscape-1-v2.jpg?width=1200&quality=75&format=auto"
     },
     {
-      "title": "I visited Edinburgh's Christmas market on the busiest night of the year — I'd go back in a heartbeat",
-      "link": "https://www.edinburghlive.co.uk/best-in-edinburgh/whats-on-news/visited-edinburghs-christmas-market-busiest-35095168",
-      "source": "Edinburgh Live What's On",
-      "category": "events-edinburgh",
-      "summary": "Despite the warnings of massive queues and eye-watering prices, I decided to brave Princes Street Gardens on the Saturday before Christmas to see what it's really like.",
-      "published": "2026-12-23T10:55:02+00:00",
-      "image": "https://i2-prod.edinburghlive.co.uk/incoming/article35094530.ece/ALTERNATES/s615/0_Screenshot-26.png"
-    },
-    {
       "title": "Animating worlds",
       "link": "https://openai.com/index/animating-worlds",
       "source": "OpenAI News",
@@ -3494,6 +3456,15 @@ window.DAILY_DIGEST_DATA = {
       "image": "https://www.thisiscolossal.com/wp-content/uploads/2026/12/poh-sin-5.jpg"
     },
     {
+      "title": "La Clique Noël, Palais du Variété Edinburgh, Review",
+      "link": "https://edinburghguide.com/reviews/circus/la-clique-noel-palais-du-variete-edinburgh-review-22199",
+      "source": "Edinburgh Guide",
+      "category": "events-edinburgh",
+      "summary": "Four-Day Hogmanay Festival 2026-2027 Gets Ready to Fire Up the Torchlights Image edg Mon, 28 Dec '26 9.00am The vikings from Shetland’s South Mainland Up Helly Aa' Jarl Squad will be polishing up their helmets and unfurling their chain…",
+      "published": "2026-12-21T19:19:13+00:00",
+      "image": "https://edinburghguide.com/sites/default/files/styles/max_870/public/2026/20231231_EdHogmanay_02-Fireworks-10pm11pm_HR003-ed.jpg?itok=KWTzwpWy"
+    },
+    {
       "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
       "link": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
       "source": "Hugging Face",
@@ -3575,6 +3546,15 @@ window.DAILY_DIGEST_DATA = {
       "image": null
     },
     {
+      "title": "Cinders! – Scottish Ballet (2026, part 2), Festival Theatre Edinburgh, Review",
+      "link": "https://edinburghguide.com/reviews/dance/cinders-scottish-ballet-2026-part-2-festival-theatre-edinburgh-review-22198",
+      "source": "Edinburgh Guide",
+      "category": "events-edinburgh",
+      "summary": "Four-Day Hogmanay Festival 2026-2027 Gets Ready to Fire Up the Torchlights Image edg Mon, 28 Dec '26 9.00am The vikings from Shetland’s South Mainland Up Helly Aa' Jarl Squad will be polishing up their helmets and unfurling their chain…",
+      "published": "2026-12-19T16:04:58+00:00",
+      "image": "https://edinburghguide.com/sites/default/files/styles/max_870/public/2026/20231231_EdHogmanay_02-Fireworks-10pm11pm_HR003-ed.jpg?itok=KWTzwpWy"
+    },
+    {
       "title": "A 72-year-old invention could unlock more powerful quantum computers",
       "link": "https://www.sciencedaily.com/releases/2026/12/261215010444.htm",
       "source": "ScienceDaily CS",
@@ -3645,6 +3625,15 @@ window.DAILY_DIGEST_DATA = {
       "summary": "The alumni-founded startup’s phone-sized chip has analyzed 75 million distinct combinations of microbes to help develop treatments and other products.",
       "published": "2026-12-18T16:00:00+00:00",
       "image": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202612/MIT_Concerto-Bio-01-press.jpg?itok=oFdPHHfu"
+    },
+    {
+      "title": "Colum Findlay On Inclusion, Fairy Flinty in Ayr Gaiety Theatre’s Dick Whittington [Interview]",
+      "link": "https://snackmag.co.uk/colum-findlay-plays-fairy-flinty-in-ayr-gaiety-theatres-production-of-dick-whittington-interview",
+      "source": "SNACK Mag",
+      "category": "events-edinburgh",
+      "summary": "Ayr Gaiety have a strong tradition of inclusion, having been the first to fully integrate D/deaf performer, Bea Webster-Mockett, at ... The post Colum Findlay On Inclusion, Fairy Flinty in Ayr Gaiety Theatre’s Dick Whittington [Interview]…",
+      "published": "2026-12-18T15:02:50+00:00",
+      "image": null
     },
     {
       "title": "The Ten Best Children's Books of 2026",
@@ -3728,6 +3717,15 @@ window.DAILY_DIGEST_DATA = {
       "image": "https://th-thumbnailer.cdn-si-edu.com/X6No6zsP2sxLeSxE3BcO3os1I8k=/420x240/filters:focal(750x500:751x501)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/50/d0/50d066cd-9a36-46a1-bf9e-f758033c80a2/auctions2.png"
     },
     {
+      "title": "Tinlicker’s Micha Heyboer on Artificial Intelligence, Vibes v Maths, and Not Killing Each Other",
+      "link": "https://snackmag.co.uk/tinlickers-micha-heyboer-on-artificial-intelligence-vibes-v-maths-and-not-killing-each-other",
+      "source": "SNACK Mag",
+      "category": "events-edinburgh",
+      "summary": "Last December, SNACK spoke to Jordi van Achthoven on the day Tinlicker finished their fourth album, Dreams of the Machine. ... The post Tinlicker’s Micha Heyboer on Artificial Intelligence, Vibes v Maths, and Not Killing Each Other…",
+      "published": "2026-12-17T12:03:51+00:00",
+      "image": null
+    },
+    {
       "title": "Ancient “penis worms” hold genetic secrets from the dawn of animal life",
       "link": "https://www.sciencedaily.com/releases/2026/12/261217005629.htm",
       "source": "ScienceDaily Anthropology",
@@ -3791,6 +3789,24 @@ window.DAILY_DIGEST_DATA = {
       "image": null
     },
     {
+      "title": "Close-up and Mind-bending Experiments on 17th MagicFest Menu",
+      "link": "https://edinburghguide.com/news/22197-close-up-and-mind-bending-experiments-on-17th-magicfest-menu",
+      "source": "Edinburgh Guide",
+      "category": "events-edinburgh",
+      "summary": "Four-Day Hogmanay Festival 2026-2027 Gets Ready to Fire Up the Torchlights Image edg Mon, 28 Dec '26 9.00am The vikings from Shetland’s South Mainland Up Helly Aa' Jarl Squad will be polishing up their helmets and unfurling their chain…",
+      "published": "2026-12-15T21:06:16+00:00",
+      "image": "https://edinburghguide.com/sites/default/files/styles/max_870/public/2026/20231231_EdHogmanay_02-Fireworks-10pm11pm_HR003-ed.jpg?itok=KWTzwpWy"
+    },
+    {
+      "title": "Cinders! – Scottish Ballet (2026), Festival Theatre Edinburgh, Review",
+      "link": "https://edinburghguide.com/reviews/theatre/cinders-scottish-ballet-2026-festival-theatre-edinburgh-review-22196",
+      "source": "Edinburgh Guide",
+      "category": "events-edinburgh",
+      "summary": "Four-Day Hogmanay Festival 2026-2027 Gets Ready to Fire Up the Torchlights Image edg Mon, 28 Dec '26 9.00am The vikings from Shetland’s South Mainland Up Helly Aa' Jarl Squad will be polishing up their helmets and unfurling their chain…",
+      "published": "2026-12-15T15:32:55+00:00",
+      "image": "https://edinburghguide.com/sites/default/files/styles/max_870/public/2026/20231231_EdHogmanay_02-Fireworks-10pm11pm_HR003-ed.jpg?itok=KWTzwpWy"
+    },
+    {
       "title": "One of the most critical Windows vulnerabilities ever keeps getting hammered",
       "link": "https://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered/",
       "source": "Ars Technica Tech",
@@ -3815,6 +3831,33 @@ window.DAILY_DIGEST_DATA = {
       "category": "cs",
       "summary": "Stanford researchers have discovered that niobium phosphide becomes better at conducting electricity as it shrinks, defying the limitations of conventional copper wiring. The breakthrough could unlock a new generation of smaller, more…",
       "published": "2026-12-14T11:31:17+00:00",
+      "image": null
+    },
+    {
+      "title": "Glasgow Film Festival Reveals 2027 Opening Gala and the Inaugural Lord Provost of Glasgow Gala",
+      "link": "https://www.theweereview.com/news/glasgow-film-festival-reveals-2027-opening-gala-and-the-inaugural-lord-provost-of-glasgow-gala/",
+      "source": "The Wee Review",
+      "category": "events-edinburgh",
+      "summary": "Both featured films made by Scottish talent and filmed in the city",
+      "published": "2026-12-13T15:24:07+00:00",
+      "image": null
+    },
+    {
+      "title": "RSNO, Pictures at an Exhibition, Usher Hall, Review",
+      "link": "https://edinburghguide.com/reviews/music/rsno-pictures-at-an-exhibition-usher-hall-review-22195",
+      "source": "Edinburgh Guide",
+      "category": "events-edinburgh",
+      "summary": "Four-Day Hogmanay Festival 2026-2027 Gets Ready to Fire Up the Torchlights Image edg Mon, 28 Dec '26 9.00am The vikings from Shetland’s South Mainland Up Helly Aa' Jarl Squad will be polishing up their helmets and unfurling their chain…",
+      "published": "2026-12-12T21:40:04+00:00",
+      "image": "https://edinburghguide.com/sites/default/files/styles/max_870/public/2026/20231231_EdHogmanay_02-Fireworks-10pm11pm_HR003-ed.jpg?itok=KWTzwpWy"
+    },
+    {
+      "title": "Granite Noir Announces 2027 Programme",
+      "link": "https://www.theweereview.com/news/granite-noir-announces-2027-programme/",
+      "source": "The Wee Review",
+      "category": "events-edinburgh",
+      "summary": "David Wilson, JD Kirk and Chris Brookmyre headline Aberdeen's Crime Writing Festival",
+      "published": "2026-12-12T00:49:24+00:00",
       "image": null
     },
     {
@@ -3980,6 +4023,15 @@ window.DAILY_DIGEST_DATA = {
       "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg-X8FhyYIhvs16W1IHaTUl1VQ_lL-WPOvPDLWxQfPmf_HZ6PhtgTcZDIoe8D_r9ZMRXTOFsHF6fnMPyLFvWjfse7Q9lgfC3bVnvfd0kspchN_tVHsd3-8gb4cSZlxp-2RGTnrJQAieuC4VYfT4D3MNJxM6_orFEjF72Wu1tmluvmrPKZpJev_QHykYSDU/s72-w400-h225-c/Hercules%201997%20-%20gods%20-%2004.20.jpg"
     },
     {
+      "title": "Samizdat Eastern European Film Festival",
+      "link": "https://www.theweereview.com/news/samizdat-eastern-european-film-festival-2/",
+      "source": "The Wee Review",
+      "category": "events-edinburgh",
+      "summary": "Eastern European Film Festival returns for its triumphant fifth anniversary",
+      "published": "2026-11-08T20:02:48+00:00",
+      "image": null
+    },
+    {
       "title": "New Research Tests Whether AI Models Know Their Own Thoughts",
       "link": "https://www.quantamagazine.org/new-research-tests-whether-ai-models-know-their-own-thoughts-20261104/",
       "source": "Quanta CS",
@@ -3989,6 +4041,15 @@ window.DAILY_DIGEST_DATA = {
       "image": "https://www.quantamagazine.org/wp-content/uploads/2026/11/LLMIntrospection-crKristinaArmitage-Default.webp"
     },
     {
+      "title": "French Film Festival UK 2026",
+      "link": "https://www.theweereview.com/preview/french-film-festival-uk-2026/",
+      "source": "The Wee Review",
+      "category": "events-edinburgh",
+      "summary": "We look forward to the 34th edition of the UK's celebration of francophone cinema",
+      "published": "2026-11-01T16:53:20+00:00",
+      "image": null
+    },
+    {
       "title": "Sibyls and Sibylline oracles. 4. The Renaissance",
       "link": "https://kiwihellenist.blogspot.com/2026/10/sibyls-4.html",
       "source": "Kiwi Hellenist",
@@ -3996,6 +4057,24 @@ window.DAILY_DIGEST_DATA = {
       "summary": "1. Sibyls | 2. Sibylline books | 3. Sibylline oracles | 4. The Renaissance The Sibyls were thoroughly christianised after Lactantius finished with them. He successfully reimagined them as virtuous pagans of the distant past. Most later…",
       "published": "2026-10-30T02:30:54.387000+00:00",
       "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj6XCKxIEZE-NIhST_yl-S5Cv0WMzZpznypQ4pVoUqBFPfSpjTVLFeIb0CeEcf5Iv2pnVG9IZIDaqCVhkKzNY9HoUsARbGXQ47rDE96hwvC0QMo5E3vySOhnSRohlqO2rPV1RFvCrblh7klbH7cAyVUCKvSpFncoI0RP6x_It7AiTS1OeomwvZFBDTTp2U/s72-w400-h291-c/Lippi%20-%20Carafa%20Chapel%20-%20Delphic%20Sibyl.jpg"
+    },
+    {
+      "title": "Joz Norris",
+      "link": "https://www.theweereview.com/interview/joz-norris-2/",
+      "source": "The Wee Review",
+      "category": "events-edinburgh",
+      "summary": "'I think it's worth experimenting with these things'. We spoke to Joz Norris about his new independently-produced sitcom pilot",
+      "published": "2026-10-28T16:38:27+00:00",
+      "image": null
+    },
+    {
+      "title": "Scotland’s First Warriors",
+      "link": "https://www.theweereview.com/opinion/scotlands-first-warriors/",
+      "source": "The Wee Review",
+      "category": "events-edinburgh",
+      "summary": "The rise of prehistoric warriors in Scotland reveals brutal and bloody territorial battles",
+      "published": "2026-10-22T17:35:16+00:00",
+      "image": null
     },
     {
       "title": "Sibyls and Sibylline oracles. 3. The Sibylline oracles",
