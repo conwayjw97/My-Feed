@@ -1,6 +1,6 @@
 window.DAILY_DIGEST_DATA = {
-  "updatedAt": "2026-12-30T13:09:31.596898+00:00",
-  "totalItems": 477,
+  "updatedAt": "2026-12-30T17:24:28.261110+00:00",
+  "totalItems": 482,
   "sources": [
     {
       "source": "BBC Business",
@@ -223,9 +223,8 @@ window.DAILY_DIGEST_DATA = {
       "source": "Hacker News",
       "category": "cs",
       "url": "https://hnrss.org/frontpage?points=100",
-      "ok": false,
-      "error": "<urlopen error timed out>",
-      "count": 0
+      "ok": true,
+      "count": 6
     },
     {
       "source": "IEEE Spectrum",
@@ -260,7 +259,7 @@ window.DAILY_DIGEST_DATA = {
       "category": "cybersecurity",
       "url": "https://krebsonsecurity.com/feed/",
       "ok": true,
-      "count": 6
+      "count": 5
     },
     {
       "source": "BleepingComputer",
@@ -407,7 +406,7 @@ window.DAILY_DIGEST_DATA = {
       "category": "scotland",
       "url": "https://www.theguardian.com/uk/scotland/rss",
       "ok": true,
-      "count": 6
+      "count": 5
     },
     {
       "source": "BBC England",
@@ -421,14 +420,14 @@ window.DAILY_DIGEST_DATA = {
       "category": "uk",
       "url": "https://feeds.bbci.co.uk/news/uk/rss.xml",
       "ok": true,
-      "count": 5
+      "count": 3
     },
     {
       "source": "The Guardian UK",
       "category": "uk",
       "url": "https://www.theguardian.com/uk-news/rss",
       "ok": true,
-      "count": 2
+      "count": 5
     },
     {
       "source": "ANSA Italy",
@@ -566,6 +565,645 @@ window.DAILY_DIGEST_DATA = {
   ],
   "items": [
     {
+      "title": "Google says the Gemini hack was material. It hasn’t said why",
+      "link": "https://www.cnbc.com/2026/12/30/google-says-the-gemini-hack-was-material-it-hasnt-said-why.html",
+      "source": "CNBC",
+      "category": "finance",
+      "summary": "In disclosing a hack related to its Gemini models, Alphabet chose to go the SEC route.",
+      "published": "2026-12-30T17:20:35+00:00",
+      "image": null
+    },
+    {
+      "title": "Former deputy head charged with drug trafficking",
+      "link": "https://www.bbc.co.uk/news/articles/cwjddx581707o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC England",
+      "category": "england",
+      "summary": "Danielle Fox, 40, was charged as part of an investigation into \"serious organised crime\".",
+      "published": "2026-12-30T17:16:24+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/766b/live/dc4a42a0-046c-11f2-bf77-69cfcc2b6d8b.png"
+    },
+    {
+      "title": "Viola divieto di avvicinamento alla ex in un pub, arrestato un 38enne",
+      "link": "https://www.ansa.it/marche/notizie/2026/12/30/viola-divieto-di-avvicinamento-alla-ex-in-un-pub-arrestato-un-38enne_352c461a-fcb9-4907-98ea-19db95a8cc6b.html",
+      "source": "ANSA Marche",
+      "category": "south-marche",
+      "summary": "Fermato dai carabinieri ad Ascoli dopo allarme al 112, convalida e domiciliari per l'uomo",
+      "published": "2026-12-30T17:06:47+00:00",
+      "image": null
+    },
+    {
+      "title": "The London Buzz – 30th Dec 2026",
+      "link": "https://www.ianvisits.co.uk/articles/the-london-buzz-30th-dec-2026-95334/",
+      "source": "IanVisits",
+      "category": "events-london",
+      "summary": "Today’s London news round-up: Read more ›",
+      "published": "2026-12-30T17:00:38+00:00",
+      "image": null
+    },
+    {
+      "title": "NHS has used private ambulance firms to respond to millions of 999 calls",
+      "link": "https://www.theguardian.com/society/2026/dec/30/nhs-ambulance-services-private-firms-emergency-999-calls",
+      "source": "The Guardian UK",
+      "category": "uk",
+      "summary": "Politicians, unions and campaigners warn health service is ‘dangerously dependent’ on for-profit providers Overstretched NHS ambulance services are so short of crews that they have used private firms to respond to millions of 999 calls, a…",
+      "published": "2026-12-30T17:00:26+00:00",
+      "image": "https://i.guim.co.uk/img/media/34ffdb4acdb3bafdc2f20bad2f7a65773f241bd1/508_0_2916_2333/master/2916.jpg?width=700&quality=85&auto=format&fit=max&s=3b58e1c54096cfc97b6e1b2d2e3820bb"
+    },
+    {
+      "title": "Luxury group Kering CEO ‘truly sorry’ after saying top Gucci customers are milked like cows – business live",
+      "link": "https://www.theguardian.com/business/live/2026/dec/30/uk-house-price-growth-interest-rates-stock-markets-latest-news-updates",
+      "source": "The Guardian UK",
+      "category": "uk",
+      "summary": "Kering’s shares hit 10-year low after CEO says highest-spending customers are ‘crazies’ Boss of Gucci owner says top customers are ‘milked like cows’ in leaked video In London, the stock market is ending the year on the front foot. The…",
+      "published": "2026-12-30T17:00:09+00:00",
+      "image": "https://i.guim.co.uk/img/media/b6413c58a7eebac07ada6d5c0e094766d9840dfd/519_435_6025_4823/master/6025.jpg?width=700&quality=85&auto=format&fit=max&s=d56c25182f6486b1f8b58574eeddb399"
+    },
+    {
+      "title": "Family sentenced for keeping 84 dogs in squalor",
+      "link": "https://www.bbc.co.uk/news/articles/c9vg2z41vn68o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC England",
+      "category": "england",
+      "summary": "David Parkes, together with his wife and son, are indefinitely banned from keeping animals.",
+      "published": "2026-12-30T16:55:03+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/98db/live/26a15d20-0454-11f2-b462-6bbda1ac84cb.jpg"
+    },
+    {
+      "title": "Yorkshire family sentenced for keeping 84 dogs in ‘filth and squalor’",
+      "link": "https://www.theguardian.com/world/2026/dec/30/yorkshire-family-sentenced-for-keeping-84-dogs-in-filth-and-squalor",
+      "source": "The Guardian UK",
+      "category": "uk",
+      "summary": "One officer who attended house of David and Delphine Parkes last year vomited as the smell was so bad A family that kept 84 dogs in “horrific” conditions in a house near Doncaster have been banned from keeping animals for life. David…",
+      "published": "2026-12-30T16:49:05+00:00",
+      "image": "https://i.guim.co.uk/img/media/2c967780ffc3dfc56371690ace31663513030eef/55_821_2872_2297/master/2872.jpg?width=700&quality=85&auto=format&fit=max&s=6265bafab34e66bbcbd9cffeec2983fc"
+    },
+    {
+      "title": "Biancani, 'bene Strade sicure, personale sia impiegato in zone critiche'",
+      "link": "https://www.ansa.it/marche/notizie/2026/12/30/biancani-bene-strade-sicure-personale-sia-impiegato-in-zone-critiche_ae2a8b27-dbed-4a74-bfbf-2a6de81a5186.html",
+      "source": "ANSA Marche",
+      "category": "south-marche",
+      "summary": "\"Merito della nostra mozione. Città è sicura, ma non dobbiamo abbassare la guardia\"",
+      "published": "2026-12-30T16:47:34+00:00",
+      "image": null
+    },
+    {
+      "title": "LEGO's Harry Potter Hedwig set available for £2.10 instead of £18 amid new TV show",
+      "link": "https://www.manchestereveningnews.co.uk/whats-on/legos-harry-potter-hedwig-set-35110973",
+      "source": "MEN What's On",
+      "category": "events-manchester",
+      "summary": "\"This was the perfect present for my Harry Potter-loving 6-year-old.\"",
+      "published": "2026-12-30T16:46:00+00:00",
+      "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35111112.ece/ALTERNATES/s615/0_Screenshot-2026-12-28-123605.png"
+    },
+    {
+      "title": "Pedemontana delle Marche, Acquaroli 'opera cambierà le aree interne'",
+      "link": "https://www.ansa.it/marche/notizie/2026/12/30/pedemontana-delle-marche-acquaroli-opera-cambiera-le-aree-interne_89be96c7-be2a-4064-906a-40321fe16c65.html",
+      "source": "ANSA Marche",
+      "category": "south-marche",
+      "summary": "Sopralluogo stamani tra Camerino e Muccia. Baldelli: \"leva di sviluppo per i territori\"",
+      "published": "2026-12-30T16:35:20+00:00",
+      "image": null
+    },
+    {
+      "title": "Badenoch and Farage criticised for silence over US attack on Cuba",
+      "link": "https://www.theguardian.com/politics/2026/dec/30/badenoch-farage-criticised-for-silence-us-attack-on-cuba",
+      "source": "The Guardian UK",
+      "category": "uk",
+      "summary": "Tory and Reform leaders accused of being ‘remarkably relaxed’ about violation of national sovereignty US attack on Cuba – latest updates Kemi Badenoch and Nigel Farage have been criticised for their silence over Donald Trump’s attack on…",
+      "published": "2026-12-30T16:34:47+00:00",
+      "image": "https://i.guim.co.uk/img/media/66d95439eb583b9dbfca50c1a75684f185a8443f/0_0_5000_4000/master/5000.jpg?width=700&quality=85&auto=format&fit=max&s=fa30554302e63c89da54d99aff74e11c"
+    },
+    {
+      "title": "Un'aula studio a Torrette, ok del Comune di Ancona al progetto",
+      "link": "https://www.ansa.it/marche/notizie/2026/12/30/unaula-studio-a-torrette-ok-del-comune-di-ancona-al-progetto_69c9875d-08e3-48af-b42d-af61e08dbb0f.html",
+      "source": "ANSA Marche",
+      "category": "south-marche",
+      "summary": "I locali del Comune scelti perché vicino alla facoltà di Medicina e all'ospedale regionale",
+      "published": "2026-12-30T16:33:07+00:00",
+      "image": null
+    },
+    {
+      "title": "Princess Cruises phishing emails use real customer booking data",
+      "link": "https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/",
+      "source": "BleepingComputer",
+      "category": "cybersecurity",
+      "summary": "Princess Cruises customers are being targeted in a phishing campaign that uses legitimate reservation information and company emails to trick recipients into sharing their credit card information. [...]",
+      "published": "2026-12-30T16:31:42+00:00",
+      "image": null
+    },
+    {
+      "title": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
+      "link": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "category": "finance",
+      "summary": "Kering told media outlets the comments \"do not reflect the substance or spirit of the discussion\".",
+      "published": "2026-12-30T16:27:31+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4b1c/live/21cb61b0-046d-11f2-b462-6bbda1ac84cb.jpg"
+    },
+    {
+      "title": "Snap agrees to pay up to $500 million in settlement with state AGs over child social media use",
+      "link": "https://www.cnbc.com/2026/12/30/snap-to-pay-up-to-500-million-in-settlement-child-social-media-use.html",
+      "source": "CNBC",
+      "category": "finance",
+      "summary": "Four months after Meta's landmark agreement with state attorneys general, Snap settled its case with a coalition of 38 AGs.",
+      "published": "2026-12-30T16:26:04+00:00",
+      "image": null
+    },
+    {
+      "title": "Santa brings festive cheer to Glasgow community in support of good cause",
+      "link": "https://www.glasgowlive.co.uk/news/glasgow-news/santa-brings-festive-cheer-glasgow-35119452",
+      "source": "Glasgow Live",
+      "category": "glasgow",
+      "summary": "Father Christmas has helped Apryll Lafferty’s family raise money for charity after two members of her family suffered strokes.",
+      "published": "2026-12-30T16:25:45+00:00",
+      "image": "https://i2-prod.glasgowlive.co.uk/news/glasgow-news/article35119548.ece/ALTERNATES/s615/0_170e38714df84ee5b37cf012fc8a5d10.jpg"
+    },
+    {
+      "title": "Gucci battles PR disaster after boss says top customers ‘milked like cows’",
+      "link": "https://www.theguardian.com/business/2026/dec/30/boss-of-gucci-owner-kering-top-customers-milk-like-cows-in-leaked-video",
+      "source": "The Guardian Business",
+      "category": "finance",
+      "summary": "Luca de Meo describes high spenders as ‘crazies’ in leaked video comments that send shares of owner Kering sliding The boss of Gucci is battling to contain a public relations disaster after describing his top customers as “crazies” whom…",
+      "published": "2026-12-30T16:21:40+00:00",
+      "image": "https://i.guim.co.uk/img/media/996ee08eec825af13c7df0eb32669c09998a7846/411_0_7200_5760/master/7200.jpg?width=700&quality=85&auto=format&fit=max&s=01727f67ecaa0878c823a8899b49a01e"
+    },
+    {
+      "title": "Philosophers Against Malaria 2026: Competition Results",
+      "link": "https://dailynous.com/2026/12/30/philosophers-against-malaria-2026-competition-results/",
+      "source": "Daily Nous",
+      "category": "philosophy",
+      "summary": "The fundraising competition among philosophy departments to raise funds to fight malaria, launched at the start of this month, has come to an end. Malte […] The post Philosophers Against Malaria 2026: Competition Results appeared first on…",
+      "published": "2026-12-30T16:07:29+00:00",
+      "image": null
+    },
+    {
+      "title": "Restaurant bankruptcies hit record high in 2026",
+      "link": "https://www.cnbc.com/2026/12/30/restaurant-bankruptcies-2026.html",
+      "source": "CNBC",
+      "category": "finance",
+      "summary": "Restaurant bankruptcies hit a high in 2026, with at least 790 filings, according to BankruptcyData.",
+      "published": "2026-12-30T16:05:16+00:00",
+      "image": null
+    },
+    {
+      "title": "The heartwarming stories that brought a smile to our faces in 2026",
+      "link": "https://www.glasgowlive.co.uk/news/glasgow-news/heartwarming-stories-brought-smile-faces-35115527",
+      "source": "Glasgow Live",
+      "category": "glasgow",
+      "summary": "From funky Halloween costumes, to generous business owners, there have been plenty of heartwarming stories in Glasgow and the surrounding areas.",
+      "published": "2026-12-30T16:04:43+00:00",
+      "image": "https://i2-prod.glasgowlive.co.uk/news/glasgow-news/article34839148.ece/ALTERNATES/s615/1_5ff79ba1-1f71-4ad4-ac5e-1698c66e7bbajfif.jpg"
+    },
+    {
+      "title": "Millions in Great Britain risk too-high energy bills if they fail to read meters this week",
+      "link": "https://www.theguardian.com/money/2026/dec/30/millions-risk-too-high-energy-bills-price-cap-rise",
+      "source": "The Guardian Business",
+      "category": "finance",
+      "summary": "The 4m-plus households on standard tariffs who do not have smart meters are urged to take action Millions of Britons risk paying higher energy bills than they need to in the new year if they do not submit a meter reading before the price…",
+      "published": "2026-12-30T16:02:53+00:00",
+      "image": "https://i.guim.co.uk/img/media/883e76fa7c7b4705b8c48750b35ae48b9f6de0ce/360_0_6449_5163/master/6449.jpg?width=700&quality=85&auto=format&fit=max&s=37391e5aa4641d4ad40ac062ddc0f773"
+    },
+    {
+      "title": "Weekend closures to affect the London Overground’s Mildmay line",
+      "link": "https://www.ianvisits.co.uk/articles/weekend-closures-to-affect-the-london-overgrounds-mildmay-line-95146/",
+      "source": "IanVisits",
+      "category": "events-london",
+      "summary": "Engineering work will be affecting the London Overground’s Mildmay line between Stratford and Gunnersbury throughout January, with weekend closures affecting services. Read more ›",
+      "published": "2026-12-30T16:00:25+00:00",
+      "image": null
+    },
+    {
+      "title": "Sculpture exhibition draws on stranded whales to highlight polluted oceans",
+      "link": "https://www.theguardian.com/environment/2026/dec/30/sculpture-exhibition-stranded-whales-polluted-oceans",
+      "source": "The Guardian Scotland",
+      "category": "scotland",
+      "summary": "Award-winning display of art containing ‘bone china’ from deceased cetaceans with focus on impact of noise pollution White clay sculptures containing bone from a whale stranded on the west coast of Scotland form the focal point of an…",
+      "published": "2026-12-30T16:00:24+00:00",
+      "image": "https://i.guim.co.uk/img/media/0dfb53b776331add7d8c8110804cb684cf847c40/508_0_5081_4065/master/5081.jpg?width=700&quality=85&auto=format&fit=max&s=55208ceea68cbc01b6b31d5b277797ec"
+    },
+    {
+      "title": "Luxury indoor golf venue backed by Manchester United players suddenly closes - as staff and customers left in the dark",
+      "link": "https://www.manchestereveningnews.co.uk/whats-on/whats-on-news/luxury-indoor-golf-venue-backed-35117723",
+      "source": "MEN What's On",
+      "category": "events-manchester",
+      "summary": "Customers claim they turned up for pre-paid golf sessions to find the lights off, doors locked and a sign stating 'closed' on the door",
+      "published": "2026-12-30T15:59:19+00:00",
+      "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35118135.ece/ALTERNATES/s615/1_Pitch-indoor-golf.jpg"
+    },
+    {
+      "title": "Mangialardi (Pd), 'Italia e Marche crescono meno dell'Ue, filiera non funziona'",
+      "link": "https://www.ansa.it/marche/notizie/2026/12/30/mangialardi-pd-italia-e-marche-crescono-meno-dellue-filiera-non-funziona_9f0bbdd0-99f1-4107-ba74-af92d87a9b30.html",
+      "source": "ANSA Marche",
+      "category": "south-marche",
+      "summary": "\"Meloni e Acquaroli citano contesto economico e geopolitico, è così per tutti i governi\"",
+      "published": "2026-12-30T15:54:06+00:00",
+      "image": null
+    },
+    {
+      "title": "Unione Montana del Tronto e Valfluvione, entrano anche Cossignano e Montalto",
+      "link": "https://www.cronachepicene.it/2026/12/30/unione-montana-del-tronto-e-valfluvione-entrano-anche-cossignano-e-montalto/636601/",
+      "source": "Cronache Picene",
+      "category": "south-marche",
+      "summary": "CON I DUE nuovi ingressi si passa da 9 a 11 Comuni, in rappresentanza di oltre 17.200 cittadini e con una superficie di 548 chilometri quadrati. È la terza delle Marche per estensione territoriale. Il presidente Amici: «Più forza e…",
+      "published": "2026-12-30T15:52:02+00:00",
+      "image": "https://www.cronachepicene.it/wp-content/uploads/2026/12/unione-valfluvione.jpg"
+    },
+    {
+      "title": "January 2027 Opportunities: Open Calls, Residencies, and Grants for Artists",
+      "link": "https://www.thisiscolossal.com/2026/12/january-2027-opportunities-open-calls-residencies-grants-for-artists/",
+      "source": "Colossal",
+      "category": "art",
+      "summary": "New year, new opportunities! Do stories and artists like this matter to you? Become a Colossal Member today and support independent arts publishing for as little as $7 per month. The article January 2027 Opportunities: Open Calls…",
+      "published": "2026-12-30T15:49:02+00:00",
+      "image": "https://www.thisiscolossal.com/wp-content/uploads/2026/12/aurora-1.jpg"
+    },
+    {
+      "title": "Zone franche doganali, Cia Marche pronta a redigere le manifestazioni di interesse",
+      "link": "https://www.ansa.it/marche/notizie/2026/12/30/zone-franche-doganali-cia-marche-pronta-a-redigere-le-manifestazioni-di-interesse_d52edd31-f418-4c78-9dc4-ccebde7a92a8.html",
+      "source": "ANSA Marche",
+      "category": "south-marche",
+      "summary": "Taddei: \"Potrebbe essere un'occasione per qualche azienda agricola che vuole investire\"",
+      "published": "2026-12-30T15:38:45+00:00",
+      "image": null
+    },
+    {
+      "title": "Edinburgh man reported by police for 'flying drone' during torchlight procession",
+      "link": "https://www.edinburghlive.co.uk/news/edinburgh-news/edinburgh-man-reported-police-flying-35119756",
+      "source": "Edinburgh Live",
+      "category": "edinburgh",
+      "summary": "Police Scotland have reminded the public it is a criminal offence to fly in restricted airspace",
+      "published": "2026-12-30T15:35:10+00:00",
+      "image": "https://i2-prod.edinburghlive.co.uk/incoming/article35117154.ece/ALTERNATES/s615/1_JS427676949.jpg"
+    },
+    {
+      "title": "Man in court over murder of his mother in Dulwich",
+      "link": "https://www.bbc.co.uk/news/articles/cmlyyj0w9ld4o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC England",
+      "category": "england",
+      "summary": "Tributes are paid after the death of Melanie Carew, 69, who was chair of the local tennis club.",
+      "published": "2026-12-30T15:34:27+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/33ff/live/f691f330-0433-11f2-b462-6bbda1ac84cb.jpg"
+    },
+    {
+      "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
+      "link": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "category": "finance",
+      "summary": "Alexandr Wang apologised for his language and said his comments had been taken \"out of context\".",
+      "published": "2026-12-30T15:32:19+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9963/live/629e6a60-045f-11f2-bf77-69cfcc2b6d8b.jpg"
+    },
+    {
+      "title": "Montegiorgio, via libera alla nuova casa di riposo: intervento da 5,15 milioni",
+      "link": "https://www.cronachefermane.it/2026/12/30/montegiorgio-via-libera-alla-nuova-casa-di-riposo-intervento-da-515-milioni/807793/",
+      "source": "Cronache Fermane",
+      "category": "south-marche",
+      "summary": "IL SINDACO Michele Ortenzi: «È un passaggio fondamentale per Montegiorgio. Ringrazio l'Ufficio Speciale Ricostruzione Marche, il Commissario Castelli, la Regione Marche guidata dal Presidente Francesco Acquaroli, gli uffici comunali e il…",
+      "published": "2026-12-30T15:32:03+00:00",
+      "image": null
+    },
+    {
+      "title": "Sainsbury's cashier admits stealing more than £18k",
+      "link": "https://www.bbc.co.uk/news/articles/c68xx8l2z7lvo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC England",
+      "category": "england",
+      "summary": "A Sainsbury's cashier is bailed ahead of sentencing after admitting stealing more than £18,000.",
+      "published": "2026-12-30T15:31:38+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e900/live/f0a8c1f0-046b-11f2-bf77-69cfcc2b6d8b.jpg"
+    },
+    {
+      "title": "How to get the AI pop-ups in your Google Docs to go away",
+      "link": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+      "source": "TechCrunch AI",
+      "category": "ai",
+      "summary": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
+      "published": "2026-12-30T15:27:00+00:00",
+      "image": null
+    },
+    {
+      "title": "Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes",
+      "link": "https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/",
+      "source": "BleepingComputer",
+      "category": "cybersecurity",
+      "summary": "An attacker using variants of the SynkLoader malware in fake IT support campaigns exfiltrated more than 43GB of data from a single organization in about 80 minutes. [...]",
+      "published": "2026-12-30T15:26:18+00:00",
+      "image": null
+    },
+    {
+      "title": "Harry Potter fans celebrate new show with £23 Forbidden Forest Experience in Cheshire",
+      "link": "https://www.manchestereveningnews.co.uk/whats-on/harry-potter-fans-celebrate-new-35116058",
+      "source": "MEN What's On",
+      "category": "events-manchester",
+      "summary": "\"A must for Harry Potter fans of all ages.\"",
+      "published": "2026-12-30T15:25:48+00:00",
+      "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35116163.ece/ALTERNATES/s615/0_699750-HPFFE_Lantern-Walkway-df4c5e-original-1788868248JPG.jpg"
+    },
+    {
+      "title": "Auto finisce sotto una cisterna, paura a Piane di Rapagnano",
+      "link": "https://www.cronachefermane.it/2026/12/30/auto-finisce-sotto-una-cisterna-paura-sulla-faleriense/807786/",
+      "source": "Cronache Fermane",
+      "category": "south-marche",
+      "summary": "RAPAGNANO - Un'auto, infatti, è finita sotto una cisterna parcheggiata. Stando alle prime informazioni trapelate, un'automobilista avrebbe avuto un problema con l'acceleratore e ha fatto giusto in tempo a scendere al volo dall'auto, che la…",
+      "published": "2026-12-30T15:20:35+00:00",
+      "image": null
+    },
+    {
+      "title": "Tiny magnetic whirlwinds reveal hidden flaws in quantum devices",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261229020619.htm",
+      "source": "ScienceDaily CS",
+      "category": "cs",
+      "summary": "Physicists have discovered that tiny magnetic whirlwinds can expose hidden imperfections inside quantum devices without taking them apart. The unexpected discovery could lead to better computer memory and more powerful sensors at a…",
+      "published": "2026-12-30T15:20:12+00:00",
+      "image": null
+    },
+    {
+      "title": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
+      "link": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html",
+      "source": "The Hacker News",
+      "category": "cybersecurity",
+      "summary": "A mass exploitation campaign has targeted thousands of Citrix NetScaler endpoints using a now-patched authentication bypass vulnerability, according to new findings from SOCRadar. The activity, which took place on December 24, 2026…",
+      "published": "2026-12-30T15:18:58+00:00",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhYXEdywW0acKlyCGyiV7fuvLm3tPOBeQ5Qbs6iMzCRHE3Hfa008lspnDIXdzIvYsKV1jHSabL3Fdo5Dn-CNGTGvMNX22ea0Gn8RXgKgPp7KrotH121r-oblCHHbJOdU9H4pOWxHMPzGAEJ5pCVWXObJTZFC2t87uhHmqiBI1v7K64WpDP0epZipHQt-Kd9/s1600/citrix-breach.jpg"
+    },
+    {
+      "title": "Rome or Milan: Which Italian city will have the highest cost of living in 2027?",
+      "link": "https://www.thelocal.it/20261230/rome-or-milan-which-italian-city-will-have-the-highest-cost-of-living-in-2027",
+      "source": "The Local Italy",
+      "category": "italy",
+      "summary": "As Italy's political and financial capitals, Rome and Milan both attract large numbers of international residents – but how does the cost of living measure up in the country's two largest cities?",
+      "published": "2026-12-30T15:15:37+00:00",
+      "image": "https://assets.thelocal.com/cdn-cgi/plain/https://apiwp.thelocal.com/wp-content/uploads/2026/12/AFP__20260523__B3TR8BF__v1__MidRes__ItalyVaticanDailylife.jpg@webp"
+    },
+    {
+      "title": "La consigliera Caterina Donati si dimette: «Motivi personali, resto in FdI»",
+      "link": "https://www.cronachefermane.it/2026/12/30/la-consigliera-caterina-donati-si-dimette-motivi-personali-resto-in-fdi/807783/",
+      "source": "Cronache Fermane",
+      "category": "south-marche",
+      "summary": "PORTO SAN GIORGIO - La consigliera dimissionaria: «Si tratta di una scelta dettata da motivazioni esclusivamente personali, legate al mio trasferimento in un’altra città e alle conseguenti difficoltà logistiche nel garantire quella…",
+      "published": "2026-12-30T15:12:13+00:00",
+      "image": null
+    },
+    {
+      "title": "Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls",
+      "link": "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html",
+      "source": "The Hacker News",
+      "category": "cybersecurity",
+      "summary": "UniFi has released security updates to address 10 security flaws in UniFi OS, including critical bugs that could be exploited to expose sensitive information and bypass authentication. The list of critical- and high-severity flaws is below…",
+      "published": "2026-12-30T15:07:26+00:00",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEixcawg2yWest-jrgYCUn3mLlVOfeXLFNH3xgwKgmzIbjBZkzcjrGKi-MbjcO4XgfvDLB_Y1Ut3mw4PKi_LltQyBK_3CS9Nuht9Mgb0peKYRHGXrK8r5CC09jH-uFYX7Nj_4qm48EWi5g7iOd-Mbb2V-dACHlgmEcO6qaQd2fbOng8mNe9c3Pd_1ZPAawIs/s1600/unifi.jpg"
+    },
+    {
+      "title": "Cantieri, progetti e promesse: San Benedetto guarda al futuro",
+      "link": "https://www.cronachepicene.it/2026/12/30/cantieri-progetti-e-promesse-san-benedetto-guarda-al-futuro/636584/",
+      "source": "Cronache Picene",
+      "category": "south-marche",
+      "summary": "SAN BENEDETTO - Il sindaco Mozzoni ed i suoi assessori tracciano il bilancio dei primi sette mesi e annunciano le priorità per il 2027: dal rilancio del Ballarin alla riapertura di piazza Montebello, passando per turismo, commercio e opere…",
+      "published": "2026-12-30T15:06:05+00:00",
+      "image": "https://www.cronachepicene.it/wp-content/uploads/2026/12/cfn.jpg"
+    },
+    {
+      "title": "Woman arrested after cops find £35,000 worth of 'stolen' cosmetics in car",
+      "link": "https://www.glasgowlive.co.uk/news/glasgow-news/woman-arrested-after-cops-find-35119476",
+      "source": "Glasgow Live",
+      "category": "glasgow",
+      "summary": "The car was traced in Pollokshields after the driver fled the scene, where allegedly stolen pairs of sunglasses, cosmetic goods, accessories, jewellery and fragrances were found.",
+      "published": "2026-12-30T15:00:37+00:00",
+      "image": "https://i2-prod.edinburghlive.co.uk/incoming/article34708663.ece/ALTERNATES/s615/3_Police.jpg"
+    },
+    {
+      "title": "Fermo, il primo bilancio del sindaco Scarfini: «Sette mesi intensi e lo sguardo già rivolto al 2027»",
+      "link": "https://www.cronachefermane.it/2026/12/30/fermo-il-primo-bilancio-del-sindaco-scarfini-sette-mesi-intensi-e-lo-sguardo-gia-rivolto-al-2027/807768/",
+      "source": "Cronache Fermane",
+      "category": "south-marche",
+      "summary": "FERMO - Si è tenuta questa mattina nel Gabinetto del Sindaco la conferenza di fine anno con cui il sindaco Alberto Maria Scarfini, affiancato dalla giunta comunale, ha ripercorso gli ultimi sette mesi del suo mandato in questo 2026 ormai…",
+      "published": "2026-12-30T14:58:23+00:00",
+      "image": null
+    },
+    {
+      "title": "Mum whose search for son inspired Oscar-nominated Steve Coogan film dies aged 93",
+      "link": "https://www.manchestereveningnews.co.uk/whats-on/film-news/mum-whose-search-son-inspired-35116932",
+      "source": "MEN What's On",
+      "category": "events-manchester",
+      "summary": "Philomena Lee who inspired the hit film starring Dame Judi Dench became a prominent adoption rights campaigner",
+      "published": "2026-12-30T14:40:25+00:00",
+      "image": "https://i2-prod.manchestereveningnews.co.uk/news/uk-news/article35116930.ece/ALTERNATES/s615/0_httpscdnimagesdailystarcoukdynamic1photos23000Steve-Coogan-and-Philomena-Lee-854023.jpg"
+    },
+    {
+      "title": "Woman dies after fire breaks out at house in Edinburgh",
+      "link": "https://www.bbc.co.uk/news/articles/cmx226ng7y6yo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Edinburgh",
+      "category": "edinburgh",
+      "summary": "Emergency services received reports of the blaze on Saughton Mains Avenue in the early hours.",
+      "published": "2026-12-30T14:36:33+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a855/live/9fb3f1b0-0458-11f2-b858-7d969661e661.jpg"
+    },
+    {
+      "title": "Snow and ice warning extended in Scotland for a further 12 hours",
+      "link": "https://www.bbc.co.uk/news/articles/c5399vd1znp3o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Edinburgh",
+      "category": "edinburgh",
+      "summary": "The Met Office yellow warning, which covers most of Scotland, has now been extended until 12:00 on Thursday.",
+      "published": "2026-12-30T14:30:49+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8803/live/7fffe7d0-0457-11f2-857b-116d6e26972c.jpg"
+    },
+    {
+      "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+      "link": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+      "source": "The Verge AI",
+      "category": "ai",
+      "summary": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with the matter,\" the Financial Times reports that Google is…",
+      "published": "2026-12-30T14:28:47+00:00",
+      "image": null
+    },
+    {
+      "title": "'I'd like to speak to a human.' In California, that will soon be a right",
+      "link": "https://www.washingtonpost.com/nation/2026/12/30/california-is-giving-customers-right-speak-human/",
+      "source": "Hacker News",
+      "category": "cs",
+      "summary": "Article URL: https://www.washingtonpost.com/nation/2026/12/30/california-is-giving-customers-right-speak-human/ Comments URL: https://news.ycombinator.com/item?id=51119124 Points: 163 # Comments: 90",
+      "published": "2026-12-30T14:15:09+00:00",
+      "image": null
+    },
+    {
+      "title": "Philomena Lee, whose search for her son inspired Oscar-nominated film, dies aged 93",
+      "link": "https://www.theguardian.com/society/2026/dec/30/philomena-lee-whose-search-for-her-son-inspired-oscar-nominated-film-dies-aged-93",
+      "source": "The Guardian UK",
+      "category": "uk",
+      "summary": "Taoiseach leads tributes to woman forced to give up her three-year-old to Irish nuns who sold him to US couple Campaigners, politicians and artists have paid tribute to Philomena Lee, whose search for her son inspired an Oscar-nominated…",
+      "published": "2026-12-30T14:12:45+00:00",
+      "image": "https://i.guim.co.uk/img/media/2abe7b7a5a258576b521b020b08d66197473205f/358_0_3540_2832/master/3540.jpg?width=700&quality=85&auto=format&fit=max&s=d0fd0018449add5f4274ad31d335f363"
+    },
+    {
+      "title": "Edinburgh cyclist rushed to hospital with serious injuries after city centre crash",
+      "link": "https://www.edinburghlive.co.uk/news/edinburgh-news/edinburgh-cyclist-rushed-hospital-serious-35119125",
+      "source": "Edinburgh Live",
+      "category": "edinburgh",
+      "summary": "'Our enquiries are ongoing to establish the full circumstances'",
+      "published": "2026-12-30T14:04:12+00:00",
+      "image": "https://i2-prod.edinburghlive.co.uk/incoming/article35119129.ece/ALTERNATES/s615/0_Screenshot-2026-12-30-120639.png"
+    },
+    {
+      "title": "L’Amministrazione Comunale approva il nuovo Piano di Emergenza Comunale",
+      "link": "https://www.cronachefermane.it/2026/12/30/lamminizstrazione-comunale-approva-il-nuovo-piano-di-emergenza-comunale/807707/",
+      "source": "Cronache Fermane",
+      "category": "south-marche",
+      "summary": "Nel corso dell’ultima seduta del Consiglio comunale, è stato approvato a Fermo il nuovo il Piano di Emergenza Comunale che ha rivisto il sistema di Protezione civile sotto il profilo territoriale, organizzativo e operativo. Si tratta del…",
+      "published": "2026-12-30T14:02:15+00:00",
+      "image": null
+    },
+    {
+      "title": "The Clink Restaurant inside Brixton Prison is offering £22 set lunches",
+      "link": "https://www.ianvisits.co.uk/articles/the-clink-restaurant-inside-brixton-prison-is-offering-22-set-lunches-95137/",
+      "source": "IanVisits",
+      "category": "events-london",
+      "summary": "The Clink Restaurant inside Brixton Prison is offering a bargain set menu to start the new year in an unusual but worthy location. Read more ›",
+      "published": "2026-12-30T14:00:44+00:00",
+      "image": null
+    },
+    {
+      "title": "Giant sinkhole 15 metres deep opens up in Rome street",
+      "link": "https://www.wantedinrome.com/news/giant-sinkhole-15-metres-opens-up-in-rome-street.html",
+      "source": "Wanted in Rome",
+      "category": "italy",
+      "summary": "Burst water pipe in the Tuscolano district prompts evacuation of an apartment building and road closure, as firefighters find two more underground channels. A sinkhole about 15 metres deep opened up in a street in Rome's Tuscolano district…",
+      "published": "2026-12-30T14:00:31+00:00",
+      "image": "https://www.wantedinrome.com/i/preview/storage/uploads/2026/12/Rome_giant_sinkhole.jpg"
+    },
+    {
+      "title": "Africa, Latin America Face Cyber-Risks as Digital Transformation Accelerates",
+      "link": "https://www.darkreading.com/cyber-risk/africa-latin-america-cyber-risks-digital-transformation",
+      "source": "Dark Reading",
+      "category": "cybersecurity",
+      "summary": "The two areas have vied for the questionable honor of riskiest region in 2026, with more than 3,400 attacks targeting organizations, on average, each week.",
+      "published": "2026-12-30T14:00:00+00:00",
+      "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt17358b24801338e1/6b256f308552d0afff29ee2c/africa-and-latin-america-blue-graphic-imageBROKER-shutterstock.jpg?width=720&quality=80&disable=upscale"
+    },
+    {
+      "title": "Apache Software Foundation discloses breach, resets credentials",
+      "link": "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/",
+      "source": "BleepingComputer",
+      "category": "cybersecurity",
+      "summary": "The Apache Software Foundation (ASF) disclosed a security breach after attackers gained access to internal systems and backups in an early December incident. [...]",
+      "published": "2026-12-30T13:58:29+00:00",
+      "image": null
+    },
+    {
+      "title": "Un anno di cantieri e investimenti: nel 2027 scuola, pista ciclabile e rilancio del territorio",
+      "link": "https://www.cronachepicene.it/2026/12/30/un-anno-di-cantieri-e-investimenti-nel-2027-scuola-pista-ciclabile-e-rilancio-del-territorio/636557/",
+      "source": "Cronache Picene",
+      "category": "south-marche",
+      "summary": "CUPRA MARITTIMA – Il sindaco Alessio Piersimoni traccia il bilancio del 2026: inaugurato il nuovo asilo nido, avviata la ricostruzione dell'edificio scolastico da 8 milioni e realizzati numerosi interventi. Nel prossimo anno in programma…",
+      "published": "2026-12-30T13:57:14+00:00",
+      "image": "https://www.cronachepicene.it/wp-content/uploads/2025/03/alessio-piersimoni2.png"
+    },
+    {
+      "title": "Top Tech 2027",
+      "link": "https://spectrum.ieee.org/special-reports/top-tech-2027/",
+      "source": "IEEE Spectrum",
+      "category": "cs",
+      "summary": "2026 will go down as one of the weirder years in tech. On the doorstep of 2027, nobody is quite sure what to expect. But let’s make a few predictions nonetheless. Much of the activity this year will revolve around either keeping the AI…",
+      "published": "2026-12-30T13:51:35+00:00",
+      "image": "https://spectrum.ieee.org/media-library/colorful-tech-poster-reading-top-tech-2027-innovation-in-interesting-times.png?id=69049141&width=980"
+    },
+    {
+      "title": "Monte Vidon Corrado, grande successo per il presepe vivente",
+      "link": "https://www.cronachefermane.it/2026/12/30/monte-vidon-corrado-grande-successo-per-il-presepe-vivente/807750/",
+      "source": "Cronache Fermane",
+      "category": "south-marche",
+      "summary": "EVENTI - L'appuntamento dello scorso 26 dicembre ha fatto registrare oltre 1300 presenze. «Il valore del presepe vivente va ben oltre la sua indiscutibile bellezza, è la testimonianza concreta di quanto il nostro paese sia vivo» ha…",
+      "published": "2026-12-30T13:50:29+00:00",
+      "image": null
+    },
+    {
+      "title": "Trump's Cuba strikes raise stakes for Rubio in 2028",
+      "link": "https://www.cnbc.com/2026/12/30/trump-cuba-rubio-vance-2028-republican-megadonors.html",
+      "source": "CNBC",
+      "category": "finance",
+      "summary": "JD Vance's 2028 presidential election polling lead has narrowed amid the Iran war, GOP midterm losses and divisions within Donald Trump's MAGA movement.",
+      "published": "2026-12-30T13:48:53+00:00",
+      "image": null
+    },
+    {
+      "title": "Storm Eric to bring New Year's Day snow to parts of England and Wales",
+      "link": "https://www.bbc.co.uk/weather/articles/c5744kppl7l8o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC UK",
+      "category": "uk",
+      "summary": "Cold weather returns to the UK with a risk of ice and snow over the next few days across Scotland and parts of England into New Year's Eve.",
+      "published": "2026-12-30T13:29:04+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d979/live/91890100-044b-11f2-843a-090f7c71d401.jpg"
+    },
+    {
+      "title": "Carabinieri in prima linea, nel Piceno 15.838 pattugliamenti e oltre 137mila persone controllate",
+      "link": "https://www.cronachepicene.it/2026/12/30/carabinieri-in-prima-linea-nel-piceno-15-838-pattugliamenti-e-oltre-137mila-persone-controllate/636540/",
+      "source": "Cronache Picene",
+      "category": "south-marche",
+      "summary": "ASCOLI - Il bilancio 2026 del Comando provinciale dell'Arma: 86 arresti e 1.019 persone denunciate. Aumentano i reati scoperti, calano quelli contro il patrimonio. Dall’indagine sull’omicidio di Niko Tacconi al sequestro di cinque chili di…",
+      "published": "2026-12-30T13:25:30+00:00",
+      "image": "https://www.cronachepicene.it/wp-content/uploads/2026/12/Comando-Provinciale.jpg"
+    },
+    {
+      "title": "Bombshell court ruling takes down one of crypto’s hottest trades",
+      "link": "https://www.cnbc.com/2026/12/30/bombshell-court-ruling-takes-down-one-of-cryptos-hottest-trades.html",
+      "source": "CNBC",
+      "category": "finance",
+      "summary": "A New York federal judge stayed approvals for single-stock perpetual futures at Kalshi, Coinbase Derivatives and Bitnomial while a legal challenge proceeds.",
+      "published": "2026-12-30T13:25:09+00:00",
+      "image": null
+    },
+    {
+      "title": "Edinburgh hit with Hogmanay weather warning as city braced for 'snow and ice'",
+      "link": "https://www.edinburghlive.co.uk/news/edinburgh-news/edinburgh-hit-hogmanay-weather-warning-35118212",
+      "source": "Edinburgh Live",
+      "category": "edinburgh",
+      "summary": "Locals have been told to expect wintry shower",
+      "published": "2026-12-30T13:16:38+00:00",
+      "image": "https://i2-prod.edinburghlive.co.uk/incoming/article35118697.ece/ALTERNATES/s615/0_Screenshot-2026-12-30-130946.png"
+    },
+    {
+      "title": "Arengo, il bilancio del 2026 tra grandi opere e nuovi servizi. Fioravanti: «Nel 2027 andremo avanti con la trasformazione della città»",
+      "link": "https://www.cronachepicene.it/2026/12/30/arengo-il-bilancio-del-2026-tra-grandi-opere-e-nuovi-servizi-fioravanti-nel-2027-andremo-avanti-con-la-trasformazione-della-citta/636530/",
+      "source": "Cronache Picene",
+      "category": "south-marche",
+      "summary": "ASCOLI – Dal Palazzo Saladini Pilastri a piazza Arringo, dalla nuova sede di Porta Tufilla alle scuole: il sindaco traccia il consuntivo dell’anno e guarda ai prossimi cantieri. Dallo stadio al progetto Carbon, passando per mobilità…",
+      "published": "2026-12-30T13:14:45+00:00",
+      "image": "https://www.cronachepicene.it/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-30-at-12.02.34.jpeg"
+    },
+    {
+      "title": "'Delirious' tourist trapped on mountain rescued after Royal Marines hear cry for help",
+      "link": "https://www.bbc.co.uk/news/articles/cwm22j2y36jyo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC UK",
+      "category": "uk",
+      "summary": "Three commandos were on an afternoon hike on Tryfan when they heard a cry of “help”.",
+      "published": "2026-12-30T13:11:10+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/680e/live/3c5baaa0-044d-11f2-83aa-1be806eb3ef7.jpg"
+    },
+    {
+      "title": "Webinar: Why protecting passwords is no longer enough",
+      "link": "https://www.bleepingcomputer.com/news/security/webinar-why-protecting-passwords-is-no-longer-enough/",
+      "source": "BleepingComputer",
+      "category": "cybersecurity",
+      "summary": "Attackers don't always need to steal passwords to compromise corporate accounts. Join BleepingComputer and Nord Security for a live webinar exploring browser-based attacks and the security blind spots they expose. [...]",
+      "published": "2026-12-30T13:10:18+00:00",
+      "image": null
+    },
+    {
+      "title": "Banning ZeroVer and verifying SemVer | Gleam v1.20.0",
+      "link": "https://gleam.run/news/banning-zerover-and-verifying-semver/",
+      "source": "Lobsters",
+      "category": "cs",
+      "summary": "Comments",
+      "published": "2026-12-30T13:00:26+00:00",
+      "image": null
+    },
+    {
+      "title": "UK cinema is set to top £1bn at the box office – but has it really bounced back?",
+      "link": "https://www.theguardian.com/film/2026/dec/30/uk-cinema-box-office-boom-revenue",
+      "source": "The Guardian Business",
+      "category": "finance",
+      "summary": "Industry lauds boom in revenue but is worried by fall in admissions as habits change and cost of living crisis bites The latest instalments in the Avengers and Dune franchises are poised to round out a barnstorming year that will se the UK…",
+      "published": "2026-12-30T13:00:22+00:00",
+      "image": "https://i.guim.co.uk/img/media/683c55f3d99ec362c274a8e6b4ad5ced640591fa/422_0_1048_838/master/1048.jpg?width=700&quality=85&auto=format&fit=max&s=32ab1c309d5677b0f6bb216a48b11c6b"
+    },
+    {
       "title": "Is This Democracy?",
       "link": "https://blog.apaonline.org/2026/12/30/is-this-democracy/",
       "source": "Blog of the APA",
@@ -575,31 +1213,13 @@ window.DAILY_DIGEST_DATA = {
       "image": null
     },
     {
-      "title": "Family sentenced for keeping 84 dogs in squalor",
-      "link": "https://www.bbc.co.uk/news/articles/c9vg2z41vn68o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC England",
-      "category": "england",
-      "summary": "David Parkes, together with his wife and son, are indefinitely banned from keeping animals.",
-      "published": "2026-12-30T12:58:44+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f379/live/3f933980-044e-11f2-83aa-1be806eb3ef7.jpg"
-    },
-    {
-      "title": "A Stocking Full of Noodles",
+      "title": "A Big Sock Full of Noodles",
       "link": "https://snackmag.co.uk/a-stocking-full-of-noodles",
       "source": "SNACK Mag",
       "category": "events-edinburgh",
-      "summary": "In a season of enforced positivity, sometimes the only way to stay sane is to crank up something incredibly strange ... The post A Stocking Full of Noodles appeared first on SNACK: Music, film, arts and culture magazine for Scotland .",
+      "summary": "In a season of enforced positivity, sometimes the only way to stay sane is to crank up something incredibly strange ... The post A Big Sock Full of Noodles appeared first on SNACK: Music, film, arts and culture magazine for Scotland .",
       "published": "2026-12-30T12:57:46+00:00",
       "image": null
-    },
-    {
-      "title": "Travel warning as snow and ice expected across most of Scotland",
-      "link": "https://www.bbc.co.uk/news/articles/c5399vd1znp3o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Edinburgh",
-      "category": "edinburgh",
-      "summary": "The Met Office has issued a yellow warning for snow and ice that lasts until midnight.",
-      "published": "2026-12-30T12:57:43+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d22a/live/cd6f2480-044e-11f2-b858-7d969661e661.jpg"
     },
     {
       "title": "Mini-Heap",
@@ -624,9 +1244,9 @@ window.DAILY_DIGEST_DATA = {
       "link": "https://www.theguardian.com/business/2026/dec/30/aldi-christmas-earnings-flatline-record-transactions",
       "source": "The Guardian Business",
       "category": "finance",
-      "summary": "Retailer sold 6.2m bottles of sparkling wine, 30m mince pies, 47m pigs in blankets and 500,000 fresh turkey items Aldi’s festive takings flatlined this December despite making a record number of transactions, as heavy price cuts to draw in…",
+      "summary": "Retailer sold 6.2m bottles of sparkling wine, 30m mince pies, 47m pigs in blankets and 500,000 fresh turkey items Aldi’s festive takings flatlined this December in Great Britain despite making a record number of transactions, as heavy…",
       "published": "2026-12-30T12:53:11+00:00",
-      "image": "https://i.guim.co.uk/img/media/13d8130691f091e7dcec8c87750376511bf33f85/1714_2006_2452_1963/master/2452.jpg?width=700&quality=85&auto=format&fit=max&s=73d39dab2205709cf137adb27e1abb25"
+      "image": "https://i.guim.co.uk/img/media/b173f32e0e56a794130f790ce244ab2b6410ea34/507_0_4068_3255/master/4068.jpg?width=700&quality=85&auto=format&fit=max&s=78364da580810f780bc422f0f840362a"
     },
     {
       "title": "26-year-old Linux glibc flaw gives hackers root on most distros",
@@ -638,38 +1258,11 @@ window.DAILY_DIGEST_DATA = {
       "image": null
     },
     {
-      "title": "Comunità energetiche ad Ascoli, Fioravanti 'associazione nel primo semestre'",
-      "link": "https://www.ansa.it/marche/notizie/2026/12/30/comunita-energetiche-ad-ascoli-fioravanti-associazione-nel-primo-semestre_5a549fd1-28e7-4c6c-bd82-ffdcfca7b54f.html",
-      "source": "ANSA Marche",
-      "category": "south-marche",
-      "summary": "Tredici impianti solari tra cimiteri e strutture sportive: procedura di gara in corso",
-      "published": "2026-12-30T12:47:33+00:00",
-      "image": null
-    },
-    {
-      "title": "Rissa in uno chalet a Porto Recanati a giugno, sei denunciati",
-      "link": "https://www.ansa.it/marche/notizie/2026/12/30/rissa-in-uno-chalet-a-porto-recanati-a-giugno-sei-denunciati_bc2715f8-55c4-4c49-9a3c-b07e44a67a35.html",
-      "source": "ANSA Marche",
-      "category": "south-marche",
-      "summary": "Tutti di età compresa tra i 18 e i 24 anni. Dovranno rispondere del reato rissa aggravata",
-      "published": "2026-12-30T12:46:29+00:00",
-      "image": null
-    },
-    {
-      "title": "Bilancio 2026 Carabinieri di Ascoli Piceno, 86 arresti e oltre mille denunce",
-      "link": "https://www.ansa.it/marche/notizie/2026/12/30/bilancio-2026-carabinieri-di-ascoli-piceno-86-arresti-e-oltre-mille-denunce_e86147d6-2221-43f2-b94b-9bbceda30337.html",
-      "source": "ANSA Marche",
-      "category": "south-marche",
-      "summary": "Più controlli sul territorio, reati predatori in calo e maxi sequestro di cocaina",
-      "published": "2026-12-30T12:45:58+00:00",
-      "image": null
-    },
-    {
-      "title": "Glasgow police investigate assault on woman at protest over US attack on Cuba",
+      "title": "Glasgow police investigate alleged assault on woman at protest over US attack on Cuba",
       "link": "https://www.theguardian.com/uk-news/2026/dec/30/glasgow-police-investigate-assault-woman-protest-us-attack-on-cuba",
       "source": "The Guardian Scotland",
       "category": "scotland",
-      "summary": "Scuffles broke out in Glasgow between pro-Cuba demonstrators and masked counter-protesters after US strikes on Havana Police are investigating the suspected assault of a woman in Glasgow after disorder during protests over the US’s attack…",
+      "summary": "Scuffles broke out in Glasgow between pro-Cuba demonstrators and masked counter-protesters Police are investigating the suspected assault of a woman in Glasgow after disorder during protests over the US’s attack on Cuba. Scuffles broke out…",
       "published": "2026-12-30T12:45:42+00:00",
       "image": "https://i.guim.co.uk/img/media/e578b8a947847553c5b78b9d4a7561e56b92b9c5/390_0_4320_3456/master/4320.jpg?width=700&quality=85&auto=format&fit=max&s=90cfddf9c3bf2d3fb06e697dec6d402f"
     },
@@ -710,15 +1303,6 @@ window.DAILY_DIGEST_DATA = {
       "image": "https://assets.thelocal.com/cdn-cgi/plain/https://apiwp.thelocal.com/wp-content/uploads/2026/12/AFP__20140218__Par2379896__v1001__MidRes__FranceWeatherStorm.jpg@webp"
     },
     {
-      "title": "Luxury group Kering’s shares fall after CEO says top customers are milked like cows – business live",
-      "link": "https://www.theguardian.com/business/live/2026/dec/30/uk-house-price-growth-interest-rates-stock-markets-latest-news-updates",
-      "source": "The Guardian Business",
-      "category": "finance",
-      "summary": "Kering’s shares hit 10-year low after CEO says highest-spending customers are ‘crazies’ In London, the stock market is ending the year on the front foot. The FTSE 100 index of blue-chip shares is up 29 points, or 0.26%, at 10,974 points…",
-      "published": "2026-12-30T12:27:36+00:00",
-      "image": "https://i.guim.co.uk/img/media/b6413c58a7eebac07ada6d5c0e094766d9840dfd/519_435_6025_4823/master/6025.jpg?width=700&quality=85&auto=format&fit=max&s=d56c25182f6486b1f8b58574eeddb399"
-    },
-    {
       "title": "Brother of Scottish woman murdered by abusive ex scatters ashes on Christmas Day",
       "link": "https://www.edinburghlive.co.uk/news/edinburgh-news/brother-scottish-woman-murdered-abusive-35118308",
       "source": "Edinburgh Live",
@@ -726,24 +1310,6 @@ window.DAILY_DIGEST_DATA = {
       "summary": "\"It seemed fitting to leave a little piece of her there\"",
       "published": "2026-12-30T12:25:10+00:00",
       "image": "https://i2-prod.edinburghlive.co.uk/incoming/article35118273.ece/ALTERNATES/s615/0_Screenshot-647.png"
-    },
-    {
-      "title": "Concerto di Alessandrini in piazza Matteotti, pattinaggio e solidarietà. I primi appuntamenti del nuovo anno",
-      "link": "https://www.cronachefermane.it/2026/12/30/concerto-di-alessandrini-in-piazza-matteotti-pattinaggio-e-solidarieta-i-primi-appuntamenti-del-nuovo-anno/807738/",
-      "source": "Cronache Fermane",
-      "category": "south-marche",
-      "summary": "PORTO SAN GIORGIO - Ecco gli eventi in programma a ridosso del Capodanno",
-      "published": "2026-12-30T12:24:27+00:00",
-      "image": null
-    },
-    {
-      "title": "Prolific shoplifter jailed and banned from Co-ops",
-      "link": "https://www.bbc.co.uk/news/articles/cqlyy345m842o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC England",
-      "category": "england",
-      "summary": "Graham Pink is jailed just before Christmas for a thieving spree between August and November.",
-      "published": "2026-12-30T12:22:25+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a30d/live/b30b1fb0-0442-11f2-83aa-1be806eb3ef7.jpg"
     },
     {
       "title": "Met Office warns of ice, snow and delays across Greater Manchester for New Year’s Eve: full forecast & how to get around",
@@ -762,15 +1328,6 @@ window.DAILY_DIGEST_DATA = {
       "summary": "Scuffles broke out around the city's Buchanan Galleries and Royal Concert Hall on Tuesday, where protestors had gathered for an organised demonstration.",
       "published": "2026-12-30T12:21:35+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0b06/live/bc82e990-0444-11f2-857b-116d6e26972c.jpg"
-    },
-    {
-      "title": "Il bilancio approda in Consiglio, tariffe ed imposte bloccate per il 2027. Dai parcheggi 160mila euro per le casse comunali",
-      "link": "https://www.cronachefermane.it/2026/12/30/il-bilancio-approda-in-consiglio-tariffe-ed-imposte-bloccate-per-il-2027-dai-parcheggi-160mila-euro-per-le-casse-comunali/807736/",
-      "source": "Cronache Fermane",
-      "category": "south-marche",
-      "summary": "PORTO SAN GIORGIO - Bruciate le tappe, il bilancio 2027 approda questa sera in Consiglio comunale. L'ultimo bilancio prima delle elezioni amministrative. Non ci sono grosse sorprese all'orizzonte per i contribuenti. L'indirizzo che si è…",
-      "published": "2026-12-30T12:21:23+00:00",
-      "image": null
     },
     {
       "title": "Bet365 boss receives £276m in pay and dividends, taking lifetime earnings past £3bn",
@@ -800,6 +1357,15 @@ window.DAILY_DIGEST_DATA = {
       "image": "https://i2-prod.edinburghlive.co.uk/incoming/article35118267.ece/ALTERNATES/s615/0_Screenshot-2026-12-30-120639.png"
     },
     {
+      "title": "Upgrading SSH keys",
+      "link": "https://hugovk.dev/blog/2026/upgrading-ssh-keys/",
+      "source": "Lobsters",
+      "category": "cs",
+      "summary": "Comments",
+      "published": "2026-12-30T12:03:40+00:00",
+      "image": null
+    },
+    {
       "title": "The Irish Cockneys: An exhibition explores the London’s Irish roots",
       "link": "https://www.ianvisits.co.uk/articles/the-irish-cockneys-an-exhibition-explores-the-londons-irish-roots-95322/",
       "source": "IanVisits",
@@ -809,13 +1375,13 @@ window.DAILY_DIGEST_DATA = {
       "image": null
     },
     {
-      "title": "Trump's Cuba strikes raise stakes for Rubio in 2028",
-      "link": "https://www.cnbc.com/2026/12/30/trump-cuba-rubio-vance-2028-republican-megadonors.html",
-      "source": "CNBC",
-      "category": "finance",
-      "summary": "JD Vance's 2028 presidential election polling lead has narrowed amid the Iran war, GOP midterm losses and divisions within Donald Trump's MAGA movement.",
-      "published": "2026-12-30T12:00:01+00:00",
-      "image": null
+      "title": "Emma Watson completes Oxford Uni master's degree",
+      "link": "https://www.bbc.co.uk/news/articles/ck9884z04z56o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC England",
+      "category": "england",
+      "summary": "The actress, who grew up in Oxford, has been studying at the university since 2023.",
+      "published": "2026-12-30T11:57:34+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9bec/live/65b48800-0433-11f2-867a-3f6d23f2a099.jpg"
     },
     {
       "title": "Lascia Firenze a 24 anni e apre una norcineria a Castelluccio di Norcia",
@@ -845,15 +1411,6 @@ window.DAILY_DIGEST_DATA = {
       "image": "https://i2-prod.glasgowlive.co.uk/news/article35118037.ece/ALTERNATES/s615/0_Plumber-Repairing-Bathroom-Sink-Pipes-Under-Countertop-With-Wrench-and-Hands-in-Low-Light.jpg"
     },
     {
-      "title": "Liberi nel Vento, si chiude una super stagione 2026",
-      "link": "https://www.cronachefermane.it/2026/12/30/liberi-nel-vento-si-chiude-una-super-stagione-2026/807721/",
-      "source": "Cronache Fermane",
-      "category": "south-marche",
-      "summary": "VELA - Tante le iniziative nel 2027 per festeggiare i 25 anni di attività",
-      "published": "2026-12-30T11:45:55+00:00",
-      "image": null
-    },
-    {
       "title": "New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions",
       "link": "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html",
       "source": "The Hacker News",
@@ -861,24 +1418,6 @@ window.DAILY_DIGEST_DATA = {
       "summary": "Cybersecurity researchers have disclosed a new macOS information stealer named RPG Stealer that masquerades as a Google Chrome updater and can harvest a wide range of data from compromised Macs. According to Jamf Threat Labs, the malware…",
       "published": "2026-12-30T11:42:48+00:00",
       "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjgIMvNFeFYpTESKFed9mq736kzf_AsSvjVlPg3SkWI_fzVcGjirEIrABDmHguQ1pfiKnW2RN_ZhXB8QfHkMmbghZ0GIzYEFYfIka3pfAIhIG5e8hnRAXpUbZxfo_Nu2XDFEYYJwDZrU3no1HUwGroklmJnlMcd7l_8sBbPHXFBvqIWnjfwyTLSbeSuk2sT/s1600/chrome-macos.jpg"
-    },
-    {
-      "title": "Bilancio da oltre 5 miliardi, Marcozzi: «Sanità, lavoro e investimenti. Nessuna aumento tasse, la Zes grande opportunità»",
-      "link": "https://www.cronachefermane.it/2026/12/30/bilancio-da-oltre-5-miliardi-marcozzi-sanita-lavoro-e-investimenti-nessuna-aumento-tasse-la-zes-grande-opportunita/807717/",
-      "source": "Cronache Fermane",
-      "category": "south-marche",
-      "summary": "REGIONE - La capogruppo regionale di Forza Italia e presidente della I Commissione Bilancio, Jessica Marcozzi: «Una manovra di responsabilità e sviluppo. Importante il lavoro svolto nel percorso di costruzione del bilancio, con priorità…",
-      "published": "2026-12-30T11:41:38+00:00",
-      "image": null
-    },
-    {
-      "title": "Lavori pubblici, Falconara guarda al 2027: dal Fanesi al nuovo polo scolastico",
-      "link": "https://www.ansa.it/marche/notizie/2026/12/30/lavori-pubblici-falconara-guarda-al-2027-dal-fanesi-al-nuovo-polo-scolastico_b013cd97-4e8b-49db-9c38-d5b70a8fd9d6.html",
-      "source": "ANSA Marche",
-      "category": "south-marche",
-      "summary": "Valentina Barchiesi: \"Oltre 26 milioni per sicurezza patrimonio pubblico e del territorio\"",
-      "published": "2026-12-30T11:37:07+00:00",
-      "image": null
     },
     {
       "title": "The Cheshire canal walk ending in a cosy pub named UK’s best for a New Year’s Day walk",
@@ -899,42 +1438,6 @@ window.DAILY_DIGEST_DATA = {
       "image": "https://i2-prod.edinburghlive.co.uk/incoming/article35117892.ece/ALTERNATES/s615/0_Screenshot-2026-12-30-112328.png"
     },
     {
-      "title": "Police probe hate crime and assault of woman at Glasgow Cuba protest",
-      "link": "https://www.glasgowlive.co.uk/news/glasgow-news/police-probe-hate-crime-assault-35117719",
-      "source": "Glasgow Live",
-      "category": "glasgow",
-      "summary": "Officers are urging anyone with information on these incidents to come forward.",
-      "published": "2026-12-30T11:20:49+00:00",
-      "image": "https://i2-prod.glasgowlive.co.uk/incoming/article35116791.ece/ALTERNATES/s615/0_cops.png"
-    },
-    {
-      "title": "Edinburgh woman dies after emergency services called to early morning house fire",
-      "link": "https://www.edinburghlive.co.uk/news/edinburgh-news/edinburgh-woman-dies-after-emergency-35117821",
-      "source": "Edinburgh Live",
-      "category": "edinburgh",
-      "summary": "Our thoughts are with her family",
-      "published": "2026-12-30T11:20:33+00:00",
-      "image": "https://i2-prod.edinburghlive.co.uk/incoming/article35117780.ece/ALTERNATES/s615/0_Screenshot-645.png"
-    },
-    {
-      "title": "NHS shares safety advice amid Glasgow weather warning for icy conditions",
-      "link": "https://www.glasgowlive.co.uk/news/glasgow-news/nhs-shares-safety-advice-amid-35117625",
-      "source": "Glasgow Live",
-      "category": "glasgow",
-      "summary": "With temperatures taking a plunge, the NHS says walking like a penguin can help prevent falls.",
-      "published": "2026-12-30T11:19:32+00:00",
-      "image": "https://i2-prod.glasgowlive.co.uk/news/glasgow-news/article35117751.ece/ALTERNATES/s615/0_Walk-like-a-penguin-BRJPG.jpg"
-    },
-    {
-      "title": "Partoanalgesia: all’Ast di Fermo nel 2026 una crescita del 28% sul 2025",
-      "link": "https://www.cronachefermane.it/2026/12/30/partoanalgesia-allast-di-fermo-nel-2026-una-crescita-del-28-sul-2025/807709/",
-      "source": "Cronache Fermane",
-      "category": "south-marche",
-      "summary": "SANITÀ - Nel 2026 si sono registrati 600 parti totali, contro i 562 dell'anno precedente. Una crescita si è registrata anche nelle visite in ambulatorio di Partoanalgesia: 401 nel 2026 rispetto alle 329 dell'anno precedente",
-      "published": "2026-12-30T11:04:41+00:00",
-      "image": null
-    },
-    {
       "title": "Capodanno, i divieti non fermeranno i botti: a rischio gli animali, ecco come proteggerli",
       "link": "https://www.cronachepicene.it/2026/12/30/capodanno-i-divieti-non-fermeranno-i-botti-a-rischio-gli-animali-ecco-come-proteggerli/636359/",
       "source": "Cronache Picene",
@@ -951,15 +1454,6 @@ window.DAILY_DIGEST_DATA = {
       "summary": "After making its debut on the Pixel 10 last year, Google is now scrapping the Camera Coach feature that's designed to help you take better photos. In an email sent to Pixel users, Google says Camera Coach will be automatically removed from…",
       "published": "2026-12-30T11:00:48+00:00",
       "image": null
-    },
-    {
-      "title": "Mum of murdered Glasgow boy 'angered' by rise in sex predators 'hiding' behind false identities",
-      "link": "https://www.glasgowlive.co.uk/news/glasgow-news/mum-murdered-glasgow-boy-angered-35117431",
-      "source": "Glasgow Live",
-      "category": "glasgow",
-      "summary": "Margaret Ann Cummings' son Mark was sexually assaulted and strangled by Stuart Leggate at a block of high-rise flats in Glasgow more than 20 years ago.",
-      "published": "2026-12-30T11:00:22+00:00",
-      "image": "https://i2-prod.glasgowlive.co.uk/incoming/article35117541.ece/ALTERNATES/s615/2_Margaret.png"
     },
     {
       "title": "How to Be Curious in 2027",
@@ -980,13 +1474,13 @@ window.DAILY_DIGEST_DATA = {
       "image": "https://cdn.sanity.io/images/cxgd3urn/production/b0fe64ad1b0ce98ecdfeae80f95ba8e3b1499f55-2953x1968.jpg?w=460"
     },
     {
-      "title": "New police unit set up in Normandy to intercept people-smuggling ‘taxi boats’",
-      "link": "https://www.theguardian.com/uk-news/2026/dec/30/french-police-unit-normandy-intercept-people-smuggling-taxi-boats-channel-uk",
-      "source": "The Guardian UK",
-      "category": "uk",
-      "summary": "Home Office says French unit will monitor wider stretches of Channel being used to smuggle people to UK A new French police unit is being set up in Normandy to try to stop people smugglers moving small boat crossings west along the Channel…",
-      "published": "2026-12-30T10:58:37+00:00",
-      "image": "https://i.guim.co.uk/img/media/50d4376ff1b4301c72fe1706e6d884132cde0ff3/373_0_6713_5370/master/6713.jpg?width=700&quality=85&auto=format&fit=max&s=821440b63b71f5da15e99e58d63ec459"
+      "title": "The story of my reward check from Don Knuth",
+      "link": "https://mathstodon.xyz/@byorgey/117673139818437657",
+      "source": "Lobsters",
+      "category": "cs",
+      "summary": "Comments",
+      "published": "2026-12-30T10:58:40+00:00",
+      "image": null
     },
     {
       "title": "What Is an Agent Harness? How It Works, What It Costs and Where It Fails",
@@ -996,15 +1490,6 @@ window.DAILY_DIGEST_DATA = {
       "summary": "An agent harness is the software around an AI model that lets it do work. It runs the loop, gives the model tools, checks each action and decides when to stop. This guide explains how one works, what it costs and where it fails. The post…",
       "published": "2026-12-30T10:56:04+00:00",
       "image": "https://www.marktechpost.com/wp-content/uploads/2026/12/what-is-an-agent-harness-01-meaning-150x150.png"
-    },
-    {
-      "title": "Stolen Christmas presents returned to family",
-      "link": "https://www.bbc.co.uk/news/articles/cm79982l7r3yo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC England",
-      "category": "england",
-      "summary": "The Bishop Auckland family's haul was returned on Christmas Day, according to Durham Police.",
-      "published": "2026-12-30T10:54:22+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/76ae/live/83684650-043a-11f2-867a-3f6d23f2a099.jpg"
     },
     {
       "title": "Google says cutting-edge AI code stolen in Christmas hack",
@@ -1052,6 +1537,15 @@ window.DAILY_DIGEST_DATA = {
       "image": "https://cdn.sanity.io/images/cxgd3urn/production/55dfff494dba197a47f45d5a78d12baa83b544c8-2000x1334.jpg?w=460"
     },
     {
+      "title": "Show HN: Websites that closed for the holidays for security reasons",
+      "link": "https://www.adriankrebs.ch/blog/holiday-shutdowns/",
+      "source": "Hacker News",
+      "category": "cs",
+      "summary": "Article URL: https://www.adriankrebs.ch/blog/holiday-shutdowns/ Comments URL: https://news.ycombinator.com/item?id=51117176 Points: 262 # Comments: 162",
+      "published": "2026-12-30T10:37:45+00:00",
+      "image": null
+    },
+    {
       "title": "Rome mayor bans fireworks on New Year's Eve",
       "link": "https://www.wantedinrome.com/news/fireworks-banned-in-rome-on-new-years-eve.html",
       "source": "Wanted in Rome",
@@ -1059,24 +1553,6 @@ window.DAILY_DIGEST_DATA = {
       "summary": "Ban covers firecrackers and bangers until 6 January as Italian police seize millions of illegal devices and wildlife groups warn of harm to animals. Rome has banned firecrackers, bangers, rockets and similar fireworks from 00.01 on…",
       "published": "2026-12-30T10:34:21+00:00",
       "image": "https://www.wantedinrome.com/i/preview/storage/uploads/2026/12/Rome_fireworks_ban_New_Years_Eve.jpg"
-    },
-    {
-      "title": "Claude Desktop privacy backlash tests Anthropic’s safety pitch",
-      "link": "https://www.cnbc.com/2026/12/30/anthropic-claude-privacy-backlash.html",
-      "source": "CNBC",
-      "category": "finance",
-      "summary": "Anthropic's undisclosed Claude Desktop test collected device data, prompting some users to question what else the app could access.",
-      "published": "2026-12-30T10:31:09+00:00",
-      "image": null
-    },
-    {
-      "title": "'Pagine in cammino', torna la rassegna letteraria del Consiglio regionale",
-      "link": "https://www.ansa.it/marche/notizie/2026/12/30/pagine-in-cammino-torna-la-rassegna-letteraria-del-consiglio-regionale_a66be3fd-e65c-4587-b471-27eeeefb4040.html",
-      "source": "ANSA Marche",
-      "category": "south-marche",
-      "summary": "Per l'iniziativa, confermata anche per il 2027, 41mila euro. Presto il calendario",
-      "published": "2026-12-30T10:30:19+00:00",
-      "image": null
     },
     {
       "title": "ANSA Newsroom | Tutte le puntate del nuovo approfondimento dell'Agenzia",
@@ -1097,24 +1573,6 @@ window.DAILY_DIGEST_DATA = {
       "image": "https://cdn.sanity.io/images/cxgd3urn/production/281a2a5a5487ebcbd7a4149cb8ee4fc7201814b7-1200x801.jpg?w=460"
     },
     {
-      "title": "Man charged with murder of woman in Dulwich",
-      "link": "https://www.bbc.co.uk/news/articles/cmlyyj0w9ld4o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC England",
-      "category": "england",
-      "summary": "Tributes are paid to Melanie Carew, 69, who was chair of the local tennis club.",
-      "published": "2026-12-30T10:28:17+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/33ff/live/f691f330-0433-11f2-b462-6bbda1ac84cb.jpg"
-    },
-    {
-      "title": "Edinburgh wheelchair users 'excluded' from free bus and tram travel on Hogmanay",
-      "link": "https://www.edinburghlive.co.uk/news/edinburgh-news/edinburgh-wheelchair-users-excluded-free-35117387",
-      "source": "Edinburgh Live",
-      "category": "edinburgh",
-      "summary": "'As a wheelchair user who is now limited in options for safe travel, these Hogmanay routes and plans worry me'",
-      "published": "2026-12-30T10:27:18+00:00",
-      "image": "https://i2-prod.edinburghlive.co.uk/incoming/article33735009.ece/ALTERNATES/s615/1_PXL_20260403_143636464MP.jpg"
-    },
-    {
       "title": "Everything that changes about life in Italy in January 2027",
       "link": "https://www.thelocal.it/20261230/everything-that-changes-about-life-in-italy-in-january-2027",
       "source": "The Local Italy",
@@ -1122,15 +1580,6 @@ window.DAILY_DIGEST_DATA = {
       "summary": "From public holidays and the start of Venice's carnival to price increases at popular cultural sites, here's what to expect in Italy this month.",
       "published": "2026-12-30T10:26:29+00:00",
       "image": "https://assets.thelocal.com/cdn-cgi/plain/https://apiwp.thelocal.com/wp-content/uploads/2026/12/AFP__20140112__Par7761238__v1001__MidRes__ItalyReligionEpiphanyBefanaParade.jpg@webp"
-    },
-    {
-      "title": "Marcozzi (Fi), 'bilancio tiene insieme sviluppo e tutela dei servizi'",
-      "link": "https://www.ansa.it/marche/notizie/2026/12/30/marcozzi-fi-bilancio-tiene-insieme-sviluppo-e-tutela-dei-servizi_7fa0218a-db83-47be-833f-dfb25b4d47e6.html",
-      "source": "ANSA Marche",
-      "category": "south-marche",
-      "summary": "\"Zes è uno dei principali motori per l'economia delle Marche\"",
-      "published": "2026-12-30T10:22:18+00:00",
-      "image": null
     },
     {
       "title": "Man appears in court accused of murdering 73-year-old at house in North Lanarkshire",
@@ -1142,15 +1591,6 @@ window.DAILY_DIGEST_DATA = {
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3c31/live/002d4680-0379-11f2-bee4-d9097f1e3b0d.jpg"
     },
     {
-      "title": "Controlli dei Carabinieri, a Montegranaro recuperati attrezzi rubati",
-      "link": "https://www.cronachefermane.it/2026/12/30/controlli-dei-carabinieri-a-montegranaro-recuperati-attrezzi-rubati/807694/",
-      "source": "Cronache Fermane",
-      "category": "south-marche",
-      "summary": "CRONACA - Le Forze dell'Ordine a seguito della perquisizione di un autocarro, hanno denunciato in stato di libertà due persone per ricettazione in concorso",
-      "published": "2026-12-30T10:17:03+00:00",
-      "image": null
-    },
-    {
       "title": "Poison-resistant rats are surging in London – here’s what you can do to keep them out of your house",
       "link": "https://secretldn.com/poison-resistant-rats-surging-london/",
       "source": "Secret London",
@@ -1158,24 +1598,6 @@ window.DAILY_DIGEST_DATA = {
       "summary": "How to prevent rats from entering your home Read more: Bed bug callouts have surged in London – and these are the postcodes most affected by infestations The post Poison-resistant rats are surging in London – here’s what you can do to keep…",
       "published": "2026-12-30T10:04:23+00:00",
       "image": null
-    },
-    {
-      "title": "Man in his 30s stabbed to death in south London",
-      "link": "https://www.bbc.co.uk/news/articles/cv1jjp6lwnp7o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC UK",
-      "category": "uk",
-      "summary": "Police say a murder investigation is under way after a man is stabbed in Battersea.",
-      "published": "2026-12-30T10:02:41+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/31d7/live/c43f45a0-0437-11f2-867a-3f6d23f2a099.jpg"
-    },
-    {
-      "title": "Rimpatriata della classe 1986: il saluto all’anno vecchio festeggiando insieme i 40 anni",
-      "link": "https://www.cronachepicene.it/2026/12/30/rimpatriata-della-classe-1986-il-saluto-allanno-vecchio-festeggiando-insieme-i-40-anni/636438/",
-      "source": "Cronache Picene",
-      "category": "south-marche",
-      "summary": "GROTTAMMARE - A unire i partecipanti è un legame che affonda le proprie radici nel passato, fin dai tempi dei banchi delle scuole elementari, medie e superiori",
-      "published": "2026-12-30T10:00:22+00:00",
-      "image": "https://www.cronachepicene.it/wp-content/uploads/2026/12/GROTTAMMARE-CLASSE-1986-1.jpeg"
     },
     {
       "title": "Herodotus on Babylon: Truth in Ancient Historical Writing",
@@ -1223,15 +1645,6 @@ window.DAILY_DIGEST_DATA = {
       "image": null
     },
     {
-      "title": "The much-loved Edinburgh businesses we lost in a 'tough year for trade'",
-      "link": "https://www.edinburghlive.co.uk/news/edinburgh-news/much-loved-edinburgh-businesses-lost-35069050",
-      "source": "Edinburgh Live",
-      "category": "edinburgh",
-      "summary": "\"Everyone is struggling and everything has become expensive\"",
-      "published": "2026-12-30T09:48:20+00:00",
-      "image": "https://i2-prod.edinburghlive.co.uk/incoming/article35069552.ece/ALTERNATES/s615/1_d8f35114-5b03-4c99-8a06-9fd78e203abbjfif.jpg"
-    },
-    {
       "title": "In 1835, Madame Tussauds opened its doors for the first time on Baker Street; now, the original site is home to cafes, bakeries, and a street food market",
       "link": "https://secretldn.com/madame-tussauds-original-location-baker-street/",
       "source": "Secret London",
@@ -1239,15 +1652,6 @@ window.DAILY_DIGEST_DATA = {
       "summary": "Madame Tussauds is inarguably one of the biggest (and perhaps most curious) attractions in London, with its display of celebrity and historical wax figures. It’s also visually unmistakable heading down Marylebone Road, with its…",
       "published": "2026-12-30T09:42:06+00:00",
       "image": null
-    },
-    {
-      "title": "‘You’re risking your life’: experts warn against buying weight-loss drugs from unregulated sellers",
-      "link": "https://www.theguardian.com/science/2026/dec/30/experts-warning-weight-loss-drugs-unregulated-online-sellers",
-      "source": "The Guardian UK",
-      "category": "uk",
-      "summary": "Britons with goal of slimming down urged to resist opting for potentially dangerous, cut-price options While many Britons will start the new year with plans to lose weight, they could be putting their life at risk by sourcing slimming…",
-      "published": "2026-12-30T09:33:30+00:00",
-      "image": "https://i.guim.co.uk/img/media/4a1e391f4d9dae1e9b4631bcbf0e59aed2cb9281/466_0_4602_3682/master/4602.jpg?width=700&quality=85&auto=format&fit=max&s=23c74e8920f81023e8478568114d20a1"
     },
     {
       "title": "Coinbase says Christmas Day hack didn't affect customer funds",
@@ -1259,67 +1663,22 @@ window.DAILY_DIGEST_DATA = {
       "image": null
     },
     {
-      "title": "La Befana arriva a Monteprandone e Centobuchi: spettacoli, laboratori e tradizioni",
-      "link": "https://www.cronachepicene.it/2026/12/30/la-befana-arriva-a-monteprandone-e-centobuchi-spettacoli-laboratori-e-tradizioni/636421/",
-      "source": "Cronache Picene",
-      "category": "south-marche",
-      "summary": "APPUNTAMENTI - Il 6 gennaio giornata conclusiva di “Natale al Centopercento”: dai Re Magi alle befane acrobate, animazione per bambini, pista di pattinaggio e l’ultimo giorno di apertura della Mostra nazionale di arte presepiale",
-      "published": "2026-12-30T09:15:18+00:00",
-      "image": "https://www.cronachepicene.it/wp-content/uploads/2026/12/monteprandone-natale-al-cento-per-cento.webp"
-    },
-    {
-      "title": "Today in Italy: A roundup of the latest news on Wednesday",
-      "link": "https://www.thelocal.it/20261230/today-in-italy-a-roundup-of-the-latest-news-on-wednesday-150",
-      "source": "The Local Italy",
-      "category": "italy",
-      "summary": "Italy's 2027 budget becomes law, Rome bans New Year's fireworks, and more news on Wednesday.",
-      "published": "2026-12-30T08:56:26+00:00",
-      "image": "https://assets.thelocal.com/cdn-cgi/plain/https://apiwp.thelocal.com/wp-content/uploads/2026/12/AFP__20250101__36RV2AP__v1__MidRes__ItalyNewYear.jpg@webp"
-    },
-    {
       "title": "UK house price growth flatlined in 2026 as Iran war drove up borrowing costs",
       "link": "https://www.theguardian.com/business/2026/dec/30/uk-house-price-growth-flatlined-iran-war-borrowing-costs",
       "source": "The Guardian Business",
       "category": "finance",
-      "summary": "Average price of home was £270,693 in December, a drop of 0.4% from month earlier, Nationwide says Business live – latest updates House price growth flatlined in 2026, in the weakest performance for the UK housing market since January…",
+      "summary": "Average price of home was £270,693 in December, a drop of 0.4% from month earlier, according to Nationwide Business live – latest updates House price growth flatlined in 2026, in the weakest performance for the UK housing market since…",
       "published": "2026-12-30T08:50:31+00:00",
       "image": "https://i.guim.co.uk/img/media/9e07c6077ba013c9c40edb46a8015ce268d0d3e3/1850_13_5049_4042/master/5049.jpg?width=700&quality=85&auto=format&fit=max&s=0b5eea064d82fc0fe4cb012d153d4372"
     },
     {
-      "title": "Great British Railway’s £800 million ticketing website WONT cost £800 million",
+      "title": "Great British Railways’ £800 million ticketing website WON’T cost £800 million",
       "link": "https://www.ianvisits.co.uk/articles/one-railway-one-website-gbr-sets-out-plans-for-national-ticketing-service-95308/",
       "source": "IanVisits",
       "category": "events-london",
       "summary": "Britain’s 14 publicly owned train operators will eventually have their ticketing websites and smartphone apps replaced by a single national platform. Read more ›",
       "published": "2026-12-30T08:45:19+00:00",
       "image": null
-    },
-    {
-      "title": "Fuochi d’artificio senza autorizzazioni, sequestrati 350 chili di materiale esplodente in un negozio",
-      "link": "https://www.cronachepicene.it/2026/12/30/fuochi-dartificio-senza-autorizzazioni-sequestrati-350-chili-di-materiale-esplodente-in-un-negozio/636411/",
-      "source": "Cronache Picene",
-      "category": "south-marche",
-      "summary": "ASCOLI - Operazione della Guardia di Finanza: oltre mille articoli pirotecnici custoditi senza le necessarie precauzioni e vicino a sostanze infiammabili; sequestrati complessivamente quasi 900mila prodotti irregolari, tra cui luci…",
-      "published": "2026-12-30T08:43:33+00:00",
-      "image": "https://www.cronachepicene.it/wp-content/uploads/2026/12/28122026_122552_DSCN8534-mod-con-logo.jpg"
-    },
-    {
-      "title": "Anger as village Christmas tree cut down by vandals",
-      "link": "https://www.bbc.co.uk/news/articles/c8wyydryr45wo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC England",
-      "category": "england",
-      "summary": "The village Christmas tree is believed to have been felled in the early hours of Christmas Day.",
-      "published": "2026-12-30T08:35:17+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bbc6/live/7c1c98c0-03cb-11f2-9789-d34d7df2383c.jpg"
-    },
-    {
-      "title": "'Giant of Northern Soul' Russ Winstanley dies",
-      "link": "https://www.bbc.co.uk/news/articles/cm1dd4z990keo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC UK",
-      "category": "uk",
-      "summary": "Russ Winstanley founded the legendary Wigan Casino all-nighters in 1973.",
-      "published": "2026-12-30T08:32:08+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1c2a/live/8b692a40-03d1-11f2-9789-d34d7df2383c.jpg"
     },
     {
       "title": "New UK-funded French task force to target small boat crossings from remote spots",
@@ -1331,22 +1690,13 @@ window.DAILY_DIGEST_DATA = {
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7c4b/live/d0079ef0-0428-11f2-9be4-255d8ae9759a.jpg"
     },
     {
-      "title": "New BunkerBuster Linux kernel flaw lets attackers bypass firewalls",
-      "link": "https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls/",
-      "source": "BleepingComputer",
-      "category": "cybersecurity",
-      "summary": "A 12-year-old Linux kernel security flaw (dubbed BunkerBuster) can let remote attackers bypass host-based IPv6 firewall rules and reach internal or restricted network services like SSH, even when the firewall explicitly blocks external…",
-      "published": "2026-12-30T08:14:11+00:00",
+      "title": "Why I love Julia",
+      "link": "https://blog.ofdisorder.de/blogs/006.html",
+      "source": "Lobsters",
+      "category": "cs",
+      "summary": "Comments",
+      "published": "2026-12-30T08:26:57+00:00",
       "image": null
-    },
-    {
-      "title": "“Giù le mani da Cuba”, centinaia in piazza Simonetti: da Ascoli un appello per la pace",
-      "link": "https://www.cronachepicene.it/2026/12/30/giu-le-mani-da-cuba-centinaia-in-piazza-simonetti-da-ascoli-un-appello-per-la-pace/636379/",
-      "source": "Cronache Picene",
-      "category": "south-marche",
-      "summary": "PRESIDIO promosso dall’associazione Amicizia Italia-Cuba delle Marche con associazioni, sindacati, studenti e rappresentanti delle istituzioni. Al centro degli interventi la condanna dell'azione militare statunitense e la difesa…",
-      "published": "2026-12-30T08:10:03+00:00",
-      "image": "https://www.cronachepicene.it/wp-content/uploads/2026/12/Manifestazione-Cuba-ascoli-2-e1798617619280.jpg"
     },
     {
       "title": "In Asian Waters: Oceanic Worlds from Yemen to Yokohama",
@@ -1385,13 +1735,13 @@ window.DAILY_DIGEST_DATA = {
       "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgUsteJ-gfCiPIIZ0VZEJYCOQ8z7XBM1pPGCzV_Fh0v0JilfTa8G9pmiwwB5CDQ8goAICyJcBiGYoYI3jjvhey0aaqWxFAGrIbXV__zgiNXXruBa5gBgajRYxLR5x2E8JLMhDZ_CHjyLJXScv96MTz0SsiRyUikf2eMmjwhsfGXZkOWRypb8S6Em9yAZ0AQ/s1600/1000134067.png"
     },
     {
-      "title": "Ricostruzione pubblica, nel Piceno 155,8 milioni per 74 interventi: il nuovo Piano finanzia opere strategiche",
-      "link": "https://www.cronachepicene.it/2026/12/30/ricostruzione-pubblica-nel-piceno-1558-milioni-per-74-interventi-il-nuovo-piano-finanzia-opere-strategiche/636072/",
-      "source": "Cronache Picene",
-      "category": "south-marche",
-      "summary": "DALL’Acquedotto dei Sibillini alla caserma Clementi, dalle scuole al recupero di edifici storici e luoghi di culto: nel programma regionale da 440,3 milioni una quota consistente è destinata alla provincia di Ascoli. Intanto la…",
-      "published": "2026-12-30T07:33:45+00:00",
-      "image": "https://www.cronachepicene.it/wp-content/uploads/2026/12/Acquedotto-Antisismico-dei-Sibillini4-Castelli-e-Perosa.jpg"
+      "title": "A fast, formally verified, and trustworthy Wasm compiler",
+      "link": "https://arxiv.org/abs/2612.42643",
+      "source": "Hacker News",
+      "category": "cs",
+      "summary": "Article URL: https://arxiv.org/abs/2612.42643 Comments URL: https://news.ycombinator.com/item?id=51115843 Points: 160 # Comments: 53",
+      "published": "2026-12-30T07:55:12+00:00",
+      "image": null
     },
     {
       "title": "Bakerloo line extension gains political backing but new trains deadline looms",
@@ -1412,39 +1762,21 @@ window.DAILY_DIGEST_DATA = {
       "image": null
     },
     {
-      "title": "Landline users to be moved on to emergency backups as BT switches off copper network",
-      "link": "https://www.theguardian.com/business/2026/dec/30/digital-deadline-looms-uk-landline-customers-bt",
-      "source": "The Guardian Business",
-      "category": "finance",
-      "summary": "Thousands of households using old lines at risk of losing phone connection when service ends on 31 January Thousands of landline customers are expected to be moved on to emergency alternatives to keep their phones working after failing to…",
-      "published": "2026-12-30T07:00:14+00:00",
-      "image": "https://i.guim.co.uk/img/media/d3555c264355ddd0a1b7078b86e2203239bc0d1f/480_0_4800_3840/master/4800.jpg?width=700&quality=85&auto=format&fit=max&s=c93dcdd84e508e0da61bf369c1eaeddf"
-    },
-    {
-      "title": "‘Asbestos’, ‘arsenic’ and ‘unexploded’ German bomb risks as Trafford primary school demolition greenlit",
-      "link": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/asbestos-arsenic-unexploded-german-bomb-35115404",
-      "source": "MEN What's On",
-      "category": "events-manchester",
-      "summary": "The primary school is set to be torn down and rebuilt as part of the Government's School Rebuilding Programme but on-site risks may complicate matters",
-      "published": "2026-12-30T06:59:11+00:00",
-      "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article34019007.ece/ALTERNATES/s615/0_BartonCLough_Exterior_v1-copy-1024x576.jpg"
-    },
-    {
-      "title": "MEN Quiz of the Year 2026: How well do you remember the last 12 months?",
-      "link": "https://www.manchestereveningnews.co.uk/news/uk-news/men-quiz-the-year-2026-35052582",
-      "source": "MEN What's On",
-      "category": "events-manchester",
-      "summary": "It was a year where Andy Burnham became president, Olivia Dean dominated the charts and Wayne Rooney won the hearts of the nation",
-      "published": "2026-12-30T06:55:27+00:00",
-      "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35034340.ece/ALTERNATES/s615/0_JS426429106.jpg"
-    },
-    {
       "title": "The boldest bitcoin predictions for 2027 are in — from $25,000 to $150,000",
       "link": "https://www.cnbc.com/2026/12/30/bitcoin-price-predictions-2027.html",
       "source": "CNBC",
       "category": "finance",
       "summary": "Many commentators saw bitcoin hitting new highs in 2026, but that did not materialize due to security concerns and macro factors weighing on the market.",
       "published": "2026-12-30T06:44:35+00:00",
+      "image": null
+    },
+    {
+      "title": "Beating Neural Nets with Code",
+      "link": "https://trinkle23897.github.io/beating-neural-nets/",
+      "source": "Hacker News",
+      "category": "cs",
+      "summary": "Article URL: https://trinkle23897.github.io/beating-neural-nets/ Comments URL: https://news.ycombinator.com/item?id=51115249 Points: 246 # Comments: 84",
+      "published": "2026-12-30T06:35:19+00:00",
       "image": null
     },
     {
@@ -1455,33 +1787,6 @@ window.DAILY_DIGEST_DATA = {
       "summary": "Il 2 agosto, visibile dall'Italia come parziale. A febbraio Marte e Giove luminosissimi",
       "published": "2026-12-30T06:30:36+00:00",
       "image": null
-    },
-    {
-      "title": "Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says",
-      "link": "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html",
-      "source": "CNBC",
-      "category": "finance",
-      "summary": "Oracle could buy the chips and lease them to OpenAI, The Information reported. The custom processors could reduce OpenAI’s reliance on Nvidia for inference.",
-      "published": "2026-12-30T06:23:11+00:00",
-      "image": null
-    },
-    {
-      "title": "Manchester New Year's Eve fireworks road closures and tram diversions - full list",
-      "link": "https://www.manchestereveningnews.co.uk/whats-on/whats-on-news/manchester-new-years-eve-fireworks-35084155",
-      "source": "MEN What's On",
-      "category": "events-manchester",
-      "summary": "Two big celebrations will be taking place in the city centre",
-      "published": "2026-12-30T06:08:09+00:00",
-      "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35084202.ece/ALTERNATES/s615/0_The-New-Years-Eve-Fireworks-2026-Peter-Street-Manchester.jpg"
-    },
-    {
-      "title": "Manchester's New Year's Eve fireworks 2026 - location, start time, capacity, and how to get there",
-      "link": "https://www.manchestereveningnews.co.uk/whats-on/whats-on-news/manchesters-new-years-eve-fireworks-35084305",
-      "source": "MEN What's On",
-      "category": "events-manchester",
-      "summary": "Manchester to welcome in 2027 with two city centre events this year including a free firework spectacular - all the details",
-      "published": "2026-12-30T06:07:44+00:00",
-      "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article33149947.ece/ALTERNATES/s615/4_New-Years-Eve-2025.jpg"
     },
     {
       "title": "Childhood neighbours from Fife reunite by 'sheer chance' as England shinty captains",
@@ -1511,15 +1816,6 @@ window.DAILY_DIGEST_DATA = {
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9e04/live/cdae6ac0-037a-11f2-857b-116d6e26972c.jpg"
     },
     {
-      "title": "AI growth, rising interest rates and more: five charts that underpin the UK economy in 2027",
-      "link": "https://www.theguardian.com/business/2026/dec/30/ai-interest-rates-uk-economy-2027-iran-war",
-      "source": "The Guardian Business",
-      "category": "finance",
-      "summary": "Britain has been more resilient than expected despite the Iran war, but growth is forecast to slow Larry Elliott: 2027 looks like a straight choice between boom and bust Britain’s economy defied expectations for a slowdown in 2026 amid the…",
-      "published": "2026-12-30T06:00:13+00:00",
-      "image": "https://i.guim.co.uk/img/media/ec63cb16f445d0edfab5627224295056e3e39a62/170_0_6501_5203/master/6501.jpg?width=700&quality=85&auto=format&fit=max&s=b0b722a1ec98135c6f1e2a97aedc3bff"
-    },
-    {
       "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
       "link": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
       "source": "The Hacker News",
@@ -1527,6 +1823,15 @@ window.DAILY_DIGEST_DATA = {
       "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday placed four vulnerabilities affecting Teclib GLPI, pluginsGLPI, CAREL boss supervisors, and Nu.Validator to its Known Exploited Vulnerabilities (KEV) catalog…",
       "published": "2026-12-30T05:18:45+00:00",
       "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjCZZboCFvYOFu6neZitb0zbkVsR8g74jXsUWDbBypUMI1q9QWeYgtrH6tqfUmp23xG8qSuC1jB9yBzw7MDXiDQIxDT4L9cvH8MR69Okbmw0d8v_-MMH6Gaye1rzcwgZ5uiMK14MyXzcAil7qg3bZ7LW8iUPz6boZnA50Fnz_YhlM-COsPxOFJKUWV7VHKj/s1600/cisa-www.jpg"
+    },
+    {
+      "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
+      "link": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
+      "source": "Hacker News",
+      "category": "cs",
+      "summary": "Article URL: https://twitter.com/GeorgeLubaretsi/status/2138044288638337072 Comments URL: https://news.ycombinator.com/item?id=51114459 Points: 1114 # Comments: 490",
+      "published": "2026-12-30T04:39:27+00:00",
+      "image": null
     },
     {
       "title": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
@@ -1572,15 +1877,6 @@ window.DAILY_DIGEST_DATA = {
       "summary": "Using OpenAI's Skydive to voice control Bambu Studio on my Mac, describing a simple 3D object out loud which it then models and sends to the printer , is the most Tony Stark Jarvis experience I've ever had. Tags: generative-ai , openai …",
       "published": "2026-12-30T01:28:11+00:00",
       "image": null
-    },
-    {
-      "title": "Newly released government files show concerns over George Best's funeral funding",
-      "link": "https://www.bbc.co.uk/news/articles/cry88nx8y7nqo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC UK",
-      "category": "uk",
-      "summary": "BBC News NI takes a look at some of the information in newly released government files including information on concerns around George Best's funeral.",
-      "published": "2026-12-30T01:20:21+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8364/live/e9d30680-ff00-11f1-9fa6-cf13276c3d88.jpg"
     },
     {
       "title": "Quoting Amos Wenger",
@@ -1911,7 +2207,7 @@ window.DAILY_DIGEST_DATA = {
       "link": "https://en.wikipedia.org/wiki/Harry_Potter_(TV_series)",
       "source": "Wikipedia Most Read",
       "category": "mostread",
-      "summary": "205,443 views today — HBO fantasy television series",
+      "summary": "205,443 views today — 2026 HBO fantasy television series",
       "published": "2026-12-30T00:00:00+00:00",
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Harry_Potter_TV_series_logo.png/330px-Harry_Potter_TV_series_logo.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
     },
@@ -1943,6 +2239,15 @@ window.DAILY_DIGEST_DATA = {
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/2026_United_States_Attack_on_Cuba_Location_Map.svg/330px-2026_United_States_Attack_on_Cuba_Location_Map.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
     },
     {
+      "title": "Happy 17th Birthday to Krebsonsecurity.com",
+      "link": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
+      "source": "Hacker News",
+      "category": "cs",
+      "summary": "Article URL: https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/ Comments URL: https://news.ycombinator.com/item?id=51111927 Points: 353 # Comments: 31",
+      "published": "2026-12-29T23:33:38+00:00",
+      "image": null
+    },
+    {
       "title": "We dug, we pestered, we published: our favorite scoops of 2026",
       "link": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
       "source": "TechCrunch AI",
@@ -1952,13 +2257,13 @@ window.DAILY_DIGEST_DATA = {
       "image": null
     },
     {
-      "title": "Happy 17th Birthday to KrebsOnSecurity.com",
-      "link": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
-      "source": "Krebs on Security",
-      "category": "cybersecurity",
-      "summary": "KrebsOnSecurity celebrates its 17th anniversary today! Congratulations on making it through a rather tumultuous year that ceaselessly tested us on nearly everything we've learned about security. Despite featuring far fewer stories than…",
-      "published": "2026-12-29T23:17:21+00:00",
-      "image": null
+      "title": "AI Speeds Up Fab Investigations, but Engineers Still Determine the Root Cause",
+      "link": "https://spectrum.ieee.org/spotlight-ai-semiconductor-fab-investigations",
+      "source": "IEEE Spectrum",
+      "category": "cs",
+      "summary": "This article is brought to you by Spotfire . Root-cause analysis (RCA) of a yield excursion costs more the longer the investigation runs. Fabs usually detect an excursion quickly and contain the suspect lots or tools, but containment is…",
+      "published": "2026-12-29T23:09:36+00:00",
+      "image": "https://spectrum.ieee.org/media-library/engineer-in-chip-fabrication-lab-inspecting-a-shiny-silicon-wafer-beside-a-microscope.jpg?id=68951948&width=980"
     },
     {
       "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
@@ -2033,15 +2338,6 @@ window.DAILY_DIGEST_DATA = {
       "image": null
     },
     {
-      "title": "What Trump’s Cuba strike could mean for China’s Taiwan plans",
-      "link": "https://www.cnbc.com/2026/12/29/trump-cuba-china-taiwan.html",
-      "source": "CNBC",
-      "category": "finance",
-      "summary": "Trump reportedly warned lawmakers over the holidays that a Chinese attack on Taiwan is \"inevitable\" now that an export controls bill has passed.",
-      "published": "2026-12-29T21:31:47+00:00",
-      "image": null
-    },
-    {
       "title": "Troy Sanders Explains How Mastodon’s Livelihood Depends On “Cotton”",
       "link": "https://stereogum.com/2659753/troy-sanders-mastodons-livelihood-depends-on-cotton-merch-sales/news/",
       "source": "Stereogum",
@@ -2051,30 +2347,12 @@ window.DAILY_DIGEST_DATA = {
       "image": "https://lede-admin.stereogum.com/wp-content/uploads/sites/64/2026/12/mastodon-merch.png?w=564"
     },
     {
-      "title": "Google says attacker stole code of Gemini AI models in cyber breach",
-      "link": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html",
-      "source": "CNBC",
-      "category": "finance",
-      "summary": "Google said in a filing that an attacker used an employee credential to steal code from two of its popular AI models from a testing environment last week.",
-      "published": "2026-12-29T21:08:46+00:00",
-      "image": null
-    },
-    {
       "title": "glibc local privilege escalation bug",
       "link": "https://wakefield.co/research/glibc-local-privilege-escalation",
       "source": "Lobsters",
       "category": "cs",
       "summary": "Comments",
       "published": "2026-12-29T20:41:35+00:00",
-      "image": null
-    },
-    {
-      "title": "PaperCut patches seven flaws exploited in zero-day attacks",
-      "link": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
-      "source": "BleepingComputer",
-      "category": "cybersecurity",
-      "summary": "PaperCut has released emergency security updates for its NG and MF print management software, addressing seven flaws, some of them exploited in attacks against internet-exposed servers. [...]",
-      "published": "2026-12-29T20:36:45+00:00",
       "image": null
     },
     {
@@ -2139,15 +2417,6 @@ window.DAILY_DIGEST_DATA = {
       "summary": "The post Mazzy Star’s Suki Ewers Dead At 66 appeared first on Stereogum .",
       "published": "2026-12-29T19:45:35+00:00",
       "image": "https://lede-admin.stereogum.com/wp-content/uploads/sites/64/2026/12/492246490_1416371272657637_2840047642338831874_n.jpg?w=564"
-    },
-    {
-      "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
-      "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
-      "source": "BleepingComputer",
-      "category": "cybersecurity",
-      "summary": "A critical vulnerability (CVE-2026-81735) in UI-TARS, ByteDance's open-source AI agent project, is being exploited in attacks to execute commands without authentication. [...]",
-      "published": "2026-12-29T19:17:32+00:00",
-      "image": null
     },
     {
       "title": "Teen Mentors Open the Door to STEM Research",
@@ -2249,15 +2518,6 @@ window.DAILY_DIGEST_DATA = {
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b2fb/live/06e816a0-03a4-11f2-9391-51c9875fea60.jpg"
     },
     {
-      "title": "niri v26.12 released",
-      "link": "https://mastodon.online/@YaLTeR/117870110467920545",
-      "source": "Lobsters",
-      "category": "cs",
-      "summary": "Comments",
-      "published": "2026-12-29T17:00:23+00:00",
-      "image": null
-    },
-    {
       "title": "Manchester Airport trains on Thursday 31 December: TransPennine Express strike hits every route – how to use your ticket on trams, buses and Northern",
       "link": "https://secretmanchester.com/transpennine-express-new-years-eve-manchester-airport-train-strikes/",
       "source": "Secret Manchester",
@@ -2285,15 +2545,6 @@ window.DAILY_DIGEST_DATA = {
       "image": "https://th-thumbnailer.cdn-si-edu.com/hesWajDBiXSKqHibCo2m3xyIVm4=/420x240/filters:focal(750x500:751x501)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/6f/f4/6ff4102e-59f1-4150-a211-208f5cb0dece/smithmag-publicdomain-2026.jpg"
     },
     {
-      "title": "Wyoming declares state of emergency after flood of cyberattacks",
-      "link": "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/",
-      "source": "BleepingComputer",
-      "category": "cybersecurity",
-      "summary": "The State of Wyoming declared a state of emergency on Monday following multiple cyberattacks, the most recent of which affected government systems this month. [...]",
-      "published": "2026-12-29T16:32:43+00:00",
-      "image": null
-    },
-    {
       "title": "Discount retailer Poundstretcher on brink of administration",
       "link": "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&at_campaign=rss",
       "source": "BBC Business",
@@ -2303,48 +2554,12 @@ window.DAILY_DIGEST_DATA = {
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cc69/live/c4e5d310-02bc-11f2-8f7a-674c63c71558.jpg"
     },
     {
-      "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
-      "link": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
-      "source": "The Hacker News",
-      "category": "cybersecurity",
-      "summary": "Google on Tuesday disclosed that an unknown attacker exploited a flaw involving an employee credential to breach a testing environment and steal copies of Gemini 4 Hydrogen and Carbon code. The cyber intrusion, which took place on December…",
-      "published": "2026-12-29T16:11:48+00:00",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhE9QFtTmjKb5SuLFh7Q7spn_TsGsve0uD5MrPQfQNqhYyzHMxoQfCVGKJw8wm8v99RImL66TwSF2wvLsq1Ag4sKdQwO4bcC4SFz8GJ4tMxlDodX-K695o6XKPvcFXES97q6KGcY57tQoJigaKAplM8w9so7l4dr_-TWFweWD_hwA80S4m3mEbbUyUHdMq5/s1600/gemini-code.jpg"
-    },
-    {
-      "title": "Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code",
-      "link": "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html",
-      "source": "The Hacker News",
-      "category": "cybersecurity",
-      "summary": "Anthropic on Tuesday said it has removed an \"intrusive module\" that was quietly slipped into the Claude Desktop app, and that it plans to remove similar code from its Android and iOS apps. In a statement posted today, the artificial…",
-      "published": "2026-12-29T16:11:45+00:00",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg9nyTdbG-fq6iN5KJYG5VZmL4FCPyFjr8IciYaIbJXtyMvm75GKZdDnmhAh7hpwJCGgQye9VvOEPAQIQniiY8ITckTKISSJrhALWcckerUxpDhWfmYGTCc0PcDA5mWI5yJ9BMSnu3dQH2hM6k61Q02YPti5cJ7j7BCfSFJGWspFBKkDETuPxgUDB2FMBoS/s1600/claude-ai.jpg"
-    },
-    {
-      "title": "Snow and ice warnings for parts of UK as colder weather set to arrive",
-      "link": "https://www.bbc.co.uk/weather/articles/cwe88v2qr2y5o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC UK",
-      "category": "uk",
-      "summary": "Cold weather returns to the UK with a risk of ice and snow over the next few days across Scotland and parts of England into New Year's Eve.",
-      "published": "2026-12-29T16:09:29+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6830/live/1bec0c70-039d-11f2-95fd-433a5331e6e7.jpg"
-    },
-    {
       "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
       "link": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
       "source": "TechCrunch AI",
       "category": "ai",
       "summary": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
       "published": "2026-12-29T16:05:00+00:00",
-      "image": null
-    },
-    {
-      "title": "HS2 sets out its 2027 construction plans around Euston station",
-      "link": "https://www.ianvisits.co.uk/articles/hs2-sets-out-its-2027-construction-plans-around-euston-station-95000/",
-      "source": "IanVisits",
-      "category": "events-london",
-      "summary": "A road bridge near Euston station is set to close to vehicles for nearly six years as HS2 prepares for major tunnelling and excavation works. Read more ›",
-      "published": "2026-12-29T16:00:18+00:00",
       "image": null
     },
     {
@@ -2411,15 +2626,6 @@ window.DAILY_DIGEST_DATA = {
       "image": "https://www.wantedinrome.com/i/preview/storage/uploads/2026/12/Leaning_Tower_Pisa_parachute_jump.jpg"
     },
     {
-      "title": "The next wave of software innovation will come from removing layers",
-      "link": "https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers",
-      "source": "Lobsters",
-      "category": "cs",
-      "summary": "Comments",
-      "published": "2026-12-29T15:20:08+00:00",
-      "image": null
-    },
-    {
       "title": "Pine martens spotted in Glasgow as species recovers from near extinction",
       "link": "https://www.bbc.co.uk/news/articles/cqp88vz4nmp2o?at_medium=RSS&at_campaign=rss",
       "source": "BBC Glasgow",
@@ -2435,15 +2641,6 @@ window.DAILY_DIGEST_DATA = {
       "category": "anthropology",
       "summary": "A groundbreaking new method for identifying fossil species has revealed that fossils previously classified as a single species of Velociraptor actually represent four distinct species. The discovery suggests that dinosaur diversity may…",
       "published": "2026-12-29T15:02:37+00:00",
-      "image": null
-    },
-    {
-      "title": "Angel tube station to be exit-only from this weekend until further notice",
-      "link": "https://www.ianvisits.co.uk/articles/angel-tube-station-to-be-exit-only-from-this-weekend-until-further-notice-95297/",
-      "source": "IanVisits",
-      "category": "events-london",
-      "summary": "You won't be able to catch a train from Angel tube station from this weekend onwards, as it will be an exit-only station at weekends until further notice. Read more ›",
-      "published": "2026-12-29T15:00:50+00:00",
       "image": null
     },
     {
@@ -2492,15 +2689,6 @@ window.DAILY_DIGEST_DATA = {
       "image": null
     },
     {
-      "title": "Mummers, wassail and folklore: Bankside’s Twelfth Night with free riverside revels",
-      "link": "https://www.ianvisits.co.uk/articles/mummers-wassail-and-folklore-bankside-marks-twelfth-night-with-free-riverside-revels-2-95134/",
-      "source": "IanVisits",
-      "category": "events-london",
-      "summary": "Bankside’s annual Twelfth Night revels will return on Sunday 10th January, as the Lions Part troupe of actors perform a mummers play for free. Read more ›",
-      "published": "2026-12-29T14:00:31+00:00",
-      "image": null
-    },
-    {
       "title": "Panic, Prepare & Nothing Happens: The Paradox of Crisis Prevention",
       "link": "https://www.darkreading.com/cyber-risk/panic-prepare-nothing-paradox-crisis-prevention",
       "source": "Dark Reading",
@@ -2537,6 +2725,15 @@ window.DAILY_DIGEST_DATA = {
       "image": null
     },
     {
+      "title": "Rain, snow and colder temperatures forecast for Italy over New Year",
+      "link": "https://www.thelocal.it/20261229/rain-snow-and-colder-temperatures-forecast-for-italy-over-new-year",
+      "source": "The Local Italy",
+      "category": "italy",
+      "summary": "Forecasters in Italy have predicted some cold and wet weather for the end of year. There may even be some snow in parts of the country.",
+      "published": "2026-12-29T12:50:41+00:00",
+      "image": "https://assets.thelocal.com/cdn-cgi/plain/https://apiwp.thelocal.com/wp-content/uploads/2026/06/AFP__20111020__DV1064644__v2__HighRes__ItalyWeatherStormRain.jpg@webp"
+    },
+    {
       "title": "How the Deadliest Bridge Disaster of the 19th Century Underscored the Need for Sweeping Reforms to the Railroad Industry",
       "link": "https://www.smithsonianmag.com/history/how-the-deadliest-bridge-disaster-of-the-19th-century-underscored-the-need-for-sweeping-reforms-to-the-railroad-industry-180990081/",
       "source": "Smithsonian History",
@@ -2571,15 +2768,6 @@ window.DAILY_DIGEST_DATA = {
       "summary": "From more consolidation to the demise of the private view, here are some key predictions for the coming year",
       "published": "2026-12-29T10:30:24+00:00",
       "image": "https://cdn.sanity.io/images/cxgd3urn/production/2fbff6c20b622785bc4a63796757a15abc6ffb22-3071x2047.jpg?w=460"
-    },
-    {
-      "title": "Why is everyone excited to be unemployed?",
-      "link": "https://foal.neocities.org/post/llm_programming",
-      "source": "Lobsters",
-      "category": "cs",
-      "summary": "Comments",
-      "published": "2026-12-29T10:21:24+00:00",
-      "image": null
     },
     {
       "title": "Vatican says Max the puppy is a gift to the papal household, not the pope's pet",
@@ -2645,15 +2833,6 @@ window.DAILY_DIGEST_DATA = {
       "image": "https://www.wantedinrome.com/i/preview/storage/uploads/2026/12/Rome_New_Year_Day_dive_tuffo_nel_tevere.jpg"
     },
     {
-      "title": "Protests erupt in Italy in solidarity with Cuba against US strikes",
-      "link": "https://www.wantedinrome.com/news/protests-erupt-in-italy-in-solidarity-with-cuba-against-us-strikes.html",
-      "source": "Wanted in Rome",
-      "category": "italy",
-      "summary": "Thousands rally outside US diplomatic missions in Rome, Milan and Florence, as Italy's foreign minister Tajani voices concern and the Vatican says Pope Leo is following events closely. Demonstrations took place in cities across Italy on…",
-      "published": "2026-12-29T08:00:50+00:00",
-      "image": "https://www.wantedinrome.com/i/preview/storage/uploads/2026/12/Italy_Cuba_protests.jpg"
-    },
-    {
       "title": "45+ Cheerful Things To Do In London This Month: January 2027",
       "link": "https://londonist.com/london/things-to-do/things-to-do-in-london-in-january",
       "source": "Londonist",
@@ -2717,15 +2896,6 @@ window.DAILY_DIGEST_DATA = {
       "image": null
     },
     {
-      "title": "Linux man-pages are no longer maintained due to lack of funding",
-      "link": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x%40devuan/",
-      "source": "Lobsters",
-      "category": "cs",
-      "summary": "Comments",
-      "published": "2026-12-29T01:08:58+00:00",
-      "image": null
-    },
-    {
       "title": "Dating – “kindofwhitetiger”",
       "link": "https://stereogum.com/2659346/dating-kindofwhitetiger/music/",
       "source": "Stereogum",
@@ -2741,15 +2911,6 @@ window.DAILY_DIGEST_DATA = {
       "category": "music",
       "summary": "Strip it down and Power Glitch is a collection of glitch tracks. Some of it is repetitive. There are a lot of pauses, hard stops and small tweaks, and the stops do as much rhythmic work as the noise around them. With no beat to hold onto…",
       "published": "2026-12-28T23:15:13+00:00",
-      "image": null
-    },
-    {
-      "title": "AI’s gift to workers in 2027 could be more security holes to patch",
-      "link": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
-      "source": "TechCrunch AI",
-      "category": "ai",
-      "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
-      "published": "2026-12-28T22:30:28+00:00",
       "image": null
     },
     {
@@ -2823,24 +2984,6 @@ window.DAILY_DIGEST_DATA = {
       "summary": "MCP (Model Context Protocol) is an open standard that connects AI applications to tools and data. You wrap a system once as an MCP server, and any AI app that speaks MCP can use it. The post What Is MCP? How It Works, What It Costs and…",
       "published": "2026-12-28T16:51:35+00:00",
       "image": "https://www.marktechpost.com/wp-content/uploads/2026/12/what-is-mcp-01-meaning-150x150.png"
-    },
-    {
-      "title": "Hibs hit with double stand closure over pyro displays",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cqkgg05yk2k8o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Edinburgh",
-      "category": "edinburgh",
-      "summary": "Hibernian will have to close part of their North Stand for Scottish Premiership matches against St Mirren and Motherwell after the latest pyrotechnics displays by their supporters.",
-      "published": "2026-12-28T15:30:19+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7b69/live/5abe6990-02d3-11f2-abcf-c1c05d62fe1b.jpg"
-    },
-    {
-      "title": "Struggling Students Without Diagnoses",
-      "link": "https://dailynous.com/2026/12/28/struggling-students-without-diagnoses/",
-      "source": "Daily Nous",
-      "category": "philosophy",
-      "summary": "“What has been shocking to me is that I have seen surprisingly little sympathy among faculty members for these students.” Some students have mental health […] The post Struggling Students Without Diagnoses appeared first on Daily Nous .",
-      "published": "2026-12-28T15:24:51+00:00",
-      "image": null
     },
     {
       "title": "Brain-Like Computing Is Coming to Consumers in 2027",
@@ -2942,15 +3085,6 @@ window.DAILY_DIGEST_DATA = {
       "image": null
     },
     {
-      "title": "'I'm not a size 10!' - Your rights to return Christmas presents",
-      "link": "https://www.bbc.co.uk/news/articles/cj5y1z6kzzxro?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "category": "finance",
-      "summary": "Consumers have various rights for returns, exchanges or refunds - but shops often go the extra mile at this time of year.",
-      "published": "2026-12-28T09:25:52+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3a3c/live/01c56390-f48f-11f1-95e4-7551c3b45a6e.jpg"
-    },
-    {
       "title": "Four-Day Hogmanay Festival 2026-2027 Gets Ready to Fire Up the Torchlights",
       "link": "https://edinburghguide.com/news/22200-four-day-hogmanay-festival-2026-2027-gets-ready-to-fire-up-the-torchlights",
       "source": "Edinburgh Guide",
@@ -2969,15 +3103,6 @@ window.DAILY_DIGEST_DATA = {
       "image": "https://thequietus.com/app/uploads/2026/12/DSC_0019-700x466.jpg"
     },
     {
-      "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
-      "link": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "category": "finance",
-      "summary": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
-      "published": "2026-12-28T08:29:23+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/200f/live/e2ddc060-0241-11f2-8b00-e3013bf1b2ff.jpg"
-    },
-    {
       "title": "Things To Do In London This Weekend: 2-3 January 2027",
       "link": "https://londonist.com/london/weekend/things-to-do-in-london-this-weekend-2-3-january-2027",
       "source": "Londonist",
@@ -2994,24 +3119,6 @@ window.DAILY_DIGEST_DATA = {
       "summary": "Highlights of the next 12 months.",
       "published": "2026-12-28T07:05:00+00:00",
       "image": "https://assets.londonist.com/uploads/2026/10/biggest-2027-events-exhibitions-london-mail-rail.jpg"
-    },
-    {
-      "title": "Draught plan: why Scotland’s ‘guest beer’ rule could export cheer to pubs in England and Wales",
-      "link": "https://www.theguardian.com/business/2026/dec/28/scotland-guest-beer-pub-rule-small-brewers",
-      "source": "The Guardian Scotland",
-      "category": "scotland",
-      "summary": "Chancellor’s support of clause will mean tied pubs no longer limited to stocking only whatever big pub firms want them to Until last year, the only “craft” beer on tap at The Bonnington pub in Edinburgh, was Brixton, owned by Heineken and…",
-      "published": "2026-12-28T06:00:14+00:00",
-      "image": "https://i.guim.co.uk/img/media/586121f27adb7e5bc5e485721637b16e0497677a/111_0_3320_2656/master/3320.jpg?width=700&quality=85&auto=format&fit=max&s=8733c23f4931b83a44f3043f53f3d3a9"
-    },
-    {
-      "title": "Country Diary: An ice show fit for a winter queen | Merryn Glover",
-      "link": "https://www.theguardian.com/environment/2026/dec/28/country-diary-an-ice-show-fit-for-a-winter-queen",
-      "source": "The Guardian Scotland",
-      "category": "scotland",
-      "summary": "Loch Insh, Cairngorms: A cold snap has frozen the water and marsh, and the resulting spectacle only grows more magical the closer I look It is a morning of brilliance, light burnishing the trees, vivid blue pouring from sky to loch. Every…",
-      "published": "2026-12-28T05:30:11+00:00",
-      "image": "https://i.guim.co.uk/img/media/b70703c943ef69d8eb330c4a11495e947c4743df/972_0_2835_2268/master/2835.jpg?width=700&quality=85&auto=format&fit=max&s=b51731a7871a0f2a750e70ba5101cfc8"
     },
     {
       "title": "Scientists discover a strange form of magnetism that exists in just one dimension",
@@ -3140,15 +3247,6 @@ window.DAILY_DIGEST_DATA = {
       "image": "https://i2-prod.birminghammail.co.uk/incoming/article35086179.ece/ALTERNATES/s615/0_baby-sleeping-on-mothers-chest.jpg"
     },
     {
-      "title": "Power-Hungry Data Centers Welcome Analog Chips in 2027",
-      "link": "https://spectrum.ieee.org/analog-ai-chips",
-      "source": "IEEE Spectrum",
-      "category": "cs",
-      "summary": "In 2027, chipmaker Mythic AI will launch Vanguard , a data-processing device designed for the hefty workloads of large language models. AI accelerators and related hardware abound these days, but Vanguard’s product isn’t like most others…",
-      "published": "2026-12-26T15:00:02+00:00",
-      "image": "https://spectrum.ieee.org/media-library/abstract-colored-waves-and-translucent-rectangles-on-a-dark-textured-background.png?id=68935925&width=980"
-    },
-    {
       "title": "Scientists accidentally discover a 100-million-year-old flower hidden inside a rock",
       "link": "https://www.sciencedaily.com/releases/2026/12/261216074035.htm",
       "source": "ScienceDaily Anthropology",
@@ -3203,15 +3301,6 @@ window.DAILY_DIGEST_DATA = {
       "image": "https://www.jazztimes.com/wp-content/uploads/2026/12/4b556af3-b82f-4645-b751-71227e369c41.jpg"
     },
     {
-      "title": "IEEE Commemorates 150 Years of the Telephone",
-      "link": "https://spectrum.ieee.org/ieee-150-years-telephone",
-      "source": "IEEE Spectrum",
-      "category": "cs",
-      "summary": "You might not think twice about calling your distant friends and family to share news. But someone who wanted to do so before the invention of the telephone 150 years ago would have had to send a letter, which might have taken weeks or…",
-      "published": "2026-12-24T19:00:03+00:00",
-      "image": "https://spectrum.ieee.org/media-library/a-replica-of-alexander-graham-bells-liquid-transmitter-which-consists-of-a-funnel-shaped-diaphragm-with-a-needle-at-the-bottom.jpg?id=68992396&width=980"
-    },
-    {
       "title": "Any Which Way He Could: The Jazz Vibe of Clint Eastwood",
       "link": "https://www.jazztimes.com/features/tributes-and-obituaries/any-which-way-he-could-the-jazz-vibe-of-clint-eastwood/",
       "source": "JazzTimes",
@@ -3228,15 +3317,6 @@ window.DAILY_DIGEST_DATA = {
       "summary": "From climate finance and carbon markets to clean energy innovation, the MIT community brought perspectives to global climate discussions that led to real-world progress.",
       "published": "2026-12-24T16:40:00+00:00",
       "image": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202612/mit-sloan-cop31.jpg?itok=NCuRCwBo"
-    },
-    {
-      "title": "The Case for Boring Cybersecurity: Why the Basics Still Do the Heavy Lifting",
-      "link": "https://www.darkreading.com/cybersecurity-operations/boring-cybersecurity-basics-still-do-heavy-lifting",
-      "source": "Dark Reading",
-      "category": "cybersecurity",
-      "summary": "Security culture works best when the dull, essential routines become the easiest thing for people to do.",
-      "published": "2026-12-24T14:30:00+00:00",
-      "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltc7b6e3fa835daba6/6b2c208f41cbf41d5ea3816e/boring-easy-freshsplash-getty-1496098052.jpg?width=720&quality=80&disable=upscale"
     },
     {
       "title": "Crime and Punishment in Maigret",
@@ -3327,15 +3407,6 @@ window.DAILY_DIGEST_DATA = {
       "summary": "Without good prompts, AI writes too many words too quickly.",
       "published": "2026-12-23T18:30:32+00:00",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2307262680-1152x648-1798048705.jpg"
-    },
-    {
-      "title": "Claude’s office suite is a logical step toward workplace slopification",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
-      "source": "The Verge AI",
-      "category": "ai",
-      "summary": "Claude's version of Google Docs makes perfect sense. If you spend a lot of time with Claude at work, and I know people who do, then why not have a handy place to build shareable documents right alongside the chatbot? But something slippery…",
-      "published": "2026-12-23T17:28:42+00:00",
-      "image": null
     },
     {
       "title": "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”",
@@ -3689,15 +3760,6 @@ window.DAILY_DIGEST_DATA = {
       "image": null
     },
     {
-      "title": "A Prism-Like Pavilion by Poh Sin Studio Bathes Visitors in Color",
-      "link": "https://www.thisiscolossal.com/2026/12/poh-sin-studio-first-light-public-art-installation/",
-      "source": "Colossal",
-      "category": "art",
-      "summary": "\"First Light\" is an immersive structure made of steel and iridescent acrylic panels. Do stories and artists like this matter to you? Become a Colossal Member today and support independent arts publishing for as little as $7 per month. The…",
-      "published": "2026-12-21T20:00:00+00:00",
-      "image": "https://www.thisiscolossal.com/wp-content/uploads/2026/12/poh-sin-5.jpg"
-    },
-    {
       "title": "La Clique Noël, Palais du Variété Edinburgh, Review",
       "link": "https://edinburghguide.com/reviews/circus/la-clique-noel-palais-du-variete-edinburgh-review-22199",
       "source": "Edinburgh Guide",
@@ -3759,15 +3821,6 @@ window.DAILY_DIGEST_DATA = {
       "summary": "The year's most intriguing discoveries included a Viking coin hoard, a rare copy of the Declaration of Independence and what may be the world's oldest shipwreck",
       "published": "2026-12-21T12:45:00+00:00",
       "image": "https://th-thumbnailer.cdn-si-edu.com/IfdQYq5hLO1OAikd8UbvoJDTgy4=/420x240/filters:focal(750x500:751x501)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/24/c2/24c26e01-dc03-4925-86c8-6b69f81076ba/fascinating-finds-2026.png"
-    },
-    {
-      "title": "TELL US: What are your predictions for life in Italy in 2027?",
-      "link": "https://www.thelocal.it/20261221/tell-us-what-are-your-predictions-for-life-in-italy-in-2027",
-      "source": "The Local Italy",
-      "category": "italy",
-      "summary": "It's time to gaze into your crystal ball. What do you think life will bring for foreigners in Italy in 2027? We want to hear your thoughts.",
-      "published": "2026-12-21T12:20:34+00:00",
-      "image": "https://assets.thelocal.com/cdn-cgi/plain/https://apiwp.thelocal.com/wp-content/uploads/2026/12/AFP__20250825__72F64X3__v1__MidRes__ItalyCinemaVeniceFilmFestivalMostra.jpg@webp"
     },
     {
       "title": "Lost and found",
@@ -4272,15 +4325,6 @@ window.DAILY_DIGEST_DATA = {
       "summary": "An AI model from MIT CSAIL detects signs of antidepressant use from breathing during sleep, which could help clinicians spot a lapse in treatment before symptoms return.",
       "published": "2026-12-09T16:25:00+00:00",
       "image": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202612/MIT-CSAIL-sleep-01-press.jpg?itok=LxKU_p4_"
-    },
-    {
-      "title": "A tiny chip creates new colors of light and cracks a longstanding physics problem",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261208005203.htm",
-      "source": "ScienceDaily CS",
-      "category": "cs",
-      "summary": "Researchers have created a tiny chip that reliably transforms a single color of laser light into three entirely new colors. An ingenious arrangement of microscopic rings overcomes a longstanding engineering challenge without requiring…",
-      "published": "2026-12-09T12:04:16+00:00",
-      "image": null
     },
     {
       "title": "Designing deep-learning models that require less memory and power when deployed",
