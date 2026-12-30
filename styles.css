@@ -10,6 +10,8 @@
   --accent-finance-bg: #e4efef;
   --accent-art: #8b3a2e;
   --accent-art-bg: #f6e7e4;
+  --accent-music: #633974;
+  --accent-music-bg: #f2eaf6;
   --accent-history: #6e5225;
   --accent-history-bg: #f3ece0;
   --accent-anthropology: #2e5d3e;
@@ -61,6 +63,8 @@
   --accent-finance-bg: #1c2f30;
   --accent-art: #e29284;
   --accent-art-bg: #31201d;
+  --accent-music: #d0a2e6;
+  --accent-music-bg: #291d30;
   --accent-history: #d8b474;
   --accent-history-bg: #2e2618;
   --accent-anthropology: #86c79a;
@@ -591,6 +595,11 @@ body {
 .badge.art {
   color: var(--accent-art);
   background: var(--accent-art-bg);
+}
+
+.badge.music {
+  color: var(--accent-music);
+  background: var(--accent-music-bg);
 }
 
 .badge.history {

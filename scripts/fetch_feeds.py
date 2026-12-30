@@ -82,6 +82,57 @@ FEEDS: list[dict[str, str]] = [
         "category": "art",
         "url": "https://www.smithsonianmag.com/rss/arts-culture/",
     },
+    # Music (electronic, IDM, techno, ambient, jazz, downtempo, new albums & tours)
+    {
+        "source": "Igloo Magazine",
+        "category": "music",
+        "url": "https://igloomag.com/feed",
+    },
+    {
+        "source": "XLR8R",
+        "category": "music",
+        "url": "https://xlr8r.com/feed/",
+    },
+    {
+        "source": "FACT Mag",
+        "category": "music",
+        "url": "https://www.factmag.com/feed/",
+    },
+    {
+        "source": "Ambientblog",
+        "category": "music",
+        "url": "https://www.ambientblog.net/blog/feed/",
+    },
+    {
+        "source": "Bandcamp Daily",
+        "category": "music",
+        "url": "https://daily.bandcamp.com/feed",
+    },
+    {
+        "source": "The Quietus",
+        "category": "music",
+        "url": "https://thequietus.com/feed",
+    },
+    {
+        "source": "London Jazz News",
+        "category": "music",
+        "url": "https://londonjazznews.com/feed/",
+    },
+    {
+        "source": "JazzTimes",
+        "category": "music",
+        "url": "https://jazztimes.com/feed/",
+    },
+    {
+        "source": "BrooklynVegan",
+        "category": "music",
+        "url": "https://www.brooklynvegan.com/feed/",
+    },
+    {
+        "source": "Stereogum",
+        "category": "music",
+        "url": "https://www.stereogum.com/feed/",
+    },
     # History & Archaeology
     {
         "source": "Smithsonian History",

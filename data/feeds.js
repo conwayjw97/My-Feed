@@ -1,6 +1,6 @@
 window.DAILY_DIGEST_DATA = {
-  "updatedAt": "2026-12-30T12:59:56.331774+00:00",
-  "totalItems": 422,
+  "updatedAt": "2026-12-30T13:09:31.596898+00:00",
+  "totalItems": 477,
   "sources": [
     {
       "source": "BBC Business",
@@ -62,6 +62,76 @@ window.DAILY_DIGEST_DATA = {
       "source": "Smithsonian Arts",
       "category": "art",
       "url": "https://www.smithsonianmag.com/rss/arts-culture/",
+      "ok": true,
+      "count": 6
+    },
+    {
+      "source": "Igloo Magazine",
+      "category": "music",
+      "url": "https://igloomag.com/feed",
+      "ok": true,
+      "count": 6
+    },
+    {
+      "source": "XLR8R",
+      "category": "music",
+      "url": "https://xlr8r.com/feed/",
+      "ok": true,
+      "count": 6
+    },
+    {
+      "source": "FACT Mag",
+      "category": "music",
+      "url": "https://www.factmag.com/feed/",
+      "ok": true,
+      "count": 6
+    },
+    {
+      "source": "Ambientblog",
+      "category": "music",
+      "url": "https://www.ambientblog.net/blog/feed/",
+      "ok": true,
+      "count": 6
+    },
+    {
+      "source": "Bandcamp Daily",
+      "category": "music",
+      "url": "https://daily.bandcamp.com/feed",
+      "ok": true,
+      "count": 6
+    },
+    {
+      "source": "The Quietus",
+      "category": "music",
+      "url": "https://thequietus.com/feed",
+      "ok": true,
+      "count": 6
+    },
+    {
+      "source": "London Jazz News",
+      "category": "music",
+      "url": "https://londonjazznews.com/feed/",
+      "ok": true,
+      "count": 6
+    },
+    {
+      "source": "JazzTimes",
+      "category": "music",
+      "url": "https://jazztimes.com/feed/",
+      "ok": true,
+      "count": 6
+    },
+    {
+      "source": "BrooklynVegan",
+      "category": "music",
+      "url": "https://www.brooklynvegan.com/feed/",
+      "ok": true,
+      "count": 6
+    },
+    {
+      "source": "Stereogum",
+      "category": "music",
+      "url": "https://www.stereogum.com/feed/",
       "ok": true,
       "count": 6
     },
@@ -153,8 +223,9 @@ window.DAILY_DIGEST_DATA = {
       "source": "Hacker News",
       "category": "cs",
       "url": "https://hnrss.org/frontpage?points=100",
-      "ok": true,
-      "count": 6
+      "ok": false,
+      "error": "<urlopen error timed out>",
+      "count": 0
     },
     {
       "source": "IEEE Spectrum",
@@ -189,7 +260,7 @@ window.DAILY_DIGEST_DATA = {
       "category": "cybersecurity",
       "url": "https://krebsonsecurity.com/feed/",
       "ok": true,
-      "count": 5
+      "count": 6
     },
     {
       "source": "BleepingComputer",
@@ -495,6 +566,15 @@ window.DAILY_DIGEST_DATA = {
   ],
   "items": [
     {
+      "title": "Is This Democracy?",
+      "link": "https://blog.apaonline.org/2026/12/30/is-this-democracy/",
+      "source": "Blog of the APA",
+      "category": "philosophy",
+      "summary": "I recently gave a public talk about democracy, what we unwillingly accept it means, what it could mean, and what it should mean at a time of polycrisis. I started by asking those present whether they had ever voted for a candidate or party…",
+      "published": "2026-12-30T13:00:00+00:00",
+      "image": null
+    },
+    {
       "title": "Family sentenced for keeping 84 dogs in squalor",
       "link": "https://www.bbc.co.uk/news/articles/c9vg2z41vn68o?at_medium=RSS&at_campaign=rss",
       "source": "BBC England",
@@ -529,6 +609,24 @@ window.DAILY_DIGEST_DATA = {
       "summary": "Recent additions to the Heap of Links… Mini-Heap posts usually appear when several new items accumulate in the Heap of Links, a collection of items from […] The post Mini-Heap appeared first on Daily Nous .",
       "published": "2026-12-30T12:56:31+00:00",
       "image": null
+    },
+    {
+      "title": "National Highways announces M6 overnight restrictions in Greater Manchester from January 2 for nearly a year: Dates, timings and which junctions are affected",
+      "link": "https://secretmanchester.com/m6-overnight-closures-january-december-2027/",
+      "source": "Secret Manchester",
+      "category": "events-manchester",
+      "summary": "When and where the M6 restrictions apply What to expect on the road Read more: Greater Manchester Metrolink closure from 30 January: No trams to Bury or Radcliffe for 37 days as TfGM runs Bury line services to Whitefield instead The post…",
+      "published": "2026-12-30T12:55:00+00:00",
+      "image": null
+    },
+    {
+      "title": "Aldi’s takings in run-up to Christmas flatline despite record 65m transactions",
+      "link": "https://www.theguardian.com/business/2026/dec/30/aldi-christmas-earnings-flatline-record-transactions",
+      "source": "The Guardian Business",
+      "category": "finance",
+      "summary": "Retailer sold 6.2m bottles of sparkling wine, 30m mince pies, 47m pigs in blankets and 500,000 fresh turkey items Aldi’s festive takings flatlined this December despite making a record number of transactions, as heavy price cuts to draw in…",
+      "published": "2026-12-30T12:53:11+00:00",
+      "image": "https://i.guim.co.uk/img/media/13d8130691f091e7dcec8c87750376511bf33f85/1714_2006_2452_1963/master/2452.jpg?width=700&quality=85&auto=format&fit=max&s=73d39dab2205709cf137adb27e1abb25"
     },
     {
       "title": "26-year-old Linux glibc flaw gives hackers root on most distros",
@@ -571,7 +669,7 @@ window.DAILY_DIGEST_DATA = {
       "link": "https://www.theguardian.com/uk-news/2026/dec/30/glasgow-police-investigate-assault-woman-protest-us-attack-on-cuba",
       "source": "The Guardian Scotland",
       "category": "scotland",
-      "summary": "Scuffles broke out in Glasgow between pro-Cuba demonstrators and masked counter-protesters after US strikes on Havana Police are investigating the suspected assault of a woman in Glasgow following disorder during protests over the US’s…",
+      "summary": "Scuffles broke out in Glasgow between pro-Cuba demonstrators and masked counter-protesters after US strikes on Havana Police are investigating the suspected assault of a woman in Glasgow after disorder during protests over the US’s attack…",
       "published": "2026-12-30T12:45:42+00:00",
       "image": "https://i.guim.co.uk/img/media/e578b8a947847553c5b78b9d4a7561e56b92b9c5/390_0_4320_3456/master/4320.jpg?width=700&quality=85&auto=format&fit=max&s=90cfddf9c3bf2d3fb06e697dec6d402f"
     },
@@ -637,6 +735,15 @@ window.DAILY_DIGEST_DATA = {
       "summary": "PORTO SAN GIORGIO - Ecco gli eventi in programma a ridosso del Capodanno",
       "published": "2026-12-30T12:24:27+00:00",
       "image": null
+    },
+    {
+      "title": "Prolific shoplifter jailed and banned from Co-ops",
+      "link": "https://www.bbc.co.uk/news/articles/cqlyy345m842o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC England",
+      "category": "england",
+      "summary": "Graham Pink is jailed just before Christmas for a thieving spree between August and November.",
+      "published": "2026-12-30T12:22:25+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a30d/live/b30b1fb0-0442-11f2-83aa-1be806eb3ef7.jpg"
     },
     {
       "title": "Met Office warns of ice, snow and delays across Greater Manchester for New Year’s Eve: full forecast & how to get around",
@@ -1136,8 +1243,8 @@ window.DAILY_DIGEST_DATA = {
     {
       "title": "‘You’re risking your life’: experts warn against buying weight-loss drugs from unregulated sellers",
       "link": "https://www.theguardian.com/science/2026/dec/30/experts-warning-weight-loss-drugs-unregulated-online-sellers",
-      "source": "The Guardian Business",
-      "category": "finance",
+      "source": "The Guardian UK",
+      "category": "uk",
       "summary": "Britons with goal of slimming down urged to resist opting for potentially dangerous, cut-price options While many Britons will start the new year with plans to lose weight, they could be putting their life at risk by sourcing slimming…",
       "published": "2026-12-30T09:33:30+00:00",
       "image": "https://i.guim.co.uk/img/media/4a1e391f4d9dae1e9b4631bcbf0e59aed2cb9281/466_0_4602_3682/master/4602.jpg?width=700&quality=85&auto=format&fit=max&s=23c74e8920f81023e8478568114d20a1"
@@ -1159,15 +1266,6 @@ window.DAILY_DIGEST_DATA = {
       "summary": "APPUNTAMENTI - Il 6 gennaio giornata conclusiva di “Natale al Centopercento”: dai Re Magi alle befane acrobate, animazione per bambini, pista di pattinaggio e l’ultimo giorno di apertura della Mostra nazionale di arte presepiale",
       "published": "2026-12-30T09:15:18+00:00",
       "image": "https://www.cronachepicene.it/wp-content/uploads/2026/12/monteprandone-natale-al-cento-per-cento.webp"
-    },
-    {
-      "title": "London councils maintain ‘inhumane’ policy of rehousing homeless families hundreds of miles away",
-      "link": "https://www.theguardian.com/society/2026/dec/30/london-councils-maintain-inhumane-policy-of-rehousing-homeless-families-hundreds-of-miles-away",
-      "source": "The Guardian UK",
-      "category": "uk",
-      "summary": "Exclusive: Despite PM’s pledge to ban long-distance, out-of-area placements, private sector discharge policy continues London councils have continued the “inhumane” practice of permanently rehousing homeless families hundreds of miles away…",
-      "published": "2026-12-30T09:00:16+00:00",
-      "image": "https://i.guim.co.uk/img/media/cc0d9d2950b9ec0e034b12720597a3e5e2416d07/375_0_3126_2501/master/3126.jpg?width=700&quality=85&auto=format&fit=max&s=facce771e01e63a261f4f8e1c1bf5110"
     },
     {
       "title": "Today in Italy: A roundup of the latest news on Wednesday",
@@ -1350,15 +1448,6 @@ window.DAILY_DIGEST_DATA = {
       "image": null
     },
     {
-      "title": "Beating Neural Nets with Code",
-      "link": "https://trinkle23897.github.io/beating-neural-nets/",
-      "source": "Hacker News",
-      "category": "cs",
-      "summary": "Article URL: https://trinkle23897.github.io/beating-neural-nets/ Comments URL: https://news.ycombinator.com/item?id=51115249 Points: 150 # Comments: 61",
-      "published": "2026-12-30T06:35:19+00:00",
-      "image": null
-    },
-    {
       "title": "Il 2027 salutato dalle stelle cadenti, regala un'eclissi di Sole",
       "link": "https://www.ansa.it/canale_scienza/notizie/spazio_astronomia/2026/12/30/il-2027-salutato-dalle-stelle-cadenti-regala-uneclissi-di-sole-_641302ae-352d-4f4d-a69b-d8ac0b27eb37.html",
       "source": "ANSA Italy",
@@ -1438,24 +1527,6 @@ window.DAILY_DIGEST_DATA = {
       "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday placed four vulnerabilities affecting Teclib GLPI, pluginsGLPI, CAREL boss supervisors, and Nu.Validator to its Known Exploited Vulnerabilities (KEV) catalog…",
       "published": "2026-12-30T05:18:45+00:00",
       "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjCZZboCFvYOFu6neZitb0zbkVsR8g74jXsUWDbBypUMI1q9QWeYgtrH6tqfUmp23xG8qSuC1jB9yBzw7MDXiDQIxDT4L9cvH8MR69Okbmw0d8v_-MMH6Gaye1rzcwgZ5uiMK14MyXzcAil7qg3bZ7LW8iUPz6boZnA50Fnz_YhlM-COsPxOFJKUWV7VHKj/s1600/cisa-www.jpg"
-    },
-    {
-      "title": "How a horrific accident gave a Hollywood stuntwoman a new purpose",
-      "link": "https://www.bbc.co.uk/news/articles/cmge3p7j7x7go?at_medium=RSS&at_campaign=rss",
-      "source": "BBC England",
-      "category": "england",
-      "summary": "Olivia Jackson says she has come to terms with her life-changing injuries.",
-      "published": "2026-12-30T05:15:56+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/aa39/live/de7a8b60-f7cf-11f1-9602-df1e2a6c7f07.jpg"
-    },
-    {
-      "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
-      "link": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
-      "source": "Hacker News",
-      "category": "cs",
-      "summary": "Article URL: https://twitter.com/GeorgeLubaretsi/status/2138044288638337072 Comments URL: https://news.ycombinator.com/item?id=51114459 Points: 695 # Comments: 280",
-      "published": "2026-12-30T04:39:27+00:00",
-      "image": null
     },
     {
       "title": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
@@ -1872,21 +1943,21 @@ window.DAILY_DIGEST_DATA = {
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/2026_United_States_Attack_on_Cuba_Location_Map.svg/330px-2026_United_States_Attack_on_Cuba_Location_Map.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
     },
     {
-      "title": "Happy 17th Birthday to Krebsonsecurity.com",
-      "link": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
-      "source": "Hacker News",
-      "category": "cs",
-      "summary": "Article URL: https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/ Comments URL: https://news.ycombinator.com/item?id=51111927 Points: 302 # Comments: 24",
-      "published": "2026-12-29T23:33:38+00:00",
-      "image": null
-    },
-    {
       "title": "We dug, we pestered, we published: our favorite scoops of 2026",
       "link": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
       "source": "TechCrunch AI",
       "category": "ai",
       "summary": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
       "published": "2026-12-29T23:23:56+00:00",
+      "image": null
+    },
+    {
+      "title": "Happy 17th Birthday to KrebsOnSecurity.com",
+      "link": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
+      "source": "Krebs on Security",
+      "category": "cybersecurity",
+      "summary": "KrebsOnSecurity celebrates its 17th anniversary today! Congratulations on making it through a rather tumultuous year that ceaselessly tested us on nearly everything we've learned about security. Despite featuring far fewer stories than…",
+      "published": "2026-12-29T23:17:21+00:00",
       "image": null
     },
     {
@@ -1917,6 +1988,15 @@ window.DAILY_DIGEST_DATA = {
       "image": "https://storage.ghost.io/c/51/f8/51f871d8-b6be-4a73-b958-0ca4fff0110a/content/images/2026/12/eddie2.jpg"
     },
     {
+      "title": "SZA Shares “Low” Video With Travis Scott",
+      "link": "https://stereogum.com/2668190/sza-shares-low-video-with-travis-scott/news/",
+      "source": "Stereogum",
+      "category": "music",
+      "summary": "The post SZA Shares “Low” Video With Travis Scott appeared first on Stereogum .",
+      "published": "2026-12-29T22:33:32+00:00",
+      "image": "https://lede-admin.stereogum.com/wp-content/uploads/sites/64/2026/12/SZA.jpg?w=564"
+    },
+    {
       "title": "The Living History of African Masquerades",
       "link": "https://hyperallergic.com/the-living-history-of-african-masquerades/",
       "source": "Hyperallergic",
@@ -1935,13 +2015,13 @@ window.DAILY_DIGEST_DATA = {
       "image": null
     },
     {
-      "title": "Why is everyone making the same game?",
-      "link": "https://hkattelu.com/blog/why-is-everyone-making-the-same-game/",
-      "source": "Hacker News",
-      "category": "cs",
-      "summary": "Article URL: https://hkattelu.com/blog/why-is-everyone-making-the-same-game/ Comments URL: https://news.ycombinator.com/item?id=51110905 Points: 616 # Comments: 417",
-      "published": "2026-12-29T22:09:08+00:00",
-      "image": null
+      "title": "Stream R.A.P. Ferreira’s New Album Playboy In Braille",
+      "link": "https://stereogum.com/2668138/stream-r-a-p-ferreiras-new-album-playboy-in-braille/music/",
+      "source": "Stereogum",
+      "category": "music",
+      "summary": "The post Stream R.A.P. Ferreira’s New Album Playboy In Braille appeared first on Stereogum .",
+      "published": "2026-12-29T21:54:02+00:00",
+      "image": "https://lede-admin.stereogum.com/wp-content/uploads/sites/64/2026/12/a3208928246_1x1_700.avif?w=564"
     },
     {
       "title": "Why are there so many Yemeni coffeeshops popping up?",
@@ -1962,13 +2042,13 @@ window.DAILY_DIGEST_DATA = {
       "image": null
     },
     {
-      "title": "String operations are evil",
-      "link": "https://boppreh.com/strings",
-      "source": "Hacker News",
-      "category": "cs",
-      "summary": "Article URL: https://boppreh.com/strings Comments URL: https://news.ycombinator.com/item?id=51110347 Points: 206 # Comments: 100",
-      "published": "2026-12-29T21:29:12+00:00",
-      "image": null
+      "title": "Troy Sanders Explains How Mastodon’s Livelihood Depends On “Cotton”",
+      "link": "https://stereogum.com/2659753/troy-sanders-mastodons-livelihood-depends-on-cotton-merch-sales/news/",
+      "source": "Stereogum",
+      "category": "music",
+      "summary": "The post Troy Sanders Explains How Mastodon’s Livelihood Depends On “Cotton” appeared first on Stereogum .",
+      "published": "2026-12-29T21:11:15+00:00",
+      "image": "https://lede-admin.stereogum.com/wp-content/uploads/sites/64/2026/12/mastodon-merch.png?w=564"
     },
     {
       "title": "Google says attacker stole code of Gemini AI models in cyber breach",
@@ -1977,15 +2057,6 @@ window.DAILY_DIGEST_DATA = {
       "category": "finance",
       "summary": "Google said in a filing that an attacker used an employee credential to steal code from two of its popular AI models from a testing environment last week.",
       "published": "2026-12-29T21:08:46+00:00",
-      "image": null
-    },
-    {
-      "title": "Ask HN: Best short but information dense books?",
-      "link": "https://news.ycombinator.com/item?id=51109767",
-      "source": "Hacker News",
-      "category": "cs",
-      "summary": "For example one I came across that I found really great is called The Machinery of Life It basically explains how proteins are made and lots of different cellular machinery/processes in about 150 pages with a bunch of visualizations Any…",
-      "published": "2026-12-29T20:50:58+00:00",
       "image": null
     },
     {
@@ -2059,6 +2130,15 @@ window.DAILY_DIGEST_DATA = {
       "summary": "The post Hidden structural oddities along your London commute appeared first on Secret London .",
       "published": "2026-12-29T20:00:00+00:00",
       "image": null
+    },
+    {
+      "title": "Mazzy Star’s Suki Ewers Dead At 66",
+      "link": "https://stereogum.com/2659752/mazzy-stars-suki-ewers-dead-at-66/news/",
+      "source": "Stereogum",
+      "category": "music",
+      "summary": "The post Mazzy Star’s Suki Ewers Dead At 66 appeared first on Stereogum .",
+      "published": "2026-12-29T19:45:35+00:00",
+      "image": "https://lede-admin.stereogum.com/wp-content/uploads/sites/64/2026/12/492246490_1416371272657637_2840047642338831874_n.jpg?w=564"
     },
     {
       "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
@@ -2304,6 +2384,15 @@ window.DAILY_DIGEST_DATA = {
       "image": null
     },
     {
+      "title": "The 200 Most Anticipated Albums Of 2027",
+      "link": "https://stereogum.com/2542264/the-200-most-anticipated-albums-of-2027/lists/year-in-review/2026-in-review/",
+      "source": "Stereogum",
+      "category": "music",
+      "summary": "The post The 200 Most Anticipated Albums Of 2027 appeared first on Stereogum .",
+      "published": "2026-12-29T15:51:30+00:00",
+      "image": "https://lede-admin.stereogum.com/wp-content/uploads/sites/64/2026/12/IMG_3676.jpg?w=564"
+    },
+    {
       "title": "AI will get cheaper to use, and pricier to build, in 2027",
       "link": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
       "source": "TechCrunch AI",
@@ -2367,6 +2456,15 @@ window.DAILY_DIGEST_DATA = {
       "image": "https://spectrum.ieee.org/media-library/digital-collage-of-earth-and-moon-linked-by-colorful-geometric-data-patterns.png?id=68942953&width=980"
     },
     {
+      "title": "Candice Hoyes Conjures New Worlds from Black Archives on One of the Year’s Most Powerful Jazz Vocal Albums",
+      "link": "https://www.jazztimes.com/features/profiles/candice-hoyes-conjures-new-worlds-from-black-archives-on-one-of-the-years-most-powerful-jazz-vocal-albums/",
+      "source": "JazzTimes",
+      "category": "music",
+      "summary": "In August 2026, composer and vocalist Candice Hoyes released Expecting (La Reserve Records), a rich and delicate offering that pays homage to Minnie Riperton’s iconic 1970 album Come… The post Candice Hoyes Conjures New Worlds from Black…",
+      "published": "2026-12-29T14:47:47+00:00",
+      "image": "https://www.jazztimes.com/wp-content/uploads/2026/12/10-scaled.webp"
+    },
+    {
       "title": "3 AI Adoption Risks That Can Be Corrected — If You Act Now",
       "link": "https://www.darkreading.com/cybersecurity-operations/ai-adoption-risks-corrected-act-now",
       "source": "Dark Reading",
@@ -2383,15 +2481,6 @@ window.DAILY_DIGEST_DATA = {
       "summary": "The second edition of the biennial takes places across Kolkata and Santiniketan",
       "published": "2026-12-29T14:24:15+00:00",
       "image": "https://cdn.sanity.io/images/cxgd3urn/production/1cf59d021b5542fdda79c110801abdc0ac08ad98-2138x1432.png?w=460"
-    },
-    {
-      "title": "A guide to Congress’ big plans for Big Tech",
-      "link": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
-      "source": "The Verge AI",
-      "category": "ai",
-      "summary": "Democrats talked a big game in the 2026 midterm elections about Big Tech and AI regulation. Come January 3rd, they'll get a chance to put those plans into action. The election was dominated by messaging about accountability and…",
-      "published": "2026-12-29T14:17:59+00:00",
-      "image": null
     },
     {
       "title": "PlayStation has been training AI on your personal data for months",
@@ -2565,15 +2654,6 @@ window.DAILY_DIGEST_DATA = {
       "image": "https://www.wantedinrome.com/i/preview/storage/uploads/2026/12/Italy_Cuba_protests.jpg"
     },
     {
-      "title": "Three ways to recycle your real Christmas tree in Manchester: Eight drop-offs until 28 January, a charity collection or your green bin on any January collection day",
-      "link": "https://secretmanchester.com/recycle-real-christmas-tree-drop-offs-collection-manchester/",
-      "source": "Secret Manchester",
-      "category": "events-manchester",
-      "summary": "Where to drop off your tree in Manchester Other ways to recycle your Christmas tree in Manchester: collections and green bins Read more: From a 1,700-light ‘Tim Burton’s Nightmare Before Christmas’ light trail to Chester Zoo’s mirrored…",
-      "published": "2026-12-29T07:55:00+00:00",
-      "image": null
-    },
-    {
       "title": "45+ Cheerful Things To Do In London This Month: January 2027",
       "link": "https://londonist.com/london/things-to-do/things-to-do-in-london-in-january",
       "source": "Londonist",
@@ -2610,6 +2690,15 @@ window.DAILY_DIGEST_DATA = {
       "image": null
     },
     {
+      "title": "Horizon Resonances :: Midnight Formations EP (Not Yet Remembered)",
+      "link": "https://igloomag.com/newswire/horizon-resonances-midnight-formations-not-yet-remembered",
+      "source": "Igloo Magazine",
+      "category": "music",
+      "summary": "Boris (aka Horizon Resonances), based in Odesa, Ukraine, develops downtempo ambient trajectories, weaving lively instrumental guitar segments through this four-track EP for Not Yet Remembered The post Horizon Resonances :: Midnight…",
+      "published": "2026-12-29T04:10:14+00:00",
+      "image": null
+    },
+    {
       "title": "Google DeepMind Adds Cryptanalysis Safeguards to Gemini Carbon and Neon",
       "link": "https://www.marktechpost.com/2026/12/28/google-deepmind-gemini-cryptanalysis-safeguards/",
       "source": "MarkTechPost",
@@ -2619,12 +2708,39 @@ window.DAILY_DIGEST_DATA = {
       "image": null
     },
     {
+      "title": "Oceanographer :: Orctalox (Bricolage)",
+      "link": "https://igloomag.com/newswire/oceanographer-orctalox-bricolage",
+      "source": "Igloo Magazine",
+      "category": "music",
+      "summary": "Floating soundscapes reveal remote memories on Orctalox, creating a sense of timelessness, while looping melodic fibers unfold and repeat without ever growing tiresome. The post Oceanographer :: Orctalox (Bricolage) first appeared on Igloo…",
+      "published": "2026-12-29T03:33:30+00:00",
+      "image": null
+    },
+    {
       "title": "Linux man-pages are no longer maintained due to lack of funding",
       "link": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x%40devuan/",
       "source": "Lobsters",
       "category": "cs",
       "summary": "Comments",
       "published": "2026-12-29T01:08:58+00:00",
+      "image": null
+    },
+    {
+      "title": "Dating – “kindofwhitetiger”",
+      "link": "https://stereogum.com/2659346/dating-kindofwhitetiger/music/",
+      "source": "Stereogum",
+      "category": "music",
+      "summary": "The post Dating – “kindofwhitetiger” appeared first on Stereogum .",
+      "published": "2026-12-29T00:40:36+00:00",
+      "image": "https://lede-admin.stereogum.com/wp-content/uploads/sites/64/2026/12/dating.jpg?w=564"
+    },
+    {
+      "title": "gintas k :: Power Glitch (moon musiq)",
+      "link": "https://igloomag.com/reviews/gintas-k-power-glitch-moon-musiq",
+      "source": "Igloo Magazine",
+      "category": "music",
+      "summary": "Strip it down and Power Glitch is a collection of glitch tracks. Some of it is repetitive. There are a lot of pauses, hard stops and small tweaks, and the stops do as much rhythmic work as the noise around them. With no beat to hold onto…",
+      "published": "2026-12-28T23:15:13+00:00",
       "image": null
     },
     {
@@ -2655,6 +2771,15 @@ window.DAILY_DIGEST_DATA = {
       "image": null
     },
     {
+      "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+      "source": "The Verge AI",
+      "category": "ai",
+      "summary": "Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027. The industry was built with a great deal of support from Nvidia. The chipmaker has…",
+      "published": "2026-12-28T19:59:20+00:00",
+      "image": null
+    },
+    {
       "title": "Relief Sculpture Depicts Famous Episode from Hindu Mythology",
       "link": "https://archaeology.org/news/2026/12/28/relief-sculpture-depicts-famous-episode-from-hindu-mythology/",
       "source": "Archaeology Magazine",
@@ -2679,6 +2804,15 @@ window.DAILY_DIGEST_DATA = {
       "category": "history",
       "summary": "YEREVAN, ARMENIA—Bread ovens, charred grains of wheat and barley, grinding stones, and large storage vessels […] The post Large Bakery Excavated in Armenia appeared first on Archaeology Magazine .",
       "published": "2026-12-28T18:00:00+00:00",
+      "image": null
+    },
+    {
+      "title": "Francis Gri :: Soffuso (Francis Gri Projects)",
+      "link": "https://igloomag.com/reviews/francis-gri-soffuso",
+      "source": "Igloo Magazine",
+      "category": "music",
+      "summary": "Francis Gri’s music seems to emanate from a room where someone has just stopped speaking. What remains are certain frequencies, an almost imperceptible change in the air, the weight of things left untouched. On Soffuso, Gri explores this…",
+      "published": "2026-12-28T17:39:32+00:00",
       "image": null
     },
     {
@@ -2826,6 +2960,15 @@ window.DAILY_DIGEST_DATA = {
       "image": "https://edinburghguide.com/sites/default/files/styles/max_870/public/2026/20231231_EdHogmanay_02-Fireworks-10pm11pm_HR003-ed.jpg?itok=KWTzwpWy"
     },
     {
+      "title": "Juan Atkins on the Birth of Techno & the Cycle of Motor City Music",
+      "link": "https://thequietus.com/interviews/juan-atkins-interview/",
+      "source": "The Quietus",
+      "category": "music",
+      "summary": "In 2008 Dan Bean went to Detroit to speak with Techno's 'Originator' and came away with incredible insights into the life and practice of one of electronic music's pioneers. All portraits by the author A few days after the shock of Juan…",
+      "published": "2026-12-28T09:00:00+00:00",
+      "image": "https://thequietus.com/app/uploads/2026/12/DSC_0019-700x466.jpg"
+    },
+    {
       "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
       "link": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
       "source": "BBC Business",
@@ -2878,6 +3021,33 @@ window.DAILY_DIGEST_DATA = {
       "summary": "Scientists have uncovered a strange form of quantum magnetism in sodium superoxide that effectively operates in just one dimension. When cooled to extremely low temperatures, the material appears to enter an unusual nonmagnetic state as…",
       "published": "2026-12-28T01:38:02+00:00",
       "image": null
+    },
+    {
+      "title": "Amuleto Apotropaico :: Língua Espúria EP (Perf)",
+      "link": "https://igloomag.com/reviews/amuleto-apotropaico-lingua-espuria-perf",
+      "source": "Igloo Magazine",
+      "category": "music",
+      "summary": "António Feiteira’s second record for Perf starts off with a shriek of noise which soon fades out and makes space for a wholly peculiar instrument: percussive but tuned, not quite like drums, more similar to mallet instruments or a prepared…",
+      "published": "2026-12-27T23:35:45+00:00",
+      "image": null
+    },
+    {
+      "title": "Prospector Sound :: Floodlight Exchange (Just Music)",
+      "link": "https://igloomag.com/reviews/prospector-sound-floodlight-exchange-just-music",
+      "source": "Igloo Magazine",
+      "category": "music",
+      "summary": "Perhaps the most compelling quality of Floodlight Exchange lies in its ability to disturb the surface of stillness ever so slightly. Richard Talbot is well acquainted with the soothing possibilities of ambient music, yet here he seems…",
+      "published": "2026-12-27T22:47:52+00:00",
+      "image": null
+    },
+    {
+      "title": "Top Jazz Releases of 2026, Amorosi Edition",
+      "link": "https://www.jazztimes.com/reviews/albums/top-jazz-releases-of-2026-amorosi-edition/",
+      "source": "JazzTimes",
+      "category": "music",
+      "summary": "Unlike having to dredge through the muck of partisan politics and unerring greed in Werwulf-like fashion in order to find daylight, you needn’t have dug deep or sifted… The post Top Jazz Releases of 2026, Amorosi Edition appeared first on…",
+      "published": "2026-12-27T16:48:00+00:00",
+      "image": "https://www.jazztimes.com/wp-content/uploads/2026/12/collage-AD-top-picks-26-1--scaled.webp"
     },
     {
       "title": "Exciting Hogmanay events in Glasgow with tickets still available",
@@ -3024,6 +3194,15 @@ window.DAILY_DIGEST_DATA = {
       "image": null
     },
     {
+      "title": "VOX: Catherine Russell, Judi Silvano, Mavis Staples, Diane Schuur Share Seasoned Vocal Wisdom",
+      "link": "https://www.jazztimes.com/blog/vox-catherine-russell-judi-silvano-mavis-staples-diane-schuur-share-seasoned-vocal-wisdom/",
+      "source": "JazzTimes",
+      "category": "music",
+      "summary": "Age is a construct. It’s ageless. It’s accumulated knowledge, experience, sensitivities and sensualities. It’s seasoning beyond salt. Age is the thing that separates the men from the boys,… The post VOX: Catherine Russell, Judi Silvano…",
+      "published": "2026-12-25T03:12:31+00:00",
+      "image": "https://www.jazztimes.com/wp-content/uploads/2026/12/4b556af3-b82f-4645-b751-71227e369c41.jpg"
+    },
+    {
       "title": "IEEE Commemorates 150 Years of the Telephone",
       "link": "https://spectrum.ieee.org/ieee-150-years-telephone",
       "source": "IEEE Spectrum",
@@ -3031,6 +3210,15 @@ window.DAILY_DIGEST_DATA = {
       "summary": "You might not think twice about calling your distant friends and family to share news. But someone who wanted to do so before the invention of the telephone 150 years ago would have had to send a letter, which might have taken weeks or…",
       "published": "2026-12-24T19:00:03+00:00",
       "image": "https://spectrum.ieee.org/media-library/a-replica-of-alexander-graham-bells-liquid-transmitter-which-consists-of-a-funnel-shaped-diaphragm-with-a-needle-at-the-bottom.jpg?id=68992396&width=980"
+    },
+    {
+      "title": "Any Which Way He Could: The Jazz Vibe of Clint Eastwood",
+      "link": "https://www.jazztimes.com/features/tributes-and-obituaries/any-which-way-he-could-the-jazz-vibe-of-clint-eastwood/",
+      "source": "JazzTimes",
+      "category": "music",
+      "summary": "There is so much to dissect about the work of Clint Eastwood at his passing: the steely-eyed machismo, the ease of violence, the stoicism, the shadow minimalism. As… The post Any Which Way He Could: The Jazz Vibe of Clint Eastwood appeared…",
+      "published": "2026-12-24T18:32:13+00:00",
+      "image": "https://www.jazztimes.com/wp-content/uploads/2012/05/Clint_Eastwood___Ahmad_Jamal.jpg"
     },
     {
       "title": "MIT at COP31: Progress beyond the negotiating table",
@@ -3114,13 +3302,13 @@ window.DAILY_DIGEST_DATA = {
       "image": "https://www.worldhistory.org/img/c/p/1500x1500/16934.jpg"
     },
     {
-      "title": "Spinoza on Women and Foreigners: A Constitutional Psychoanalysis",
-      "link": "https://blog.apaonline.org/2026/12/23/spinoza-on-women-and-foreigners-a-constitutional-psychoanalysis/",
-      "source": "Blog of the APA",
-      "category": "philosophy",
-      "summary": "In a letter written to Pieter Balling in 1664, Spinoza recounts a bizarre dream from the previous winter. Upon waking, he found that the image of “a certain black, scabby Brazilian” whom he had never seen remained vividly before his eyes…",
-      "published": "2026-12-23T20:00:00+00:00",
-      "image": null
+      "title": "Drummers… Do! Tyshawn Sorey, John Hollenbeck and Mike Reed Release Politically Salient Albums in 2026",
+      "link": "https://www.jazztimes.com/reviews/albums/drummers-do-tyshawn-sorey-john-hollenbeck-and-mike-reed-release-politically-salient-albums-in-2026/",
+      "source": "JazzTimes",
+      "category": "music",
+      "summary": "Drummer Tyshawn Sorey’s 2026 Pi Recordings release Members… Don’t! is a potent revisitation of Max Roach’s 1968 Atlantic masterpiece Members, Don’t Git Weary. The title could be a… The post Drummers… Do! Tyshawn Sorey, John Hollenbeck and…",
+      "published": "2026-12-23T21:34:19+00:00",
+      "image": "https://www.jazztimes.com/wp-content/uploads/2026/12/collage-Sorey-etc-scaled.jpg"
     },
     {
       "title": "The year AI hacked it all",
@@ -3285,6 +3473,24 @@ window.DAILY_DIGEST_DATA = {
       "image": "https://images.aeonmedia.co/images/379a23d7-0e71-4f26-8863-d3bb6ed9c6f3/penny-here-landscape-1-v2.jpg?width=1200&quality=75&format=auto"
     },
     {
+      "title": "Sounds from the Underground: a Shamanic Journey via the Music of Kristin Hayter",
+      "link": "https://thequietus.com/culture/books/lingua-ignota-shaman/",
+      "source": "The Quietus",
+      "category": "music",
+      "summary": "In an extract from his new book, Ghosts Of The Medicine Show, David Bramwell considers Lingua Ignota as a shaman archetype with reference to Rogan Taylor’s The Death and Resurrection Show Lingua Ignota by Lisa Birds David Bramwell is a BBC…",
+      "published": "2026-12-23T09:03:06+00:00",
+      "image": "https://thequietus.com/app/uploads/2026/12/LINGUAIGNOTA_LISA_BIRDS_ASHLEYROSE_COUTURE-700x466.jpg"
+    },
+    {
+      "title": "Kenny Barron Brings New Sextet to Village Vanguard",
+      "link": "https://www.jazztimes.com/reviews/live/kenny-barron-brings-new-sextet-to-village-vanguard/",
+      "source": "JazzTimes",
+      "category": "music",
+      "summary": "With Immanuel Wilkins, Elena Pinderhughes and Grégoire Maret joining Barron, Kanoa Mendenhall and Johnathan Blake.",
+      "published": "2026-12-23T02:23:15+00:00",
+      "image": "https://www.jazztimes.com/wp-content/uploads/2026/12/Unknown-1.jpeg"
+    },
+    {
       "title": "Animating worlds",
       "link": "https://openai.com/index/animating-worlds",
       "source": "OpenAI News",
@@ -3366,6 +3572,15 @@ window.DAILY_DIGEST_DATA = {
       "image": "https://www.thisiscolossal.com/wp-content/uploads/2026/12/dormoy-4.gif"
     },
     {
+      "title": "C2C Festival & P5F Unveil Collaboration",
+      "link": "https://thequietus.com/news/c2c-p5f-festivals-unveil-collaboration/",
+      "source": "The Quietus",
+      "category": "music",
+      "summary": "Turin-based event heads to Tokyo in 2027 C2C Festival, held in Turin, Italy since 2002, is teaming up with Japanese \"spatial expression platform\" P5F (Point 5 Floor) for an event in Tokyo in December 2027. P5F Lab X C2C Curators will be a…",
+      "published": "2026-12-22T14:03:59+00:00",
+      "image": "https://thequietus.com/app/uploads/2026/12/p5fxc2c_cover_wide-1-700x466.jpg"
+    },
+    {
       "title": "An update on OpenAI’s approach to safety cases",
       "link": "https://openai.com/index/openai-safety-cases-update",
       "source": "OpenAI News",
@@ -3411,6 +3626,24 @@ window.DAILY_DIGEST_DATA = {
       "image": null
     },
     {
+      "title": "Radical Traditional: Folk Music for Winter, by Patrick Clarke",
+      "link": "https://thequietus.com/quietus-reviews/folk-music-reviews/new-experimental-folk-music-review-tanz-mein-herz-tresque-milkweed/",
+      "source": "The Quietus",
+      "category": "music",
+      "summary": "Our columnist marks the winter solstice by wondering how long the new wave of folk music will remain in vogue, and rounds up ten of his favourite new records Milkweed, photo by Hannah Murrell Amid the fading of the daylight, consumed by…",
+      "published": "2026-12-22T07:00:00+00:00",
+      "image": "https://thequietus.com/app/uploads/2026/12/DSC7647-700x466.jpg"
+    },
+    {
+      "title": "Qasu – Serpent Of The Invisible",
+      "link": "https://thequietus.com/quietus-reviews/qasu-serpent-of-the-invisible/",
+      "source": "The Quietus",
+      "category": "music",
+      "summary": "Qasu Serpent Of The Invisible Following up their tQ Album of the Week from earlier in the year, black metal trio Qasu burrow even deeper into the experimental edges of the form Serpent of the Invisible by Qasu Metal occupies an odd spot in…",
+      "published": "2026-12-22T06:07:00+00:00",
+      "image": "https://thequietus.com/app/uploads/2026/12/qasu-serpent-of-the-invisible.avif"
+    },
+    {
       "title": "This bacteria-powered computer gets more powerful as it grows",
       "link": "https://www.sciencedaily.com/releases/2026/12/261218221246.htm",
       "source": "ScienceDaily CS",
@@ -3447,6 +3680,15 @@ window.DAILY_DIGEST_DATA = {
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2292059313-1152x648-1797888418.jpg"
     },
     {
+      "title": "25 Indie Rock Tours We’re Excited For in 2027",
+      "link": "https://brooklynvegan.com/blogs/magazine/25-indie-rock-tours-were-excited-for-in-2027",
+      "source": "BrooklynVegan",
+      "category": "music",
+      "summary": "2027 is already shaping up to be a pretty great year for shows. Early day BrooklynVegan favorites like Beirut, Land of Talk, and Clap Your Hands Say Yeah are active. English shoegaze vets Chapterhouse will celebrate the 35th anniversary of…",
+      "published": "2026-12-21T20:51:16+00:00",
+      "image": null
+    },
+    {
       "title": "A Prism-Like Pavilion by Poh Sin Studio Bathes Visitors in Color",
       "link": "https://www.thisiscolossal.com/2026/12/poh-sin-studio-first-light-public-art-installation/",
       "source": "Colossal",
@@ -3481,6 +3723,15 @@ window.DAILY_DIGEST_DATA = {
       "summary": "",
       "published": "2026-12-21T17:08:49+00:00",
       "image": null
+    },
+    {
+      "title": "An-Ting & Ian Gallagher Head Beneath the Waves for Underwater",
+      "link": "https://thequietus.com/news/an-ting-ian-gallagher-heave-beneath-the-waves-for-underwater/",
+      "source": "The Quietus",
+      "category": "music",
+      "summary": "Tour and album of collaboration inspired by under-sea life coming in 2027 Dr An-Ting Chang, composer, musician, and research fellow at Norwich University of the Arts, is to release an album and perform a UK tour with physicist and…",
+      "published": "2026-12-21T17:00:09+00:00",
+      "image": "https://thequietus.com/app/uploads/2026/12/An-Ting-lo-700x466.jpg"
     },
     {
       "title": "Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling",
@@ -3544,6 +3795,15 @@ window.DAILY_DIGEST_DATA = {
       "summary": "The Science and Industry Museum has unveiled details of a landmark exhibition exploring the links between Manchester, cotton and transatlantic slavery. The Cost of The post The Science and Industry Museum explores links between Manchester…",
       "published": "2026-12-21T08:48:14+00:00",
       "image": null
+    },
+    {
+      "title": "Winter Solstice 8 (Mix)",
+      "link": "https://www.ambientblog.net/wintersolstice8/",
+      "source": "Ambientblog",
+      "category": "music",
+      "summary": "My 2-hour mix-collage contribution to the 8th edition of Concertzender Nederland's Winter Solstice ambient night. --- published on Ambientblog ---",
+      "published": "2026-12-20T11:18:47+00:00",
+      "image": "https://www.ambientblog.net/blog/wp-content/uploads/2026/11/WS-image-2-1-350x175.jpg"
     },
     {
       "title": "Cinders! – Scottish Ballet (2026, part 2), Festival Theatre Edinburgh, Review",
@@ -3636,6 +3896,33 @@ window.DAILY_DIGEST_DATA = {
       "image": null
     },
     {
+      "title": "The Best Latin Music of 2026",
+      "link": "https://daily.bandcamp.com/best-of-2026/the-best-latin-music-of-2026",
+      "source": "Bandcamp Daily",
+      "category": "music",
+      "summary": "These are the best latin music records of the year. Read full story on the Bandcamp Daily .",
+      "published": "2026-12-18T14:29:20+00:00",
+      "image": "https://f4.bcbits.com/img/0049246698_10.jpg"
+    },
+    {
+      "title": "Prog Is a State of Mind #5",
+      "link": "https://daily.bandcamp.com/best-of-2026/prog-is-a-state-of-mind-5",
+      "source": "Bandcamp Daily",
+      "category": "music",
+      "summary": "Looking back at the year in prog, whatever it may be. Read full story on the Bandcamp Daily .",
+      "published": "2026-12-18T14:28:20+00:00",
+      "image": "https://f4.bcbits.com/img/0049234614_10.jpg"
+    },
+    {
+      "title": "The Best Electronic Music of 2026",
+      "link": "https://daily.bandcamp.com/best-of-2026/the-best-electronic-music-of-2026",
+      "source": "Bandcamp Daily",
+      "category": "music",
+      "summary": "Our guide to the year’s crucial electronic music. Read full story on the Bandcamp Daily .",
+      "published": "2026-12-18T14:28:12+00:00",
+      "image": "https://f4.bcbits.com/img/0049153945_10.jpg"
+    },
+    {
       "title": "The Ten Best Children's Books of 2026",
       "link": "https://www.smithsonianmag.com/arts-culture/the-ten-best-childrens-books-of-2026-180990068/",
       "source": "Smithsonian Arts",
@@ -3697,6 +3984,33 @@ window.DAILY_DIGEST_DATA = {
       "summary": "",
       "published": "2026-12-17T17:52:43+00:00",
       "image": null
+    },
+    {
+      "title": "The Best Video Game Music of 2026",
+      "link": "https://daily.bandcamp.com/best-of-2026/the-best-video-game-music-of-2026",
+      "source": "Bandcamp Daily",
+      "category": "music",
+      "summary": "Revisiting the best soundtracks and scores of the past 12 months. Read full story on the Bandcamp Daily .",
+      "published": "2026-12-17T14:59:12+00:00",
+      "image": "https://f4.bcbits.com/img/0049153263_10.jpg"
+    },
+    {
+      "title": "The Best Metal Albums of 2026",
+      "link": "https://daily.bandcamp.com/best-of-2026/the-best-metal-albums-of-2026",
+      "source": "Bandcamp Daily",
+      "category": "music",
+      "summary": "These are the best heavy records of 2026. Read full story on the Bandcamp Daily .",
+      "published": "2026-12-17T14:59:05+00:00",
+      "image": "https://f4.bcbits.com/img/0049152757_10.jpg"
+    },
+    {
+      "title": "The Best Contemporary Classical Music of 2026",
+      "link": "https://daily.bandcamp.com/best-of-2026/the-best-contemporary-classical-music-of-2026",
+      "source": "Bandcamp Daily",
+      "category": "music",
+      "summary": "Our guide to the year’s crucial contemporary classical releases. Read full story on the Bandcamp Daily .",
+      "published": "2026-12-17T14:58:56+00:00",
+      "image": "https://f4.bcbits.com/img/0049234776_10.jpg"
     },
     {
       "title": "Evita Too brings the gripping, chaotic tale of the world’s first female president to Lowry",
@@ -3798,6 +4112,15 @@ window.DAILY_DIGEST_DATA = {
       "image": "https://edinburghguide.com/sites/default/files/styles/max_870/public/2026/20231231_EdHogmanay_02-Fireworks-10pm11pm_HR003-ed.jpg?itok=KWTzwpWy"
     },
     {
+      "title": "Yo La Tengo announce 2027 North American tour",
+      "link": "https://brooklynvegan.com/blogs/magazine/yo-la-tengo-announce-2027-north-american-tour",
+      "source": "BrooklynVegan",
+      "category": "music",
+      "summary": "Yo La Tengo have announced a massive North American tour for spring 2027. The 31-date run, titled ‘An Evening With Yo La Tengo,’ will bring the New Jersey trio across the country, kicking off May 7 in Philadelphia and wrapping up June 26…",
+      "published": "2026-12-15T16:54:00+00:00",
+      "image": null
+    },
+    {
       "title": "Cinders! – Scottish Ballet (2026), Festival Theatre Edinburgh, Review",
       "link": "https://edinburghguide.com/reviews/theatre/cinders-scottish-ballet-2026-festival-theatre-edinburgh-review-22196",
       "source": "Edinburgh Guide",
@@ -3816,6 +4139,15 @@ window.DAILY_DIGEST_DATA = {
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2023/09/code-vulnerability-security-1000x648.jpg"
     },
     {
+      "title": "Tour news: Swervedriver, A Perfect Circle, Foo Fighters, Piss, Snail Mail, Movements, and more",
+      "link": "https://brooklynvegan.com/blogs/magazine/tour-news-swervedriver-a-perfect-circle-foo-fighters-piss-snail-mail-movements-and-more",
+      "source": "BrooklynVegan",
+      "category": "music",
+      "summary": "Here’s a roundup of recent tour news — which we’re finally getting going again. Check the Tour Dates category for more. SWERVEDRIVER, RIDE, AND HUM Swervedriver just announced more headline U.S. dates for 2027, including a stop at Saint…",
+      "published": "2026-12-14T18:57:25+00:00",
+      "image": null
+    },
+    {
       "title": "These are the best new openings coming to London in January – from weird and wonderful pizza to Paris-famous lobster rolls",
       "link": "https://secretldn.com/new-openings-restaurants-london-january-2027/",
       "source": "Secret London",
@@ -3823,6 +4155,15 @@ window.DAILY_DIGEST_DATA = {
       "summary": "The post These are the best new openings coming to London in January – from weird and wonderful pizza to Paris-famous lobster rolls appeared first on Secret London .",
       "published": "2026-12-14T18:55:00+00:00",
       "image": null
+    },
+    {
+      "title": "Aaron M. Logan – Placid Drive",
+      "link": "https://www.ambientblog.net/placiddrive/",
+      "source": "Ambientblog",
+      "category": "music",
+      "summary": "Aaron M. Logan's Drive presents a mysterious combination of neo-classical and ambient compositions, combining organic and electronic sounds - the whole structured as a palindromic composition. --- published on Ambientblog ---",
+      "published": "2026-12-14T18:50:03+00:00",
+      "image": "https://www.ambientblog.net/blog/wp-content/uploads/2026/12/Placid-Drive-Cover-350x350.jpg"
     },
     {
       "title": "Tiny wires that outperform copper could revolutionize computer chips",
@@ -3906,6 +4247,15 @@ window.DAILY_DIGEST_DATA = {
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2023/07/exploit-vulnerability-security-1-500x500.jpg"
     },
     {
+      "title": "Liminal State – November 2026 overview",
+      "link": "https://www.ambientblog.net/liminalstate-november/",
+      "source": "Ambientblog",
+      "category": "music",
+      "summary": "An overview of the Liminal State broadcasts in November --- published on Ambientblog ---",
+      "published": "2026-12-10T15:47:22+00:00",
+      "image": "https://www.ambientblog.net/blog/wp-content/uploads/2026/07/Liminal-State-logo-2-1-350x175.png"
+    },
+    {
       "title": "Clouds Have Inspired Great Artists for Centuries. This Photographer Turned His Snapshots of Them Into Stunning Self-Portraits",
       "link": "https://www.smithsonianmag.com/arts-culture/clouds-have-inspired-great-artists-for-centuries-this-photographer-turned-his-snapshots-of-them-into-stunning-self-portraits-180990009/",
       "source": "Smithsonian Arts",
@@ -3949,6 +4299,33 @@ window.DAILY_DIGEST_DATA = {
       "summary": "Microsoft today released updates to plug more than 1,300 security holes in Windows and related software, the second-largest Patch Tuesday ever for Redmond. The software giant also warned that attackers are exploiting a critical, as-yet…",
       "published": "2026-12-09T00:42:14+00:00",
       "image": null
+    },
+    {
+      "title": "BV 2026 Holiday Gift Guide for Music Lovers",
+      "link": "https://brooklynvegan.com/blogs/magazine/2026-gift-guide-music-lovers",
+      "source": "BrooklynVegan",
+      "category": "music",
+      "summary": "It’s that time again: the holidays are back, and so are the long gift lists. Whether you’re searching for the perfect music-inspired gifts for friends and family or treating yourself to something special, BV has you covered. With a curated…",
+      "published": "2026-12-08T18:28:50+00:00",
+      "image": null
+    },
+    {
+      "title": "Shudder To Think announce ‘Yes Machine,’ first album in 30 years",
+      "link": "https://brooklynvegan.com/blogs/magazine/shudder-to-think-the-whole-listen",
+      "source": "BrooklynVegan",
+      "category": "music",
+      "summary": "Shudder To Think have announced Yes Machine, their first album in 30 years, out Feb. 26 via Dischord. It follows this year’s great Who Sent You? EP which followed a 7″ on Dischord in 2025 which was their first new music since the ’90s…",
+      "published": "2026-12-08T15:26:04+00:00",
+      "image": null
+    },
+    {
+      "title": "DreamScenes – December 2026",
+      "link": "https://www.ambientblog.net/dreamscenes-december-2026/",
+      "source": "Ambientblog",
+      "category": "music",
+      "summary": "\"Lunar Reflections\" - DreamScenes for December 2026 --- published on Ambientblog ---",
+      "published": "2026-12-06T21:55:00+00:00",
+      "image": "https://www.ambientblog.net/blog/wp-content/uploads/2024/06/DreamScenes-v2-1300-x-1300-350x350.jpg"
     },
     {
       "title": "Where to spend New Year’s Eve 2026 in Manchester: From a 23rd-floor skyline Champagne party and dinosaur family raves to a 10am warehouse blowout",
@@ -4003,6 +4380,33 @@ window.DAILY_DIGEST_DATA = {
       "summary": "At the peak of his musical prowess and fame, the enigmatic Beach Boy turned to the practice as a guide to inner peace. He would become one of its most famous champions",
       "published": "2026-12-01T19:19:35+00:00",
       "image": "https://th-thumbnailer.cdn-si-edu.com/ci04TZjehfZNn8tsu6iQQcxoP58=/420x240/filters:focal(2398x1770:2399x1771)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/a2/fd/a2fd626f-8e25-4d95-84fa-8c757cb25169/gettyimages-91140429.jpg"
+    },
+    {
+      "title": "Andrew Heath – Collected Light Patterns",
+      "link": "https://www.ambientblog.net/collectedlightpatterns/",
+      "source": "Ambientblog",
+      "category": "music",
+      "summary": "Light-hearted but not light-weighted: Andrew Heath's Collected Light Patterns --- published on Ambientblog ---",
+      "published": "2026-11-30T18:43:04+00:00",
+      "image": "https://www.ambientblog.net/blog/wp-content/uploads/2026/10/Andrew-Heath-CLP-350x350.jpg"
+    },
+    {
+      "title": "Santacon Documentary Takes You Back To ’90s NYC",
+      "link": "https://brooklynvegan.com/blogs/magazine/santacon-documentary-takes-you-back-to-90s-nyc",
+      "source": "BrooklynVegan",
+      "category": "music",
+      "summary": "‘Santacon’ doc director Seth Porges stopped by to tell us about his new documentary. In his own words… “Santacon.” Just the word is enough to make most New Yorkers gag. You know the deal: Fistfights. Projectile vomiting.Thousands of drunk…",
+      "published": "2026-11-27T16:32:14+00:00",
+      "image": null
+    },
+    {
+      "title": "Matteo Sedda – Rooms",
+      "link": "https://www.ambientblog.net/sedda-rooms/",
+      "source": "Ambientblog",
+      "category": "music",
+      "summary": "Ambient Jazz for trumpet and live electronics, by Italian artist Matteo Sedda . --- published on Ambientblog ---",
+      "published": "2026-11-24T18:02:25+00:00",
+      "image": "https://www.ambientblog.net/blog/wp-content/uploads/2026/11/MatteoSedda-Rooms-350x350.jpg"
     },
     {
       "title": "Network Researchers Nail Down Theory of ‘Perfect Resilience’",
@@ -4104,6 +4508,15 @@ window.DAILY_DIGEST_DATA = {
       "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhvTDV17wTZS-7dC5jxhfsfKOL-J6LTFFthsjzoGdy7FeCL7EkrNDaVkV9eBHEEheFoe1RwRT1vzKW6cd37vxHA4CP_ui5P6a-NIshKe3LixLfa1DCmaFkdRLbOeX58qMp60uAASsS7CWm3s05cM8Np05_rbH1N18Wm0xTyg_yYz06elxDe6weva1EWQZg/s72-w400-h269-c/Rome%20with%20Capitol%20-%20from%20Polack,%20Geschichtsbilder%20aus%20der%20allgemeinen%20und%20vaterl%C3%A4ndischen%20Geschichte%20(1903)%20fig.%2061.jpg"
     },
     {
+      "title": "Ryoji Ikeda’s data-cosm [n°1] installation returns to 180 Studios",
+      "link": "https://www.factmag.com/2026/09/30/ryoji-ikeda-data-cosm-no1-installation-180-studios-return/",
+      "source": "FACT Mag",
+      "category": "music",
+      "summary": "Ryoji Ikeda’s acclaimed installation returns for a limited run in 2026 due to popular demand.",
+      "published": "2026-09-30T10:17:17+00:00",
+      "image": "https://system.tiquo.app/api/storage/47640d60-fe53-42a0-9b4b-b59458580e0e"
+    },
+    {
       "title": "Sibyls and Sibylline oracles. 1. The Sibyls",
       "link": "https://kiwihellenist.blogspot.com/2026/09/sibyls-1.html",
       "source": "Kiwi Hellenist",
@@ -4138,6 +4551,51 @@ window.DAILY_DIGEST_DATA = {
       "summary": "It’s certainly no secret that London is rather keen on having the biggest, best, longest, and largest of things. And yet another shiny accolade to precariously shove into the capital’s jam-packed trophy cabinet comes in the form of…",
       "published": "2026-06-30T17:57:00+00:00",
       "image": null
+    },
+    {
+      "title": "180 Studios presents first major exhibition from Romain Gavras and Surkin aka GENER8ION",
+      "link": "https://www.factmag.com/2026/06/01/gener8ion-visions-of-2034-exhibition-180-studios/",
+      "source": "FACT Mag",
+      "category": "music",
+      "summary": "Visions of 2034 includes seven new short films, an installation and unseen footage from past projects.",
+      "published": "2026-06-01T15:44:17+00:00",
+      "image": "https://system.tiquo.app/api/storage/afcb5913-7c08-4017-8223-573cdef697da"
+    },
+    {
+      "title": "Get Physical and M.A.N.D.Y. Co-Founder Philipp Jung Has Passed Away",
+      "link": "https://xlr8r.com/news/get-physical-and-m-a-n-d-y-co-founder-philipp-jung-has-passed-away/",
+      "source": "XLR8R",
+      "category": "music",
+      "summary": "Philipp was a close friend and collaborator to the XLR8R family. The post Get Physical and M.A.N.D.Y. Co-Founder Philipp Jung Has Passed Away appeared first on XLR8R .",
+      "published": "2026-05-24T21:31:33+00:00",
+      "image": null
+    },
+    {
+      "title": "The Underground Cinema at 180 Studios presents season of music films and documentaries",
+      "link": "https://www.factmag.com/2026/04/07/180-studios-underground-cinema-sound-vision-season/",
+      "source": "FACT Mag",
+      "category": "music",
+      "summary": "Sound & Vision features legendary live shows, iconic documentaries and cult classics.",
+      "published": "2026-04-07T12:55:25+00:00",
+      "image": "https://system.tiquo.app/api/storage/c88c3edf-3296-41d2-ac20-ba39fd7e09dd"
+    },
+    {
+      "title": "Devon Turnbull’s Ojas Music label launches with Muller and Totland’s Unna",
+      "link": "https://www.factmag.com/2026/02/27/ojas-music-muller-totland-unna-the-vinyl-factory/",
+      "source": "FACT Mag",
+      "category": "music",
+      "summary": "An ambient, minimalist EP from members of Balmorhea and Deaf Center.",
+      "published": "2026-02-27T13:01:31+00:00",
+      "image": "https://system.tiquo.app/api/storage/62784165-992c-4baa-b87f-7cf2d7c5f4e0"
+    },
+    {
+      "title": "Kahlil Joseph’s BLKNWS: Terms & Conditions opens The Underground Cinema at 180 Studios",
+      "link": "https://www.factmag.com/2026/02/27/180-studios-underground-cinema-blknws-kahlil-joseph/",
+      "source": "FACT Mag",
+      "category": "music",
+      "summary": "The film’s soundtrack features original music by Klein and tracks from Robert Hood, Aphex Twin and Kelsey Lu.",
+      "published": "2026-02-27T11:15:51+00:00",
+      "image": "https://system.tiquo.app/api/storage/4cb65cdc-81bb-4af8-935a-b3fad0710cea"
     },
     {
       "title": "Best of SAPIENS 2025",
@@ -4194,6 +4652,15 @@ window.DAILY_DIGEST_DATA = {
       "image": null
     },
     {
+      "title": "Ryoji Ikeda installation data-cosm [n°1] extended at 180 Studios until 1 February, 2026",
+      "link": "https://www.factmag.com/2025/12/02/ryoji-ikeda-installation-data-cosm-180-studios-extended/",
+      "source": "FACT Mag",
+      "category": "music",
+      "summary": "The immersive new work, commissioned by 180 Studios, expands on ideas explored in his acclaimed data-verse project.",
+      "published": "2025-12-02T10:23:16+00:00",
+      "image": "https://system.tiquo.app/api/storage/f5113eda-81c8-473a-82ac-0623d9384709"
+    },
+    {
       "title": "The American Journal of Unfinished Sociology",
       "link": "https://thesocietypages.org/blog/2025/04/01/the-american-journal-of-unfinished-sociology/",
       "source": "The Society Pages",
@@ -4210,6 +4677,105 @@ window.DAILY_DIGEST_DATA = {
       "summary": "",
       "published": "2025-03-31T12:54:02+00:00",
       "image": "https://thesocietypages.org/files/2025/03/image.png"
+    },
+    {
+      "title": "Download an Ableton Live Set From Polygonia",
+      "link": "https://xlr8r.com/features/download-an-ableton-live-set-from-polygonia/",
+      "source": "XLR8R",
+      "category": "music",
+      "summary": "The Munich-based artist discusses the making of her new track \"Neon Oracle\" and her multidisciplinary approach to music making. The post Download an Ableton Live Set From Polygonia appeared first on XLR8R .",
+      "published": "2024-12-20T23:04:29+00:00",
+      "image": null
+    },
+    {
+      "title": "Bjarki Returns with New Album",
+      "link": "https://xlr8r.com/news/bjarki-returns-with-new-album/",
+      "source": "XLR8R",
+      "category": "music",
+      "summary": "'A Guide To Hellthier Lifestyle' LP is scheduled for November 29 release. The post Bjarki Returns with New Album appeared first on XLR8R .",
+      "published": "2024-10-29T22:19:52+00:00",
+      "image": null
+    },
+    {
+      "title": "Podcast 873: Andy Graham",
+      "link": "https://xlr8r.com/podcasts/podcast-873-andy-graham/",
+      "source": "XLR8R",
+      "category": "music",
+      "summary": "Ethereal ambient. The post Podcast 873: Andy Graham appeared first on XLR8R .",
+      "published": "2024-10-23T19:53:54+00:00",
+      "image": null
+    },
+    {
+      "title": "Beatrice Dillon to Launch Label with Double-Single",
+      "link": "https://xlr8r.com/news/beatrice-dillon-to-launch-label-with-double-single/",
+      "source": "XLR8R",
+      "category": "music",
+      "summary": "'Seven Reorganisations' LP is scheduled for November 1 release. The post Beatrice Dillon to Launch Label with Double-Single appeared first on XLR8R .",
+      "published": "2024-10-23T08:37:18+00:00",
+      "image": null
+    },
+    {
+      "title": "The Mole to Release Fifth Album on Circus Company",
+      "link": "https://xlr8r.com/news/the-mole-to-release-fifth-album-on-circus-company/",
+      "source": "XLR8R",
+      "category": "music",
+      "summary": "'High Hopes' LP is scheduled for November 22 release. The post The Mole to Release Fifth Album on Circus Company appeared first on XLR8R .",
+      "published": "2024-10-22T12:44:51+00:00",
+      "image": null
+    },
+    {
+      "title": "We’ve moved to ukjazznews.com!",
+      "link": "https://londonjazznews.com/2024/10/02/weve-moved-to-ukjazznews-com/",
+      "source": "London Jazz News",
+      "category": "music",
+      "summary": "This website now continues at our new home, UK Jazz News. While the London Jazz News content will remain in place for the foreseeable future, we will no longer update this site. […]",
+      "published": "2024-10-02T10:51:51+00:00",
+      "image": null
+    },
+    {
+      "title": "Mondays with Morgan: Louis Marks and Fabian Brown – Ropeadope at 25",
+      "link": "https://londonjazznews.com/2024/09/30/mondays-with-morgan-louis-marks-and-fabian-brown-ropeadope-at-25/",
+      "source": "London Jazz News",
+      "category": "music",
+      "summary": "The following is an interview between jazz journalist Morgan Enos and Ropeadope’s CEO, Louis Marks, and president, Fabian Brown. The pair are ringing in the anniversary of this multifarious label with a […]",
+      "published": "2024-09-30T11:55:09+00:00",
+      "image": null
+    },
+    {
+      "title": "Down for the Count Swing Orchestra, Cadogan Hall, 12 October",
+      "link": "https://londonjazznews.com/2024/09/30/down-for-the-count-swing-orchestra-cadogan-hall-12-october/",
+      "source": "London Jazz News",
+      "category": "music",
+      "summary": "“Our aim is that when audiences leave, they feel like they know us and that they’ll come back and see us again.” Top UK swing orchestra Down for the Count is returning to Cadogan […]",
+      "published": "2024-09-30T11:44:07+00:00",
+      "image": null
+    },
+    {
+      "title": "Pete Allen Jazz Band at Pizza Express, 27 Nov.",
+      "link": "https://londonjazznews.com/2024/09/30/pete-allen-jazz-band-at-pizza-express-27-nov/",
+      "source": "London Jazz News",
+      "category": "music",
+      "summary": "At Pizza Express in Dean Street on 27 November, the audience will experience “a very special one-off appearance by the Pete Allen Jazz Band….whole-hearted ensemble playing, and confident, out-going solo work, a […]",
+      "published": "2024-09-30T11:32:38+00:00",
+      "image": null
+    },
+    {
+      "title": "Shabaka at the Royal Festival Hall, 30 Nov.",
+      "link": "https://londonjazznews.com/2024/09/30/shabaka-nows-the-time-at-the-royal-festival-hall-30-nov/",
+      "source": "London Jazz News",
+      "category": "music",
+      "summary": "Shabaka, who will be at the Royal Festival Hall on 30 November, is “an emblematic artist for the age.” Feature by Phil Johnson Much of the well-deserved attention for ‘Perceive Its Beauty, […]",
+      "published": "2024-09-30T09:21:06+00:00",
+      "image": null
+    },
+    {
+      "title": "Parents In Jazz (104): Liam Noble",
+      "link": "https://londonjazznews.com/2024/09/30/parents-in-jazz-104-liam-noble/",
+      "source": "London Jazz News",
+      "category": "music",
+      "summary": "For more than two decades pianist Liam Noble has been a key figure on the vibrant British Jazz scene, both as a sideman and leader. He has collaborated with musicians including Dave […]",
+      "published": "2024-09-30T07:00:00+00:00",
+      "image": null
     },
     {
       "title": "Italian word of the day: 'Auguri'",

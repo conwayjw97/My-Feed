@@ -4,6 +4,7 @@
   const CATEGORY_LABELS = {
     finance: "Finance",
     art: "Art",
+    music: "Music",
     history: "History & Archaeology",
     anthropology: "Anthropology",
     philosophy: "Philosophy",
