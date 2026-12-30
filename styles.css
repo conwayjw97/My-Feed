@@ -278,9 +278,10 @@ body {
 .dropdown-menu {
   display: none;
   position: absolute;
-  top: calc(100% + 0.35rem);
+  top: 100%;
   left: 0;
-  min-width: 195px;
+  margin-top: 0.35rem;
+  min-width: 205px;
   background: var(--surface);
   border: 1px solid var(--border);
   border-radius: 8px;
@@ -289,6 +290,16 @@ body {
   z-index: 40;
   flex-direction: column;
   gap: 0.15rem;
+}
+
+/* Invisible hover bridge so moving mouse down into menu never drops :hover */
+.dropdown-menu::before {
+  content: "";
+  position: absolute;
+  top: -0.5rem;
+  left: 0;
+  right: 0;
+  height: 0.5rem;
 }
 
 .tab-dropdown.open .dropdown-menu {
@@ -582,7 +593,11 @@ body {
   background: var(--accent-south-marche-bg);
 }
 
-.badge.on-this-day {
+.badge.on-this-day,
+.badge.dyk,
+.badge.tfa,
+.badge.potd,
+.badge.mostread {
   color: var(--accent-on-this-day);
   background: var(--accent-on-this-day-bg);
 }

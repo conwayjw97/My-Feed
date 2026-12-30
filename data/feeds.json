@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-30T11:57:47.506260+00:00",
-  "totalItems": 352,
+  "updatedAt": "2026-12-30T12:06:23.813956+00:00",
+  "totalItems": 371,
   "sources": [
     {
       "source": "BBC Business",
@@ -421,9 +421,43 @@
       "url": "https://en.wikipedia.org/api/rest_v1/feed/onthisday/selected/",
       "ok": true,
       "count": 18
+    },
+    {
+      "source": "Wikipedia Featured & Trivia",
+      "category": "dyk",
+      "url": "https://en.wikipedia.org/api/rest_v1/feed/featured/",
+      "ok": true,
+      "count": 19
     }
   ],
   "items": [
+    {
+      "title": "Travel warning as snow and ice expected across most of Scotland",
+      "link": "https://www.bbc.co.uk/news/articles/c5399vd1znp3o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Edinburgh",
+      "category": "edinburgh",
+      "summary": "The Met Office has issued a yellow warning for snow and ice from 03:00 on Wednesday until midnight.",
+      "published": "2026-12-30T12:02:39+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/038e/live/6b3ea250-0448-11f2-b2f2-99ab563de293.jpg"
+    },
+    {
+      "title": "The Irish Cockneys: An exhibition explores the London’s Irish roots",
+      "link": "https://www.ianvisits.co.uk/articles/the-irish-cockneys-an-exhibition-explores-the-londons-irish-roots-95322/",
+      "source": "IanVisits",
+      "category": "events-london",
+      "summary": "Historic documents, family photographs and newspaper cuttings reveal the often-overlooked contribution of Irish immigrants to the streets, workplaces and communities of East London. Read more ›",
+      "published": "2026-12-30T12:00:44+00:00",
+      "image": null
+    },
+    {
+      "title": "Trump's Cuba strikes raise stakes for Rubio in 2028",
+      "link": "https://www.cnbc.com/2026/12/30/trump-cuba-rubio-vance-2028-republican-megadonors.html",
+      "source": "CNBC",
+      "category": "finance",
+      "summary": "JD Vance's 2028 presidential election polling lead has narrowed amid the Iran war, GOP midterm losses and divisions within Donald Trump's MAGA movement.",
+      "published": "2026-12-30T12:00:01+00:00",
+      "image": null
+    },
     {
       "title": "Lascia Firenze a 24 anni e apre una norcineria a Castelluccio di Norcia",
       "link": "https://www.ansa.it/umbria/notizie/2026/12/30/lascia-firenze-a-24-anni-e-apre-norcineria-a-castelluccio-di-norcia_cdd9b3bb-bb1b-4b3c-87da-41da9570895f.html",
@@ -441,6 +475,15 @@
       "summary": "Edinburgh's Hogmanay begins with a procession of 15,000 torchbearers creating a \"river of fire\" through the city.",
       "published": "2026-12-30T11:54:15+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7c9d/live/3b146c50-0447-11f2-b2f2-99ab563de293.jpg"
+    },
+    {
+      "title": "Luxury group Kering’s shares fall after CEO says top customers are milked like cows – business live",
+      "link": "https://www.theguardian.com/business/live/2026/dec/30/uk-house-price-growth-interest-rates-stock-markets-latest-news-updates",
+      "source": "The Guardian Business",
+      "category": "finance",
+      "summary": "Kering’s shares hit 10-year low after CEO says highest-spending customers are ‘crazies’ In London, the stock market is ending the year on the front foot. The FTSE 100 index of blue-chip shares is up 29 points, or 0.26%, at 10,974 points…",
+      "published": "2026-12-30T11:53:39+00:00",
+      "image": "https://i.guim.co.uk/img/media/d4d3190de977ac69d734cfc431916a140032d1de/692_0_4588_3670/master/4588.jpg?width=700&quality=85&auto=format&fit=max&s=9f667aa577442d560db9aba6168da724"
     },
     {
       "title": "Five things to never pour down the sink including big pasta mistake",
@@ -468,15 +511,6 @@
       "summary": "Wrap up warm and head out on this scenic countryside walk",
       "published": "2026-12-30T11:37:01+00:00",
       "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35117701.ece/ALTERNATES/s615/0_Winter-weather-Dec-16th-2022.jpg"
-    },
-    {
-      "title": "Luxury group Kering’s shares fall after CEO says top customers are milked like cows – business live",
-      "link": "https://www.theguardian.com/business/live/2026/dec/30/uk-house-price-growth-interest-rates-stock-markets-latest-news-updates",
-      "source": "The Guardian Business",
-      "category": "finance",
-      "summary": "Kering’s shares hit 10-year low after CEO says highest-spending customers are ‘crazies’ In London, the stock market is ending the year on the front foot. The FTSE 100 index of blue-chip shares is up 29 points, or 0.26%, at 10,974 points…",
-      "published": "2026-12-30T11:32:07+00:00",
-      "image": "https://i.guim.co.uk/img/media/d4d3190de977ac69d734cfc431916a140032d1de/692_0_4588_3670/master/4588.jpg?width=700&quality=85&auto=format&fit=max&s=9f667aa577442d560db9aba6168da724"
     },
     {
       "title": "'Most enduring' baby names in Scotland that have remained popular for 50 years",
@@ -855,24 +889,6 @@
       "summary": "2026 was a bumpy ride for drivers, as they navigated high and fast-changing fuel prices. They made their displeasure known in the midterm elections.",
       "published": "2026-12-30T10:00:00+00:00",
       "image": null
-    },
-    {
-      "title": "Trump says patience with 'Cuban dictatorship is not unlimited' as UN chief condemns American strikes",
-      "link": "https://www.cnbc.com/2026/12/30/us-cuba-attack-trump-un.html",
-      "source": "CNBC",
-      "category": "finance",
-      "summary": "\"We want to see a free Cuba, and I think it's going to happen. Hopefully, quickly. If it's not quickly, doesn't matter. It's going to happen,\" Trump said.",
-      "published": "2026-12-30T09:57:05+00:00",
-      "image": null
-    },
-    {
-      "title": "Travel warning as snow and ice expected across most of Scotland",
-      "link": "https://www.bbc.co.uk/news/articles/c5399vd1znp3o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Edinburgh",
-      "category": "edinburgh",
-      "summary": "The Met Office has issued a yellow warning for snow and ice from 03:00 on Wednesday until midnight.",
-      "published": "2026-12-30T09:48:26+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9e67/live/e1ec3720-0383-11f2-9b86-01c10af872fa.jpg"
     },
     {
       "title": "The much-loved Edinburgh businesses we lost in a 'tough year for trade'",
@@ -1505,6 +1521,177 @@
       "image": null
     },
     {
+      "title": "Did you know? — Moonlight Special Micromouse",
+      "link": "https://en.wikipedia.org/wiki/Moonlight_Special_Micromouse",
+      "source": "Wikipedia DYK",
+      "category": "dyk",
+      "summary": "That Moonlight Special Micromouse used an 1895 algorithm as the basis for efficiently exploring a completely unknown contest maze?",
+      "published": "2026-12-30T00:00:00+00:00",
+      "image": null
+    },
+    {
+      "title": "Did you know? — Thandolwenkosi Ngwenya",
+      "link": "https://en.wikipedia.org/wiki/Thandolwenkosi_Ngwenya",
+      "source": "Wikipedia DYK",
+      "category": "dyk",
+      "summary": "That Thandolwenkosi Ngwenya scored in seven consecutive South African Premiership matches, equalling the record for the league?",
+      "published": "2026-12-30T00:00:00+00:00",
+      "image": null
+    },
+    {
+      "title": "Did you know? — Arakawa grids",
+      "link": "https://en.wikipedia.org/wiki/Arakawa_grids",
+      "source": "Wikipedia DYK",
+      "category": "dyk",
+      "summary": "That almost all computer models of thunderstorms use the same one of the five Arakawa grids?",
+      "published": "2026-12-30T00:00:00+00:00",
+      "image": null
+    },
+    {
+      "title": "Did you know? — Ali Dieng",
+      "link": "https://en.wikipedia.org/wiki/Ali_Dieng",
+      "source": "Wikipedia DYK",
+      "category": "dyk",
+      "summary": "That an immigrant councillor in Vermont opposed non-citizen voting by calling voting rights \"the only aspect that will push them to become citizen[s]\"?",
+      "published": "2026-12-30T00:00:00+00:00",
+      "image": null
+    },
+    {
+      "title": "Did you know? — Dead on Target (The Hardy Boys)",
+      "link": "https://en.wikipedia.org/wiki/Dead_on_Target_(The_Hardy_Boys)",
+      "source": "Wikipedia DYK",
+      "category": "dyk",
+      "summary": "That, by blowing up Joe Hardy's girlfriend in the first paragraph of Dead on Target, the new Hardy Boys series showed that it was \"no more kid stuff\"?",
+      "published": "2026-12-30T00:00:00+00:00",
+      "image": null
+    },
+    {
+      "title": "Did you know? — Kharagpur",
+      "link": "https://en.wikipedia.org/wiki/Kharagpur",
+      "source": "Wikipedia DYK",
+      "category": "dyk",
+      "summary": "That the first train in Kharagpur, India, caused villagers to flee when it whistled?",
+      "published": "2026-12-30T00:00:00+00:00",
+      "image": null
+    },
+    {
+      "title": "Did you know? — Death Stranding Isolations",
+      "link": "https://en.wikipedia.org/wiki/Death_Stranding_Isolations",
+      "source": "Wikipedia DYK",
+      "category": "dyk",
+      "summary": "That Hideo Kojima announced Death Stranding Isolations at Hong Kong Disneyland Resort?",
+      "published": "2026-12-30T00:00:00+00:00",
+      "image": null
+    },
+    {
+      "title": "Did you know? — National Democratic Movement (South Africa)",
+      "link": "https://en.wikipedia.org/wiki/National_Democratic_Movement_(South_Africa)",
+      "source": "Wikipedia DYK",
+      "category": "dyk",
+      "summary": "That Thabo Mbeki and Jacob Zuma, two future presidents of South Africa, met with the National Democratic Movement in Frankfurt on 26 May 1988?",
+      "published": "2026-12-30T00:00:00+00:00",
+      "image": null
+    },
+    {
+      "title": "Did you know? — Sultan Bachtiar Najamudin",
+      "link": "https://en.wikipedia.org/wiki/Sultan_Bachtiar_Najamudin",
+      "source": "Wikipedia DYK",
+      "category": "dyk",
+      "summary": "That Sultan Bachtiar Najamudin, who holds leadership positions in Indonesia's upper house, once worked as a food vendor?",
+      "published": "2026-12-30T00:00:00+00:00",
+      "image": null
+    },
+    {
+      "title": "Love, Inc. (TV series)",
+      "link": "https://en.wikipedia.org/wiki/Love%2C_Inc._(TV_series)",
+      "source": "Wikipedia Featured",
+      "category": "tfa",
+      "summary": "Love, Inc. is an American television sitcom created by Andrew Secunda, which originally aired for one season on UPN from September 22, 2005, to May 11, 2006. With an ensemble cast led by Busy Philipps, Vince Vieluf, Reagan Gomez-Preston…",
+      "published": "2026-12-30T00:00:00+00:00",
+      "image": "https://upload.wikimedia.org/wikipedia/en/9/95/LoveIncIntertitle.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+    },
+    {
+      "title": "Vitoria - Parque de Olárizu - Niebla y cencellada -BT- 01",
+      "link": "https://commons.wikimedia.org/wiki/File:Vitoria_-_Parque_de_Ol%C3%A1rizu_-_Niebla_y_cencellada_-BT-_01.jpg",
+      "source": "Wikimedia Commons",
+      "category": "potd",
+      "summary": "Hoar frost on a foggy morning at Olarizu Park. Vitoria-Gasteiz, Basque Country, Spain",
+      "published": "2026-12-30T00:00:00+00:00",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Vitoria_-_Parque_de_Ol%C3%A1rizu_-_Niebla_y_cencellada_-BT-_01.jpg/960px-Vitoria_-_Parque_de_Ol%C3%A1rizu_-_Niebla_y_cencellada_-BT-_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "title": "Avengers: Doomsday",
+      "link": "https://en.wikipedia.org/wiki/Avengers%3A_Doomsday",
+      "source": "Wikipedia Most Read",
+      "category": "mostread",
+      "summary": "332,375 views today — 2026 Marvel Studios film",
+      "published": "2026-12-30T00:00:00+00:00",
+      "image": "https://upload.wikimedia.org/wikipedia/en/e/ee/Avengers_Doomsday_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+    },
+    {
+      "title": "National Payments Corporation of India",
+      "link": "https://en.wikipedia.org/wiki/National_Payments_Corporation_of_India",
+      "source": "Wikipedia Most Read",
+      "category": "mostread",
+      "summary": "324,263 views today — Indian public sector company",
+      "published": "2026-12-30T00:00:00+00:00",
+      "image": null
+    },
+    {
+      "title": "King (2026 film)",
+      "link": "https://en.wikipedia.org/wiki/King_(2026_film)",
+      "source": "Wikipedia Most Read",
+      "category": "mostread",
+      "summary": "310,490 views today — Indian film by Siddharth Anand",
+      "published": "2026-12-30T00:00:00+00:00",
+      "image": "https://upload.wikimedia.org/wikipedia/en/f/fd/King_%28Hindi_film%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+    },
+    {
+      "title": "Werwulf",
+      "link": "https://en.wikipedia.org/wiki/Werwulf",
+      "source": "Wikipedia Most Read",
+      "category": "mostread",
+      "summary": "205,728 views today — 2026 film by Robert Eggers",
+      "published": "2026-12-30T00:00:00+00:00",
+      "image": "https://upload.wikimedia.org/wikipedia/en/7/73/Werwulf_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+    },
+    {
+      "title": "Harry Potter (TV series)",
+      "link": "https://en.wikipedia.org/wiki/Harry_Potter_(TV_series)",
+      "source": "Wikipedia Most Read",
+      "category": "mostread",
+      "summary": "205,443 views today — HBO fantasy television series",
+      "published": "2026-12-30T00:00:00+00:00",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Harry_Potter_TV_series_logo.png/330px-Harry_Potter_TV_series_logo.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "title": "Cuba",
+      "link": "https://en.wikipedia.org/wiki/Cuba",
+      "source": "Wikipedia Most Read",
+      "category": "mostread",
+      "summary": "177,047 views today — Country in the Caribbean",
+      "published": "2026-12-30T00:00:00+00:00",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Flag_of_Cuba.svg/330px-Flag_of_Cuba.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "title": "Clint Eastwood",
+      "link": "https://en.wikipedia.org/wiki/Clint_Eastwood",
+      "source": "Wikipedia Most Read",
+      "category": "mostread",
+      "summary": "164,781 views today — American actor and filmmaker (1930–2026)",
+      "published": "2026-12-30T00:00:00+00:00",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Clint_Eastwood_in_A_Fistful_of_Dollars%2C_1964.jpg/330px-Clint_Eastwood_in_A_Fistful_of_Dollars%2C_1964.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "title": "2026 United States attack on Cuba",
+      "link": "https://en.wikipedia.org/wiki/2026_United_States_attack_on_Cuba",
+      "source": "Wikipedia Most Read",
+      "category": "mostread",
+      "summary": "159,204 views today — Airstrikes on Havana, Cuba",
+      "published": "2026-12-30T00:00:00+00:00",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/2026_United_States_Attack_on_Cuba_Location_Map.svg/330px-2026_United_States_Attack_on_Cuba_Location_Map.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
       "title": "Happy 17th Birthday to Krebsonsecurity.com",
       "link": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
       "source": "Hacker News",
@@ -1955,15 +2142,6 @@
       "image": null
     },
     {
-      "title": "Mummers, wassail and folklore: Bankside’s Twelfth Night with free riverside revels",
-      "link": "https://www.ianvisits.co.uk/articles/mummers-wassail-and-folklore-bankside-marks-twelfth-night-with-free-riverside-revels-2-95134/",
-      "source": "IanVisits",
-      "category": "events-london",
-      "summary": "Bankside’s annual Twelfth Night revels will return on Sunday 10th January, as the Lions Part troupe of actors perform a mummers play for free. Read more ›",
-      "published": "2026-12-29T14:00:31+00:00",
-      "image": null
-    },
-    {
       "title": "Glasgow southside cafe with 'loyal following' goes up for sale",
       "link": "https://www.glasgowlive.co.uk/whats-on/food-drink-news/glasgow-southside-cafe-loyal-following-35114145",
       "source": "Glasgow Live What's On",
@@ -2007,15 +2185,6 @@
       "summary": "Rail stoppages on 10 and 19-20 January and an air traffic control strike on 15 January are among the main disruptions planned across the country. Travellers and commuters in Italy face a series of strikes affecting trains, flights and…",
       "published": "2026-12-29T12:15:16+00:00",
       "image": "https://www.wantedinrome.com/i/preview/storage/uploads/2026/12/Italy_transport_strikes_January_2027.jpg"
-    },
-    {
-      "title": "Anthropic removes Claude feature that silently scanned your devices",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
-      "source": "The Verge AI",
-      "category": "ai",
-      "summary": "Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that described the inspection feature as \"spyware.\" The undisclosed \"Umber…",
-      "published": "2026-12-29T11:11:29+00:00",
-      "image": null
     },
     {
       "title": "In 2026, We Paid Attention",
@@ -2645,6 +2814,15 @@
       "category": "philosophy",
       "summary": "In a letter written to Pieter Balling in 1664, Spinoza recounts a bizarre dream from the previous winter. Upon waking, he found that the image of “a certain black, scabby Brazilian” whom he had never seen remained vividly before his eyes…",
       "published": "2026-12-23T20:00:00+00:00",
+      "image": null
+    },
+    {
+      "title": "The year AI hacked it all",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
+      "source": "The Verge AI",
+      "category": "ai",
+      "summary": "2026 was the year of fibermaxxing, Robert Pattinson's omnipresence, and the Knicks' historic championship run. It was also, undoubtedly, the year of AI security disasters - and the people trying to stop them. Starting in April, AI…",
+      "published": "2026-12-23T19:09:02+00:00",
       "image": null
     },
     {

@@ -23,9 +23,14 @@
     "events-manchester": "Manchester Events",
     "events-london": "London Events",
     "on-this-day": "On This Day",
+    dyk: "Did You Know?",
+    tfa: "Featured Article",
+    potd: "Picture of the Day",
+    mostread: "Most Read",
   };
 
   const CATEGORY_GROUPS = {
+    wikipedia: ["on-this-day", "dyk", "tfa", "potd", "mostread"],
     cs: ["cs", "ai"],
     uk: ["uk", "england", "scotland", "edinburgh", "glasgow"],
     italy: ["italy", "south-marche"],
@@ -33,6 +38,7 @@
   };
 
   const GROUP_LABELS = {
+    wikipedia: "Wikipedia",
     cs: "Computer Science",
     uk: "UK",
     italy: "Italy",

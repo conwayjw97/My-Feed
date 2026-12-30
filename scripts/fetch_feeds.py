@@ -574,6 +574,122 @@ def fetch_wikipedia_on_this_day() -> list[dict[str, Any]]:
     return items
 
 
+def fetch_wikipedia_featured() -> list[dict[str, Any]]:
+    now = datetime.now(timezone.utc)
+    url = f"https://en.wikipedia.org/api/rest_v1/feed/featured/{now.year}/{now.month:02d}/{now.day:02d}"
+    req = urllib.request.Request(
+        url,
+        headers={
+            "User-Agent": "MyFeedRSS/1.0 (https://github.com/conwayjw97/My-Feed)",
+            "Accept": "application/json",
+        },
+    )
+    ctx = ssl.create_default_context()
+    with urllib.request.urlopen(req, timeout=TIMEOUT_SECONDS, context=ctx) as resp:
+        data = json.loads(resp.read().decode("utf-8"))
+
+    date_iso = now.replace(hour=0, minute=0, second=0, microsecond=0).isoformat()
+    items: list[dict[str, Any]] = []
+
+    # Did You Know? (daily trivia)
+    dyk_link_re = re.compile(
+        r"""<a[^>]+href=["'](https://en\.wikipedia\.org/wiki/[^"']+)["'][^>]*title=["']([^"']+)["']""",
+        re.IGNORECASE,
+    )
+    for dyk in data.get("dyk", []):
+        raw_text = dyk.get("text", "")
+        raw_html = dyk.get("html", "")
+        text = clean_text(raw_text, max_len=240).lstrip(". ")
+        match = dyk_link_re.search(raw_html)
+        if not text or not match:
+            continue
+        link = html.unescape(match.group(1))
+        page_title = html.unescape(match.group(2))
+        items.append(
+            {
+                "title": f"Did you know? — {page_title}" if page_title else "Did you know?",
+                "link": link,
+                "source": "Wikipedia DYK",
+                "category": "dyk",
+                "summary": text[:1].upper() + text[1:] if text else text,
+                "published": date_iso,
+                "image": None,
+            }
+        )
+
+    # Today's Featured Article
+    tfa = data.get("tfa")
+    if isinstance(tfa, dict):
+        link = tfa.get("content_urls", {}).get("desktop", {}).get("page", "")
+        title = tfa.get("titles", {}).get("normalized") or tfa.get("title", "").replace("_", " ")
+        extract = clean_text(tfa.get("extract", ""), max_len=240)
+        image = None
+        thumb = tfa.get("thumbnail", {})
+        if isinstance(thumb, dict) and thumb.get("source"):
+            image = thumb["source"]
+        if link and title:
+            items.append(
+                {
+                    "title": title,
+                    "link": link,
+                    "source": "Wikipedia Featured",
+                    "category": "tfa",
+                    "summary": extract,
+                    "published": date_iso,
+                    "image": image,
+                }
+            )
+
+    # Picture of the Day
+    potd = data.get("image")
+    if isinstance(potd, dict):
+        desc = clean_text((potd.get("description") or {}).get("text", ""), max_len=240)
+        file_page = potd.get("file_page", "")
+        title = (potd.get("title") or "Picture of the Day").replace("File:", "").replace("_", " ")
+        if title.lower().endswith((".jpg", ".jpeg", ".png", ".webp", ".svg")):
+            title = title.rsplit(".", 1)[0]
+        image = (potd.get("thumbnail") or {}).get("source") or (potd.get("image") or {}).get("source")
+        if file_page and image:
+            items.append(
+                {
+                    "title": title,
+                    "link": file_page,
+                    "source": "Wikimedia Commons",
+                    "category": "potd",
+                    "summary": desc,
+                    "published": date_iso,
+                    "image": image,
+                }
+            )
+
+    # Most Read (top 8)
+    mostread = (data.get("mostread") or {}).get("articles") or []
+    for art in mostread[:8]:
+        title = art.get("titles", {}).get("normalized") or art.get("title", "").replace("_", " ")
+        if not title or title.lower() in ("main page", "special:search"):
+            continue
+        link = art.get("content_urls", {}).get("desktop", {}).get("page", "")
+        if not link:
+            continue
+        views = art.get("views")
+        desc = clean_text(art.get("description") or art.get("extract") or "", max_len=200)
+        summary = f"{views:,} views today — {desc}" if views and desc else (f"{views:,} views today" if views else desc)
+        image = (art.get("thumbnail") or {}).get("source")
+        items.append(
+            {
+                "title": title,
+                "link": link,
+                "source": "Wikipedia Most Read",
+                "category": "mostread",
+                "summary": summary,
+                "published": date_iso,
+                "image": image,
+            }
+        )
+
+    return items
+
+
 def main() -> int:
     DATA_DIR.mkdir(parents=True, exist_ok=True)
 
@@ -651,6 +767,40 @@ def main() -> int:
             }
         )
         print(f"[FAIL] Wikipedia On This Day: {exc}", file=sys.stderr)
+
+    # Wikipedia Featured Content (DYK, TFA, POTD, Most Read)
+    try:
+        feat_items = fetch_wikipedia_featured()
+        added = 0
+        for item in feat_items:
+            norm_link = item["link"].split("?", 1)[0].rstrip("/").lower()
+            if norm_link in seen_links:
+                continue
+            seen_links.add(norm_link)
+            all_items.append(item)
+            added += 1
+        sources_status.append(
+            {
+                "source": "Wikipedia Featured & Trivia",
+                "category": "dyk",
+                "url": "https://en.wikipedia.org/api/rest_v1/feed/featured/",
+                "ok": True,
+                "count": added,
+            }
+        )
+        print(f"[OK]   Wikipedia Featured & Trivia: {added} items")
+    except Exception as exc:
+        sources_status.append(
+            {
+                "source": "Wikipedia Featured & Trivia",
+                "category": "dyk",
+                "url": "https://en.wikipedia.org/api/rest_v1/feed/featured/",
+                "ok": False,
+                "error": str(exc),
+                "count": 0,
+            }
+        )
+        print(f"[FAIL] Wikipedia Featured & Trivia: {exc}", file=sys.stderr)
 
     # Sort newest first; undated items at the end
     all_items.sort(key=lambda x: x.get("published") or "", reverse=True)
