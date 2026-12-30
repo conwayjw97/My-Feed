@@ -9,6 +9,7 @@
     philosophy: "Philosophy",
     sociology: "Sociology",
     cs: "Computer Science",
+    ai: "AI",
     classics: "Classics",
     edinburgh: "Edinburgh",
     glasgow: "Glasgow",
@@ -21,8 +22,15 @@
   };
 
   const CATEGORY_GROUPS = {
+    cs: ["cs", "ai"],
     uk: ["uk", "england", "scotland", "edinburgh", "glasgow"],
     italy: ["italy", "south-marche"],
+  };
+
+  const GROUP_LABELS = {
+    cs: "Computer Science",
+    uk: "UK",
+    italy: "Italy",
   };
 
   const state = {
@@ -295,7 +303,7 @@
       const label = dd.querySelector(".dropdown-label");
       const isActive = cats.includes(state.category);
       trigger.classList.toggle("active", isActive);
-      const baseLabel = group === "uk" ? "UK" : "Italy";
+      const baseLabel = GROUP_LABELS[group] || group;
       if (isActive && state.category !== group) {
         label.textContent = `${baseLabel} › ${CATEGORY_LABELS[state.category] || state.category}`;
       } else {

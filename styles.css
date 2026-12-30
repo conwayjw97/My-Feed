@@ -20,6 +20,8 @@
   --accent-sociology-bg: #e4edf3;
   --accent-cs: #1d4375;
   --accent-cs-bg: #e3ebf5;
+  --accent-ai: #3d3580;
+  --accent-ai-bg: #eae8f7;
   --accent-classics: #7a3e48;
   --accent-classics-bg: #f4e6e9;
   --accent-edinburgh: #2d4c73;
@@ -65,6 +67,8 @@
   --accent-sociology-bg: #1c2831;
   --accent-cs: #89b4f0;
   --accent-cs-bg: #1b2636;
+  --accent-ai: #b2a8f5;
+  --accent-ai-bg: #23203b;
   --accent-classics: #dea0aa;
   --accent-classics-bg: #2f2023;
   --accent-edinburgh: #8cb5e6;
@@ -527,6 +531,11 @@ body {
 .badge.cs {
   color: var(--accent-cs);
   background: var(--accent-cs-bg);
+}
+
+.badge.ai {
+  color: var(--accent-ai);
+  background: var(--accent-ai-bg);
 }
 
 .badge.classics {

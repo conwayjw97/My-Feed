@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="light dark">
   <title>My Feed</title>
-  <link rel="stylesheet" href="styles.css?v=8">
+  <link rel="stylesheet" href="styles.css?v=9">
 </head>
 <body>
   <div class="page">
@@ -31,6 +31,25 @@
           <button class="tab" type="button" role="tab" aria-selected="false" data-category="finance">
             Finance <span class="count" id="count-finance">0</span>
           </button>
+
+          <div class="tab-dropdown" data-group="cs">
+            <button class="tab dropdown-trigger" type="button" aria-haspopup="true" aria-expanded="false">
+              <span class="dropdown-label">Computer Science</span>
+              <span class="count" id="count-group-cs">0</span>
+              <span class="caret" aria-hidden="true">▾</span>
+            </button>
+            <div class="dropdown-menu" role="menu">
+              <button class="dropdown-item" type="button" role="menuitem" data-category="cs">
+                <span>Computer Science</span>
+                <span class="count" id="count-cs">0</span>
+              </button>
+              <button class="dropdown-item indent-1" type="button" role="menuitem" data-category="ai">
+                <span>AI</span>
+                <span class="count" id="count-ai">0</span>
+              </button>
+            </div>
+          </div>
+
           <button class="tab" type="button" role="tab" aria-selected="false" data-category="art">
             Art <span class="count" id="count-art">0</span>
           </button>
@@ -45,9 +64,6 @@
           </button>
           <button class="tab" type="button" role="tab" aria-selected="false" data-category="sociology">
             Sociology <span class="count" id="count-sociology">0</span>
-          </button>
-          <button class="tab" type="button" role="tab" aria-selected="false" data-category="cs">
-            Computer Science <span class="count" id="count-cs">0</span>
           </button>
           <button class="tab" type="button" role="tab" aria-selected="false" data-category="classics">
             Classics <span class="count" id="count-classics">0</span>
@@ -129,7 +145,7 @@
   </div>
 
   <!-- Local fallback data so index.html works directly via file:// without a server -->
-  <script src="data/feeds.js?v=8"></script>
-  <script src="app.js?v=8"></script>
+  <script src="data/feeds.js?v=9"></script>
+  <script src="app.js?v=9"></script>
 </body>
 </html>

@@ -147,6 +147,62 @@ FEEDS: list[dict[str, str]] = [
         "category": "cs",
         "url": "https://www.sciencedaily.com/rss/computers_math/computer_science.xml",
     },
+    {
+        "source": "Hacker News",
+        "category": "cs",
+        "url": "https://hnrss.org/frontpage?points=100",
+    },
+    {
+        "source": "IEEE Spectrum",
+        "category": "cs",
+        "url": "https://spectrum.ieee.org/feeds/feed.rss",
+    },
+    # AI
+    {
+        "source": "MIT News AI",
+        "category": "ai",
+        "url": "https://news.mit.edu/rss/topic/artificial-intelligence2",
+    },
+    {
+        "source": "Ars Technica AI",
+        "category": "ai",
+        "url": "https://arstechnica.com/ai/feed/",
+    },
+    {
+        "source": "The Verge AI",
+        "category": "ai",
+        "url": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+    },
+    {
+        "source": "TechCrunch AI",
+        "category": "ai",
+        "url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+    },
+    {
+        "source": "Google Research",
+        "category": "ai",
+        "url": "https://research.google/blog/rss/",
+    },
+    {
+        "source": "OpenAI News",
+        "category": "ai",
+        "url": "https://openai.com/news/rss.xml",
+    },
+    {
+        "source": "Hugging Face",
+        "category": "ai",
+        "url": "https://huggingface.co/blog/feed.xml",
+    },
+    {
+        "source": "Simon Willison",
+        "category": "ai",
+        "url": "https://simonwillison.net/atom/everything/",
+    },
+    {
+        "source": "MarkTechPost",
+        "category": "ai",
+        "url": "https://www.marktechpost.com/feed/",
+    },
     # Classics
     {
         "source": "Classical Wisdom",
