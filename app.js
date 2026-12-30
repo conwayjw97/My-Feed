@@ -43,8 +43,6 @@
     countAll: document.getElementById("count-all"),
     searchInput: document.getElementById("search-input"),
     sourceFilters: document.getElementById("source-filters"),
-    featuredSection: document.getElementById("featured-section"),
-    featuredGrid: document.getElementById("featured-grid"),
     articlesGrid: document.getElementById("articles-grid"),
     emptyState: document.getElementById("empty-state"),
     resetFilters: document.getElementById("reset-filters"),
@@ -268,40 +266,14 @@
       return true;
     });
 
-    // Featured strip only when viewing unfiltered "All"
-    const showFeatured = state.category === "all" && state.source === "all" && !q;
-    const featuredItems = [];
-    if (showFeatured) {
-      const topFinance = filtered.find((i) => i.category === "finance" && i.image) || filtered.find((i) => i.category === "finance");
-      const topArt = filtered.find((i) => i.category === "art" && i.image) || filtered.find((i) => i.category === "art");
-      if (topFinance) featuredItems.push(topFinance);
-      if (topArt) featuredItems.push(topArt);
-    }
-
-    const featuredLinks = new Set(featuredItems.map((i) => i.link));
-    const gridItems = showFeatured
-      ? filtered.filter((i) => !featuredLinks.has(i.link))
-      : filtered;
-
-    els.featuredGrid.innerHTML = "";
-    if (featuredItems.length > 0) {
-      els.featuredSection.hidden = false;
-      featuredItems.forEach((item) => {
-        els.featuredGrid.appendChild(createCard(item, { featured: true }));
-      });
-    } else {
-      els.featuredSection.hidden = true;
-    }
-
     renderSourceFilters(items);
 
     els.articlesGrid.innerHTML = "";
-    gridItems.forEach((item) => {
+    filtered.forEach((item) => {
       els.articlesGrid.appendChild(createCard(item));
     });
 
-    const totalShown = featuredItems.length + gridItems.length;
-    els.emptyState.hidden = totalShown > 0;
+    els.emptyState.hidden = filtered.length > 0;
   }
 
   function updateActiveNav() {
