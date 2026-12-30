@@ -18,6 +18,10 @@
     uk: "UK",
     italy: "Italy",
     "south-marche": "South Marche",
+    "events-edinburgh": "Edinburgh Events",
+    "events-glasgow": "Glasgow Events",
+    "events-manchester": "Manchester Events",
+    "events-london": "London Events",
     "on-this-day": "On This Day",
   };
 
@@ -25,12 +29,14 @@
     cs: ["cs", "ai"],
     uk: ["uk", "england", "scotland", "edinburgh", "glasgow"],
     italy: ["italy", "south-marche"],
+    events: ["events-edinburgh", "events-glasgow", "events-manchester", "events-london"],
   };
 
   const GROUP_LABELS = {
     cs: "Computer Science",
     uk: "UK",
     italy: "Italy",
+    events: "Events",
   };
 
   const state = {

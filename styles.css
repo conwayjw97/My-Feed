@@ -40,6 +40,8 @@
   --accent-south-marche-bg: #f5ebe2;
   --accent-on-this-day: #5e4c2a;
   --accent-on-this-day-bg: #f2ecdf;
+  --accent-events: #7d3658;
+  --accent-events-bg: #f5e6ee;
   --shadow: 0 2px 10px rgba(28, 26, 23, 0.04);
   --font-serif: "Georgia", "Times New Roman", "Cambria", serif;
   --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
@@ -87,6 +89,8 @@
   --accent-south-marche-bg: #30241b;
   --accent-on-this-day: #d9be86;
   --accent-on-this-day-bg: #2c2619;
+  --accent-events: #e69ec1;
+  --accent-events-bg: #331f29;
   --shadow: 0 2px 12px rgba(0, 0, 0, 0.25);
 }
 
@@ -581,6 +585,14 @@ body {
 .badge.on-this-day {
   color: var(--accent-on-this-day);
   background: var(--accent-on-this-day-bg);
+}
+
+.badge.events-edinburgh,
+.badge.events-glasgow,
+.badge.events-manchester,
+.badge.events-london {
+  color: var(--accent-events);
+  background: var(--accent-events-bg);
 }
 
 .card-time {

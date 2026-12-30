@@ -296,6 +296,60 @@ FEEDS: list[dict[str, str]] = [
         "category": "south-marche",
         "url": "https://www.ansa.it/marche/notizie/marche_rss.xml",
     },
+    # Events — Edinburgh
+    {
+        "source": "Edinburgh Live What's On",
+        "category": "events-edinburgh",
+        "url": "https://www.edinburghlive.co.uk/best-in-edinburgh/?service=rss",
+    },
+    {
+        "source": "The Edinburgh Reporter",
+        "category": "events-edinburgh",
+        "url": "https://theedinburghreporter.co.uk/feed/",
+    },
+    # Events — Glasgow
+    {
+        "source": "Secret Glasgow",
+        "category": "events-glasgow",
+        "url": "https://secretglasgow.com/feed/",
+    },
+    {
+        "source": "Glasgow Live What's On",
+        "category": "events-glasgow",
+        "url": "https://www.glasgowlive.co.uk/whats-on/?service=rss",
+    },
+    # Events — Manchester
+    {
+        "source": "Manchester Wire",
+        "category": "events-manchester",
+        "url": "https://manchesterwire.co.uk/feed/",
+    },
+    {
+        "source": "Secret Manchester",
+        "category": "events-manchester",
+        "url": "https://secretmanchester.com/feed/",
+    },
+    {
+        "source": "MEN What's On",
+        "category": "events-manchester",
+        "url": "https://www.manchestereveningnews.co.uk/whats-on/?service=rss",
+    },
+    # Events — London
+    {
+        "source": "IanVisits",
+        "category": "events-london",
+        "url": "https://www.ianvisits.co.uk/articles/feed/",
+    },
+    {
+        "source": "Londonist",
+        "category": "events-london",
+        "url": "https://londonist.com/feed",
+    },
+    {
+        "source": "Secret London",
+        "category": "events-london",
+        "url": "https://secretldn.com/feed/",
+    },
 ]
 
 TAG_RE = re.compile(r"<[^>]+>")

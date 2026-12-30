@@ -1,6 +1,6 @@
 window.DAILY_DIGEST_DATA = {
-  "updatedAt": "2026-12-30T11:56:39.936342+00:00",
-  "totalItems": 295,
+  "updatedAt": "2026-12-30T11:57:47.506260+00:00",
+  "totalItems": 352,
   "sources": [
     {
       "source": "BBC Business",
@@ -346,6 +346,76 @@ window.DAILY_DIGEST_DATA = {
       "count": 6
     },
     {
+      "source": "Edinburgh Live What's On",
+      "category": "events-edinburgh",
+      "url": "https://www.edinburghlive.co.uk/best-in-edinburgh/?service=rss",
+      "ok": true,
+      "count": 3
+    },
+    {
+      "source": "The Edinburgh Reporter",
+      "category": "events-edinburgh",
+      "url": "https://theedinburghreporter.co.uk/feed/",
+      "ok": true,
+      "count": 6
+    },
+    {
+      "source": "Secret Glasgow",
+      "category": "events-glasgow",
+      "url": "https://secretglasgow.com/feed/",
+      "ok": true,
+      "count": 6
+    },
+    {
+      "source": "Glasgow Live What's On",
+      "category": "events-glasgow",
+      "url": "https://www.glasgowlive.co.uk/whats-on/?service=rss",
+      "ok": true,
+      "count": 6
+    },
+    {
+      "source": "Manchester Wire",
+      "category": "events-manchester",
+      "url": "https://manchesterwire.co.uk/feed/",
+      "ok": true,
+      "count": 6
+    },
+    {
+      "source": "Secret Manchester",
+      "category": "events-manchester",
+      "url": "https://secretmanchester.com/feed/",
+      "ok": true,
+      "count": 6
+    },
+    {
+      "source": "MEN What's On",
+      "category": "events-manchester",
+      "url": "https://www.manchestereveningnews.co.uk/whats-on/?service=rss",
+      "ok": true,
+      "count": 6
+    },
+    {
+      "source": "IanVisits",
+      "category": "events-london",
+      "url": "https://www.ianvisits.co.uk/articles/feed/",
+      "ok": true,
+      "count": 6
+    },
+    {
+      "source": "Londonist",
+      "category": "events-london",
+      "url": "https://londonist.com/feed",
+      "ok": true,
+      "count": 6
+    },
+    {
+      "source": "Secret London",
+      "category": "events-london",
+      "url": "https://secretldn.com/feed/",
+      "ok": true,
+      "count": 6
+    },
+    {
       "source": "Wikipedia On This Day",
       "category": "on-this-day",
       "url": "https://en.wikipedia.org/api/rest_v1/feed/onthisday/selected/",
@@ -354,6 +424,15 @@ window.DAILY_DIGEST_DATA = {
     }
   ],
   "items": [
+    {
+      "title": "Lascia Firenze a 24 anni e apre una norcineria a Castelluccio di Norcia",
+      "link": "https://www.ansa.it/umbria/notizie/2026/12/30/lascia-firenze-a-24-anni-e-apre-norcineria-a-castelluccio-di-norcia_cdd9b3bb-bb1b-4b3c-87da-41da9570895f.html",
+      "source": "ANSA Italy",
+      "category": "italy",
+      "summary": "'Qui ci sono le mie radici, il sogno è far rinascere la comunità'",
+      "published": "2026-12-30T11:54:19+00:00",
+      "image": null
+    },
     {
       "title": "Vikings lead thousands in torchlight procession through Edinburgh",
       "link": "https://www.bbc.co.uk/news/articles/c60rrzk1dlkno?at_medium=RSS&at_campaign=rss",
@@ -380,6 +459,15 @@ window.DAILY_DIGEST_DATA = {
       "summary": "Valentina Barchiesi: \"Oltre 26 milioni per sicurezza patrimonio pubblico e del territorio\"",
       "published": "2026-12-30T11:37:07+00:00",
       "image": null
+    },
+    {
+      "title": "The Cheshire canal walk ending in a cosy pub named UK’s best for a New Year’s Day walk",
+      "link": "https://www.manchestereveningnews.co.uk/whats-on/whats-on-news/cheshire-canal-walk-ending-cosy-35117475",
+      "source": "MEN What's On",
+      "category": "events-manchester",
+      "summary": "Wrap up warm and head out on this scenic countryside walk",
+      "published": "2026-12-30T11:37:01+00:00",
+      "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35117701.ece/ALTERNATES/s615/0_Winter-weather-Dec-16th-2022.jpg"
     },
     {
       "title": "Luxury group Kering’s shares fall after CEO says top customers are milked like cows – business live",
@@ -427,6 +515,15 @@ window.DAILY_DIGEST_DATA = {
       "image": "https://i2-prod.glasgowlive.co.uk/news/glasgow-news/article35117751.ece/ALTERNATES/s615/0_Walk-like-a-penguin-BRJPG.jpg"
     },
     {
+      "title": "Hibs announce the departure of Sporting Director Malky Mackay",
+      "link": "https://theedinburghreporter.co.uk/2026/12/hibs-announce-the-departure-of-sporting-director-malky-mackay/",
+      "source": "The Edinburgh Reporter",
+      "category": "events-edinburgh",
+      "summary": "Malky Mackay Hibs Sporting Director \" data-large-file=\"https://i0.wp.com/theedinburghreporter.co.uk/wp-content/uploads/2024/07/Untitled-design-43.png?fit=696%2C464&ssl=1\" /> Hibs Sporting Director Malky Mackay has left the Club. The…",
+      "published": "2026-12-30T11:07:59+00:00",
+      "image": "https://i0.wp.com/theedinburghreporter.co.uk/wp-content/uploads/2024/07/Untitled-design-43.png?fit=300%2C200&amp;ssl=1"
+    },
+    {
       "title": "Partoanalgesia: all’Ast di Fermo nel 2026 una crescita del 28% sul 2025",
       "link": "https://www.cronachefermane.it/2026/12/30/partoanalgesia-allast-di-fermo-nel-2026-una-crescita-del-28-sul-2025/807709/",
       "source": "Cronache Fermane",
@@ -470,6 +567,15 @@ window.DAILY_DIGEST_DATA = {
       "summary": "Following the trail of a mysterious empty pedestal, daring to be wrong about a controversial art historical couple, and other stories of intrepidness.",
       "published": "2026-12-30T11:00:00+00:00",
       "image": "https://storage.ghost.io/c/51/f8/51f871d8-b6be-4a73-b958-0ca4fff0110a/content/images/2026/12/IMG_2948.jpg"
+    },
+    {
+      "title": "The baby names which remain in fashion",
+      "link": "https://theedinburghreporter.co.uk/2026/12/the-baby-names-which-remain-in-fashion/",
+      "source": "The Edinburgh Reporter",
+      "category": "events-edinburgh",
+      "summary": "Looking west towards St Mary’s Episcopal Cathedral with West Register House Edinburgh glinting in the sunshine. West Register House is a building of the National Records of Scotland, located on Charlotte Square in Edinburgh, Scotland…",
+      "published": "2026-12-30T11:00:00+00:00",
+      "image": "https://i0.wp.com/theedinburghreporter.co.uk/wp-content/uploads/2025/05/SCT_WESTREGISTER04.jpg?fit=300%2C213&amp;ssl=1"
     },
     {
       "title": "Documenta, Skulptur Projekte Münster and Site Santa Fe: our pick of the biennials, triennials and festivals of 2027",
@@ -533,6 +639,15 @@ window.DAILY_DIGEST_DATA = {
       "summary": "Islanders have faced shortages of milk, bread and fresh produce after bad weather and ferry cancellations left shop shelves bare for more than a week.",
       "published": "2026-12-30T10:47:17+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b9c2/live/7dd14e30-043a-11f2-867a-3f6d23f2a099.jpg"
+    },
+    {
+      "title": "Police investigating after two members of staff 'assaulted by punter' craft craft ale bar",
+      "link": "https://www.manchestereveningnews.co.uk/news/uk-news/police-investigating-after-two-members-35117287",
+      "source": "MEN What's On",
+      "category": "events-manchester",
+      "summary": "The Lancashire pub said it was one of the worst incidents they had encountered in their nine years of operation",
+      "published": "2026-12-30T10:47:04+00:00",
+      "image": "https://i2-prod.manchestereveningnews.co.uk/news/uk-news/article35117286.ece/ALTERNATES/s615/0_Casked.jpg"
     },
     {
       "title": "Alibaba Qwen Releases Qwen-Image-3.5 for 100+ Round Image Editing",
@@ -616,6 +731,15 @@ window.DAILY_DIGEST_DATA = {
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/33ff/live/f691f330-0433-11f2-b462-6bbda1ac84cb.jpg"
     },
     {
+      "title": "HippFest 2027 to include international film tour",
+      "link": "https://theedinburghreporter.co.uk/2026/12/hippfest-2027-to-include-international-film-tour/",
+      "source": "The Edinburgh Reporter",
+      "category": "events-edinburgh",
+      "summary": "HippFest, Scotland’s only silent film festival set to live accompaniment, will launch an international tour alongside next year’s proceedings. The Festival, named after the Hippodrome Cinema in Bo’ness (recently awarded Cinema of the Year…",
+      "published": "2026-12-30T10:27:38+00:00",
+      "image": "https://i0.wp.com/theedinburghreporter.co.uk/wp-content/uploads/2026/12/Z2cTjKXe820jRES0.png?fit=300%2C200&amp;ssl=1"
+    },
+    {
       "title": "Edinburgh wheelchair users 'excluded' from free bus and tram travel on Hogmanay",
       "link": "https://www.edinburghlive.co.uk/news/edinburgh-news/edinburgh-wheelchair-users-excluded-free-35117387",
       "source": "Edinburgh Live",
@@ -688,6 +812,15 @@ window.DAILY_DIGEST_DATA = {
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9b31/live/a93a5c50-02bf-11f2-8f7a-674c63c71558.jpg"
     },
     {
+      "title": "Poison-resistant rats are surging in London – here’s what you can do to keep them out of your house",
+      "link": "https://secretldn.com/poison-resistant-rats-surging-london/",
+      "source": "Secret London",
+      "category": "events-london",
+      "summary": "How to prevent rats from entering your home Read more: Bed bug callouts have surged in London – and these are the postcodes most affected by infestations The post Poison-resistant rats are surging in London – here’s what you can do to keep…",
+      "published": "2026-12-30T10:04:23+00:00",
+      "image": null
+    },
+    {
       "title": "Man in his 30s stabbed to death in south London",
       "link": "https://www.bbc.co.uk/news/articles/cv1jjp6lwnp7o?at_medium=RSS&at_campaign=rss",
       "source": "BBC UK",
@@ -749,6 +882,15 @@ window.DAILY_DIGEST_DATA = {
       "summary": "\"Everyone is struggling and everything has become expensive\"",
       "published": "2026-12-30T09:48:20+00:00",
       "image": "https://i2-prod.edinburghlive.co.uk/incoming/article35069552.ece/ALTERNATES/s615/1_d8f35114-5b03-4c99-8a06-9fd78e203abbjfif.jpg"
+    },
+    {
+      "title": "In 1835, Madame Tussauds opened its doors for the first time on Baker Street; now, the original site is home to cafes, bakeries, and a street food market",
+      "link": "https://secretldn.com/madame-tussauds-original-location-baker-street/",
+      "source": "Secret London",
+      "category": "events-london",
+      "summary": "Madame Tussauds is inarguably one of the biggest (and perhaps most curious) attractions in London, with its display of celebrity and historical wax figures. It’s also visually unmistakable heading down Marylebone Road, with its…",
+      "published": "2026-12-30T09:42:06+00:00",
+      "image": null
     },
     {
       "title": "Edinburgh revellers gather for 'river of fire' as Hogmanay celebrations kick off",
@@ -814,6 +956,15 @@ window.DAILY_DIGEST_DATA = {
       "image": "https://i.guim.co.uk/img/media/cc0d9d2950b9ec0e034b12720597a3e5e2416d07/375_0_3126_2501/master/3126.jpg?width=700&quality=85&auto=format&fit=max&s=facce771e01e63a261f4f8e1c1bf5110"
     },
     {
+      "title": "The seven best films of 2026",
+      "link": "https://theedinburghreporter.co.uk/2026/12/the-seven-best-films-of-2026/",
+      "source": "The Edinburgh Reporter",
+      "category": "events-edinburgh",
+      "summary": "The Odyssey, courtesy of Universal Pictures. \" data-large-file=\"https://i0.wp.com/theedinburghreporter.co.uk/wp-content/uploads/2026/07/IMG_6022-e1797589903169.jpeg?fit=696%2C312&ssl=1\" /> According to our film critic, Lucas V McQueen, the…",
+      "published": "2026-12-30T09:00:00+00:00",
+      "image": "https://i0.wp.com/theedinburghreporter.co.uk/wp-content/uploads/2026/07/IMG_6022-e1797589903169.jpeg?fit=300%2C135&amp;ssl=1"
+    },
+    {
       "title": "Il Comando Provinciale Carabinieri di Fermo celebra il congedo del Capitano Pasquale di Muzio",
       "link": "https://www.cronachefermane.it/2026/12/30/il-comando-provinciale-carabinieri-di-fermo-celebra-il-congedo-del-tenente-colonnello-maurizio-laurito/807682/",
       "source": "Cronache Fermane",
@@ -839,6 +990,15 @@ window.DAILY_DIGEST_DATA = {
       "summary": "Average price of home was £270,693 in December, a drop of 0.4% from month earlier, Nationwide says Business live – latest updates House price growth flatlined in 2026, in the weakest performance for the UK housing market since January…",
       "published": "2026-12-30T08:50:31+00:00",
       "image": "https://i.guim.co.uk/img/media/9e07c6077ba013c9c40edb46a8015ce268d0d3e3/1850_13_5049_4042/master/5049.jpg?width=700&quality=85&auto=format&fit=max&s=0b5eea064d82fc0fe4cb012d153d4372"
+    },
+    {
+      "title": "Great British Railway’s £800 million ticketing website WONT cost £800 million",
+      "link": "https://www.ianvisits.co.uk/articles/one-railway-one-website-gbr-sets-out-plans-for-national-ticketing-service-95308/",
+      "source": "IanVisits",
+      "category": "events-london",
+      "summary": "Britain’s 14 publicly owned train operators will eventually have their ticketing websites and smartphone apps replaced by a single national platform. Read more ›",
+      "published": "2026-12-30T08:45:19+00:00",
+      "image": null
     },
     {
       "title": "Fuochi d’artificio senza autorizzazioni, sequestrati 350 chili di materiale esplodente in un negozio",
@@ -913,6 +1073,24 @@ window.DAILY_DIGEST_DATA = {
       "image": "https://www.amazon.com/Asian-Waters-8211-How-Sea/dp/0691146829"
     },
     {
+      "title": "Where to watch New Year’s Eve fireworks in Greater Manchester: from a free countdown in St Peter’s Square & DJs in Castlefield to a midnight party in Bolton",
+      "link": "https://secretmanchester.com/new-years-eve-2026-greater-manchester-fireworks/",
+      "source": "Secret Manchester",
+      "category": "events-manchester",
+      "summary": "The post Where to watch New Year’s Eve fireworks in Greater Manchester: from a free countdown in St Peter’s Square & DJs in Castlefield to a midnight party in Bolton appeared first on Secret Manchester .",
+      "published": "2026-12-30T08:00:00+00:00",
+      "image": null
+    },
+    {
+      "title": "12 Predictions For London In 2027",
+      "link": "https://londonist.com/london/best-of-london/12-predictions-for-london-in-2027",
+      "source": "Londonist",
+      "category": "events-london",
+      "summary": "Our silliest predictions for the year ahead...",
+      "published": "2026-12-30T08:00:00+00:00",
+      "image": "https://assets.londonist.com/uploads/2026/11/thm515m_london_transport_dms1515_supercar_leyland_fleetline_dms_with_metro-cammell-weymann_bodywork.jpg"
+    },
+    {
       "title": "Asian bank cyberattacks led to $20 million in unauthorized transfers. Customers could face longer waits",
       "link": "https://www.cnbc.com/2026/12/30/asia-bank-cyberattacks-transfer-delays.html",
       "source": "CNBC",
@@ -940,6 +1118,15 @@ window.DAILY_DIGEST_DATA = {
       "image": null
     },
     {
+      "title": "Bakerloo line extension gains political backing but new trains deadline looms",
+      "link": "https://www.ianvisits.co.uk/articles/bakerloo-line-extension-gains-political-backing-but-new-trains-deadline-looms-95242/",
+      "source": "IanVisits",
+      "category": "events-london",
+      "summary": "Support for extending the Bakerloo line to Lewisham and beyond is growing, but TfL faces a March 2027 deadline to make a decision on replacing its ageing trains. Read more ›",
+      "published": "2026-12-30T07:00:59+00:00",
+      "image": null
+    },
+    {
       "title": "10 Unmissable Museum Shows Coming to Europe in 2027",
       "link": "https://news.artnet.com/art-world/museum-shows-to-see-europe-2027-2834074",
       "source": "Artnet News",
@@ -956,6 +1143,33 @@ window.DAILY_DIGEST_DATA = {
       "summary": "Thousands of households using old lines at risk of losing phone connection when service ends on 31 January Thousands of landline customers are expected to be moved on to emergency alternatives to keep their phones working after failing to…",
       "published": "2026-12-30T07:00:14+00:00",
       "image": "https://i.guim.co.uk/img/media/d3555c264355ddd0a1b7078b86e2203239bc0d1f/480_0_4800_3840/master/4800.jpg?width=700&quality=85&auto=format&fit=max&s=c93dcdd84e508e0da61bf369c1eaeddf"
+    },
+    {
+      "title": "Our books of 2026",
+      "link": "https://theedinburghreporter.co.uk/2026/12/our-books-of-2026/",
+      "source": "The Edinburgh Reporter",
+      "category": "events-edinburgh",
+      "summary": "Photo by Sam Lion on Pexels.com \" data-large-file=\"https://i0.wp.com/theedinburghreporter.co.uk/wp-content/uploads/2026/12/pexels-sam-lion-6001451.jpg?fit=696%2C464&ssl=1\" /> The last twelve months have been the National Year of Reading in…",
+      "published": "2026-12-30T07:00:00+00:00",
+      "image": "https://i0.wp.com/theedinburghreporter.co.uk/wp-content/uploads/2026/12/pexels-sam-lion-6001451.jpg?fit=300%2C200&amp;ssl=1"
+    },
+    {
+      "title": "‘Asbestos’, ‘arsenic’ and ‘unexploded’ German bomb risks as Trafford primary school demolition greenlit",
+      "link": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/asbestos-arsenic-unexploded-german-bomb-35115404",
+      "source": "MEN What's On",
+      "category": "events-manchester",
+      "summary": "The primary school is set to be torn down and rebuilt as part of the Government's School Rebuilding Programme but on-site risks may complicate matters",
+      "published": "2026-12-30T06:59:11+00:00",
+      "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article34019007.ece/ALTERNATES/s615/0_BartonCLough_Exterior_v1-copy-1024x576.jpg"
+    },
+    {
+      "title": "MEN Quiz of the Year 2026: How well do you remember the last 12 months?",
+      "link": "https://www.manchestereveningnews.co.uk/news/uk-news/men-quiz-the-year-2026-35052582",
+      "source": "MEN What's On",
+      "category": "events-manchester",
+      "summary": "It was a year where Andy Burnham became president, Olivia Dean dominated the charts and Wayne Rooney won the hearts of the nation",
+      "published": "2026-12-30T06:55:27+00:00",
+      "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35034340.ece/ALTERNATES/s615/0_JS426429106.jpg"
     },
     {
       "title": "The boldest bitcoin predictions for 2027 are in — from $25,000 to $150,000",
@@ -992,6 +1206,24 @@ window.DAILY_DIGEST_DATA = {
       "summary": "Oracle could buy the chips and lease them to OpenAI, The Information reported. The custom processors could reduce OpenAI’s reliance on Nvidia for inference.",
       "published": "2026-12-30T06:23:11+00:00",
       "image": null
+    },
+    {
+      "title": "Manchester New Year's Eve fireworks road closures and tram diversions - full list",
+      "link": "https://www.manchestereveningnews.co.uk/whats-on/whats-on-news/manchester-new-years-eve-fireworks-35084155",
+      "source": "MEN What's On",
+      "category": "events-manchester",
+      "summary": "Two big celebrations will be taking place in the city centre",
+      "published": "2026-12-30T06:08:09+00:00",
+      "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35084202.ece/ALTERNATES/s615/0_The-New-Years-Eve-Fireworks-2026-Peter-Street-Manchester.jpg"
+    },
+    {
+      "title": "Manchester's New Year's Eve fireworks 2026 - location, start time, capacity, and how to get there",
+      "link": "https://www.manchestereveningnews.co.uk/whats-on/whats-on-news/manchesters-new-years-eve-fireworks-35084305",
+      "source": "MEN What's On",
+      "category": "events-manchester",
+      "summary": "Manchester to welcome in 2027 with two city centre events this year including a free firework spectacular - all the details",
+      "published": "2026-12-30T06:07:44+00:00",
+      "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article33149947.ece/ALTERNATES/s615/4_New-Years-Eve-2025.jpg"
     },
     {
       "title": "Childhood neighbours from Fife reunite by 'sheer chance' as England shinty captains",
@@ -1327,6 +1559,15 @@ window.DAILY_DIGEST_DATA = {
       "image": "https://storage.ghost.io/c/51/f8/51f871d8-b6be-4a73-b958-0ca4fff0110a/content/images/2026/12/Fofanah-fairy-with-Oli-Papa-1.jpg"
     },
     {
+      "title": "Edinburgh’s Torchlight Procession 2026 – in photos",
+      "link": "https://theedinburghreporter.co.uk/2026/12/edinburghs-torchlight-procession-2026-in-photos/",
+      "source": "The Edinburgh Reporter",
+      "category": "events-edinburgh",
+      "summary": "Edinburgh’s Hogmanay Torchlight Procession. © 2026 Martin McAdam. \" data-large-file=\"https://i0.wp.com/theedinburghreporter.co.uk/wp-content/uploads/2026/12/Edinburghs-Hogmanay-Torchlight-Procession._20261229_DSC09886-1.jpg?fit=696%2C464&ss…",
+      "published": "2026-12-29T22:28:06+00:00",
+      "image": "https://i0.wp.com/theedinburghreporter.co.uk/wp-content/uploads/2026/12/Edinburghs-Hogmanay-Torchlight-Procession._20261229_DSC09886-1.jpg?fit=300%2C200&amp;ssl=1"
+    },
+    {
       "title": "Telegram Releases TinyASR, a 34 MB Speech Recognition Model",
       "link": "https://www.marktechpost.com/2026/12/29/telegram-tinyasr-apache-2-on-device-speech-recognition/",
       "source": "MarkTechPost",
@@ -1426,6 +1667,15 @@ window.DAILY_DIGEST_DATA = {
       "image": "https://i.guim.co.uk/img/media/c11456ea075b30f51805b1b3c57331c1926a4e02/493_0_4925_3940/master/4925.jpg?width=700&quality=85&auto=format&fit=max&s=571903d1cb450a383242e18274d37b92"
     },
     {
+      "title": "Hidden structural oddities along your London commute",
+      "link": "https://secretldn.com/hidden-structural-oddities-along-your-london-commute/",
+      "source": "Secret London",
+      "category": "events-london",
+      "summary": "The post Hidden structural oddities along your London commute appeared first on Secret London .",
+      "published": "2026-12-29T20:00:00+00:00",
+      "image": null
+    },
+    {
       "title": "Teen Mentors Open the Door to STEM Research",
       "link": "https://spectrum.ieee.org/teen-mentors-stem-research",
       "source": "IEEE Spectrum",
@@ -1480,15 +1730,6 @@ window.DAILY_DIGEST_DATA = {
       "image": null
     },
     {
-      "title": "Nasce Freenet 1.0, l'alternativa a internet gestita dagli utenti",
-      "link": "https://www.ansa.it/canale_tecnologia/notizie/software_app/2026/12/29/nasce-freenet-1.0-lalternativa-a-internet-gestita-dagli-utenti_2d8de038-a04d-4bca-b1e7-1191b6c5afb3.html",
-      "source": "ANSA Italy",
-      "category": "italy",
-      "summary": "La piattaforma creata da Ian Clarke funziona senza server e raccoglie oltre 180 servizi",
-      "published": "2026-12-29T17:41:52+00:00",
-      "image": null
-    },
-    {
       "title": "Treccani, l'Ulisse omerico tra i personaggi dell'anno, insieme a Nolan e Kimi Antonelli",
       "link": "https://www.ansa.it/sito/notizie/cultura/libri/altre_proposte/2026/12/29/treccani-lulisse-omerico-tra-i-personaggi-dellanno-insieme-a-nolan-e-kim-antonelli_8be22f72-1a90-43b2-afb8-519b533d0b49.html",
       "source": "ANSA Italy",
@@ -1523,6 +1764,24 @@ window.DAILY_DIGEST_DATA = {
       "summary": "The plans for Chris Rokos' estate are said to be required for staff who \"need to be available 24/7\".",
       "published": "2026-12-29T17:03:23+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0d4f/live/fbacac20-0393-11f2-961e-b970dd85c568.jpg"
+    },
+    {
+      "title": "The London Buzz – 29th Dec 2026",
+      "link": "https://www.ianvisits.co.uk/articles/the-london-buzz-29th-dec-2026-95301/",
+      "source": "IanVisits",
+      "category": "events-london",
+      "summary": "Today’s London news round-up: Read more ›",
+      "published": "2026-12-29T17:00:16+00:00",
+      "image": null
+    },
+    {
+      "title": "Manchester Airport trains on Thursday 31 December: TransPennine Express strike hits every route – how to use your ticket on trams, buses and Northern",
+      "link": "https://secretmanchester.com/transpennine-express-new-years-eve-manchester-airport-train-strikes/",
+      "source": "Secret Manchester",
+      "category": "events-manchester",
+      "summary": "Which tickets still work Northern trains: an early finish Trams and buses to the airport Read more: Not the Lake District or the Highlands: Less than an hour from Manchester, this 45-mile Peak District route is Britain’s most-searched…",
+      "published": "2026-12-29T17:00:00+00:00",
+      "image": null
     },
     {
       "title": "Happy Public Domain Day! Starting in 2027, You Will Be Free to Summon Boris Karloff's 'Frankenstein' and Béla Lugosi's 'Dracula' From the Grave",
@@ -1567,6 +1826,15 @@ window.DAILY_DIGEST_DATA = {
       "category": "ai",
       "summary": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
       "published": "2026-12-29T16:05:00+00:00",
+      "image": null
+    },
+    {
+      "title": "HS2 sets out its 2027 construction plans around Euston station",
+      "link": "https://www.ianvisits.co.uk/articles/hs2-sets-out-its-2027-construction-plans-around-euston-station-95000/",
+      "source": "IanVisits",
+      "category": "events-london",
+      "summary": "A road bridge near Euston station is set to close to vehicles for nearly six years as HS2 prepares for major tunnelling and excavation works. Read more ›",
+      "published": "2026-12-29T16:00:18+00:00",
       "image": null
     },
     {
@@ -1642,6 +1910,15 @@ window.DAILY_DIGEST_DATA = {
       "image": null
     },
     {
+      "title": "Angel tube station to be exit-only from this weekend until further notice",
+      "link": "https://www.ianvisits.co.uk/articles/angel-tube-station-to-be-exit-only-from-this-weekend-until-further-notice-95297/",
+      "source": "IanVisits",
+      "category": "events-london",
+      "summary": "You won't be able to catch a train from Angel tube station from this weekend onwards, as it will be an exit-only station at weekends until further notice. Read more ›",
+      "published": "2026-12-29T15:00:50+00:00",
+      "image": null
+    },
+    {
       "title": "Who Gets the Moon’s Radio Spectrum?",
       "link": "https://spectrum.ieee.org/moon-radio-spectrum",
       "source": "IEEE Spectrum",
@@ -1676,6 +1953,24 @@ window.DAILY_DIGEST_DATA = {
       "summary": "Sony may have been using personal data it automatically collects from PlayStation accounts to train its AI systems for the last few months despite informing users of the change only last week. According to a notification sent to…",
       "published": "2026-12-29T14:14:03+00:00",
       "image": null
+    },
+    {
+      "title": "Mummers, wassail and folklore: Bankside’s Twelfth Night with free riverside revels",
+      "link": "https://www.ianvisits.co.uk/articles/mummers-wassail-and-folklore-bankside-marks-twelfth-night-with-free-riverside-revels-2-95134/",
+      "source": "IanVisits",
+      "category": "events-london",
+      "summary": "Bankside’s annual Twelfth Night revels will return on Sunday 10th January, as the Lions Part troupe of actors perform a mummers play for free. Read more ›",
+      "published": "2026-12-29T14:00:31+00:00",
+      "image": null
+    },
+    {
+      "title": "Glasgow southside cafe with 'loyal following' goes up for sale",
+      "link": "https://www.glasgowlive.co.uk/whats-on/food-drink-news/glasgow-southside-cafe-loyal-following-35114145",
+      "source": "Glasgow Live What's On",
+      "category": "events-glasgow",
+      "summary": "Peachy, on Victoria Road, is described as one of the \"most popular\" spots on the street.",
+      "published": "2026-12-29T13:07:46+00:00",
+      "image": "https://i2-prod.glasgowlive.co.uk/news/glasgow-news/article35114409.ece/ALTERNATES/s615/0_a62ba669-9dbb-423a-bc9a-b52a00ece389.jpg"
     },
     {
       "title": "Sanjeev Gupta was once seen as steel’s saviour. Now his empire is collapsing",
@@ -1768,6 +2063,15 @@ window.DAILY_DIGEST_DATA = {
       "image": null
     },
     {
+      "title": "EasyJet's new flight from Edinburgh to magical alternative to Lapland from £40",
+      "link": "https://www.edinburghlive.co.uk/news/easyjets-new-flight-edinburgh-magical-35113050",
+      "source": "Edinburgh Live What's On",
+      "category": "events-edinburgh",
+      "summary": "EasyJet has launched flights from Edinburgh to Tromso, Norway, from £40.99 per person one way, offering a magical Christmas alternative to Lapland with the chance to see the Northern Lights and explore a winter wonderland",
+      "published": "2026-12-29T09:49:46+00:00",
+      "image": "https://i2-prod.getreading.co.uk/incoming/article35113071.ece/ALTERNATES/s615/0_A-view-of-the-dock-at-Tromso-Norwayjpeg.jpg"
+    },
+    {
       "title": "The must-see exhibitions of 2027: from Rembrandt to Caravaggio and Frida Kahlo",
       "link": "https://www.theartnewspaper.com/2026/12/29/the-must-see-exhibitions-of-2027-from-rembrandt-to-caravaggio-and-frida-kahlo",
       "source": "The Art Newspaper",
@@ -1793,6 +2097,24 @@ window.DAILY_DIGEST_DATA = {
       "summary": "Thousands rally outside US diplomatic missions in Rome, Milan and Florence, as Italy's foreign minister Tajani voices concern and the Vatican says Pope Leo is following events closely. Demonstrations took place in cities across Italy on…",
       "published": "2026-12-29T08:00:50+00:00",
       "image": "https://www.wantedinrome.com/i/preview/storage/uploads/2026/12/Italy_Cuba_protests.jpg"
+    },
+    {
+      "title": "Three ways to recycle your real Christmas tree in Manchester: Eight drop-offs until 28 January, a charity collection or your green bin on any January collection day",
+      "link": "https://secretmanchester.com/recycle-real-christmas-tree-drop-offs-collection-manchester/",
+      "source": "Secret Manchester",
+      "category": "events-manchester",
+      "summary": "Where to drop off your tree in Manchester Other ways to recycle your Christmas tree in Manchester: collections and green bins Read more: From a 1,700-light ‘Tim Burton’s Nightmare Before Christmas’ light trail to Chester Zoo’s mirrored…",
+      "published": "2026-12-29T07:55:00+00:00",
+      "image": null
+    },
+    {
+      "title": "45+ Cheerful Things To Do In London This Month: January 2027",
+      "link": "https://londonist.com/london/things-to-do/things-to-do-in-london-in-january",
+      "source": "Londonist",
+      "category": "events-london",
+      "summary": "Events to get you through the dark winter days.",
+      "published": "2026-12-29T07:40:00+00:00",
+      "image": "https://assets.londonist.com/uploads/2026/11/things-to-do-london-january-2027-matisse-lightroom.jpg"
     },
     {
       "title": "How Leonard Lauder Coined the Term ‘Lipstick Effect’",
@@ -1847,6 +2169,15 @@ window.DAILY_DIGEST_DATA = {
       "summary": "A token factory is computing infrastructure that turns power and prompts into AI tokens at volume. The name covers data centers, hosted APIs and software for GPU operators. This guide explains how one works, what tokens cost to make and…",
       "published": "2026-12-28T21:47:17+00:00",
       "image": "https://www.marktechpost.com/wp-content/uploads/2026/12/what-is-a-token-factory-01-meaning-150x150.png"
+    },
+    {
+      "title": "Not the Lake District or the Highlands: Less than an hour from Manchester, this 45-mile Peak District route is Britain’s most-searched scenic drive",
+      "link": "https://secretmanchester.com/most-scenic-drive-snake-pass-cat-and-fiddle-peak-district/",
+      "source": "Secret Manchester",
+      "category": "events-manchester",
+      "summary": "The ten most-searched scenic drives The climbs to approach with care Read more: ‘One of the most ambitious schemes anywhere in the UK’: the 14-mile, £2bn Manchester–Sheffield tunnel under the Peak District that would cut journeys by 30…",
+      "published": "2026-12-28T20:55:00+00:00",
+      "image": null
     },
     {
       "title": "The 5 Roy Lichtenstein Paintings That Define His Market",
@@ -1919,6 +2250,15 @@ window.DAILY_DIGEST_DATA = {
       "summary": "Neuromorphic computers —which draw inspiration from the brain’s wiring and its knack for doing a lot with just a little energy—have so far remained largely in the domain of research and niche applications. But the coming year could mark a…",
       "published": "2026-12-28T15:00:03+00:00",
       "image": "https://spectrum.ieee.org/media-library/stylized-pink-microchip-with-organic-neuron-like-pattern-on-dark-blue-background.png?id=68941512&width=980"
+    },
+    {
+      "title": "Glasgow restaurant to shut down for good after nearly 30 years in business",
+      "link": "https://www.glasgowlive.co.uk/whats-on/food-drink-news/glasgow-restaurant-shut-down-good-35111352",
+      "source": "Glasgow Live What's On",
+      "category": "events-glasgow",
+      "summary": "Bar Soba, on Mitchell Street, will be closing its doors for the final time in the new year.",
+      "published": "2026-12-28T14:08:19+00:00",
+      "image": "https://i2-prod.glasgowlive.co.uk/whats-on/food-drink-news/article35111367.ece/ALTERNATES/s615/940180503_18656999980017160_971989542192415243_n.jpg"
     },
     {
       "title": "2026 was the year that AI changed security forever",
@@ -2002,6 +2342,24 @@ window.DAILY_DIGEST_DATA = {
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/200f/live/e2ddc060-0241-11f2-8b00-e3013bf1b2ff.jpg"
     },
     {
+      "title": "Things To Do In London This Weekend: 2-3 January 2027",
+      "link": "https://londonist.com/london/weekend/things-to-do-in-london-this-weekend-2-3-january-2027",
+      "source": "Londonist",
+      "category": "events-london",
+      "summary": "Top events in London this Saturday and Sunday.",
+      "published": "2026-12-28T07:20:00+00:00",
+      "image": "https://assets.londonist.com/uploads/2026/12/what-on-london-this-weekend-gingerbread-city.jpg"
+    },
+    {
+      "title": "Things To Look Forward To In London In 2027",
+      "link": "https://londonist.com/london/latest-news/things-to-look-forward-to-in-london-in-2027",
+      "source": "Londonist",
+      "category": "events-london",
+      "summary": "Highlights of the next 12 months.",
+      "published": "2026-12-28T07:05:00+00:00",
+      "image": "https://assets.londonist.com/uploads/2026/10/biggest-2027-events-exhibitions-london-mail-rail.jpg"
+    },
+    {
       "title": "Draught plan: why Scotland’s ‘guest beer’ rule could export cheer to pubs in England and Wales",
       "link": "https://www.theguardian.com/business/2026/dec/28/scotland-guest-beer-pub-rule-small-brewers",
       "source": "The Guardian Scotland",
@@ -2038,6 +2396,15 @@ window.DAILY_DIGEST_DATA = {
       "image": "https://i.guim.co.uk/img/media/c6fc989eba21f3d77168bdf4281c4a09eea56b1a/70_0_4201_3361/master/4201.jpg?width=700&quality=85&auto=format&fit=max&s=7c87006ee863b2eaa919ce4356cdb69a"
     },
     {
+      "title": "Exciting Hogmanay events in Glasgow with tickets still available",
+      "link": "https://www.glasgowlive.co.uk/whats-on/exciting-hogmanay-events-glasgow-tickets-35109399",
+      "source": "Glasgow Live What's On",
+      "category": "events-glasgow",
+      "summary": "Whatever you have planned, stay safe, enjoy the festivities and have a very happy new year!",
+      "published": "2026-12-27T15:28:28+00:00",
+      "image": "https://i2-prod.glasgowlive.co.uk/incoming/article35109473.ece/ALTERNATES/s615/0_gettyimages-1366697837-594x594.jpg"
+    },
+    {
       "title": "A Flying Wing Jet Speeds Toward a 2027 First Flight",
       "link": "https://spectrum.ieee.org/jetzero-blended-wing-body",
       "source": "IEEE Spectrum",
@@ -2045,6 +2412,24 @@ window.DAILY_DIGEST_DATA = {
       "summary": "A full-scale demonstration aircraft shaped like a manta ray is taking form in a hangar in California’s Mojave Desert. JetZero , a startup based in Long Beach, Calif., says this flying wing could cut airliner fuel use by up to half. The…",
       "published": "2026-12-27T15:00:02+00:00",
       "image": "https://spectrum.ieee.org/media-library/a-silver-metallic-aircraft-shaped-like-a-manta-ray-with-engines-mounted-on-its-tail-flies-above-a-body-of-water.jpg?id=68900116&width=980"
+    },
+    {
+      "title": "Households with Baileys leftover from Christmas issued storage warning",
+      "link": "https://www.glasgowlive.co.uk/whats-on/households-baileys-leftover-christmas-issued-35108942",
+      "source": "Glasgow Live What's On",
+      "category": "events-glasgow",
+      "summary": "Baileys is a Christmas staple for many households, but most people don't finish a bottle on the day.",
+      "published": "2026-12-27T12:51:49+00:00",
+      "image": "https://i2-prod.glasgowlive.co.uk/whats-on/article35108940.ece/ALTERNATES/s615/0_GettyImages-1247542793.jpg"
+    },
+    {
+      "title": "Family-friendly things to do in Glasgow between Christmas and New Years",
+      "link": "https://www.glasgowlive.co.uk/whats-on/family-friendly-things-glasgow-between-35108811",
+      "source": "Glasgow Live What's On",
+      "category": "events-glasgow",
+      "summary": "We’ve rounded up a few ideas to help during the Christmas limbo.",
+      "published": "2026-12-27T12:28:32+00:00",
+      "image": "https://i2-prod.glasgowlive.co.uk/incoming/article35108845.ece/ALTERNATES/s615/0_gettyimages-2249492009-170667a.jpg"
     },
     {
       "title": "Publishing Git repos with a static site generator",
@@ -2072,6 +2457,42 @@ window.DAILY_DIGEST_DATA = {
       "summary": "My comment on You Can't Force People to Fix Things: An Interview with Colin Percival — Hacker News. Since I started leaning hard into coding agents, I have noticed that my tolerance for technical debt has gone WAY down. It used to be that…",
       "published": "2026-12-27T10:05:56+00:00",
       "image": null
+    },
+    {
+      "title": "Hawksmoor’s much-loved £19 steak & side deal returns this January",
+      "link": "https://manchesterwire.co.uk/hawksmoors-much-loved-19-steak-side-deal-returns-this-january/",
+      "source": "Manchester Wire",
+      "category": "events-manchester",
+      "summary": "Hawksmoor has confirmed the return of one of the city’s most generous January dining deals, with guests invited to tuck into steak and a The post Hawksmoor’s much-loved £19 steak & side deal returns this January appeared first on…",
+      "published": "2026-12-27T07:59:50+00:00",
+      "image": null
+    },
+    {
+      "title": "Where To Recycle Or Dispose Of Your Christmas Tree In London",
+      "link": "https://londonist.com/london/christmas-in-london/where-to-dispose-recycle-get-rid-of-your-christmas-tree-london",
+      "source": "Londonist",
+      "category": "events-london",
+      "summary": "Which London boroughs recycle them?",
+      "published": "2026-12-27T07:06:00+00:00",
+      "image": "https://assets.londonist.com/uploads/2023/12/xmas-tree-recycling-london.jpg"
+    },
+    {
+      "title": "Best Of Londonist: 21-27 December 2026",
+      "link": "https://londonist.com/london/best-of-london/best-of-londonist-21-27-december-2026",
+      "source": "Londonist",
+      "category": "events-london",
+      "summary": "The best articles published on Londonist this Christmas week.",
+      "published": "2026-12-27T06:00:04+00:00",
+      "image": "https://assets.londonist.com/uploads/2026/12/ralph-lauren-bond-street-christmas-tree-2026a.jpg"
+    },
+    {
+      "title": "Health visitor explains reason your baby might be waking up hourly",
+      "link": "https://www.glasgowlive.co.uk/whats-on/family-kids-news/health-visitor-explains-reason-your-35086160",
+      "source": "Glasgow Live What's On",
+      "category": "events-glasgow",
+      "summary": "If your baby is waking up hourly, health visitor Ruth Watts shared the three most common reasons behind baby sleep regression at 8 to 10 months and what you can do to help them sleep better",
+      "published": "2026-12-27T05:04:00+00:00",
+      "image": "https://i2-prod.birminghammail.co.uk/incoming/article35086179.ece/ALTERNATES/s615/0_baby-sleeping-on-mothers-chest.jpg"
     },
     {
       "title": "Power-Hungry Data Centers Welcome Analog Chips in 2027",
@@ -2146,6 +2567,15 @@ window.DAILY_DIGEST_DATA = {
       "image": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202612/mit-sloan-cop31.jpg?itok=NCuRCwBo"
     },
     {
+      "title": "Three Edinburgh restaurants named in new Michelin Guide as Scottish eateries shine",
+      "link": "https://www.edinburghlive.co.uk/best-in-edinburgh/restaurants-bars/three-edinburgh-restaurants-named-new-35103054",
+      "source": "Edinburgh Live What's On",
+      "category": "events-edinburgh",
+      "summary": "Three Edinburgh restaurants made the Guide.",
+      "published": "2026-12-24T14:28:18+00:00",
+      "image": "https://i2-prod.edinburghlive.co.uk/incoming/article35103013.ece/ALTERNATES/s615/1_Screenshot-2026-12-24-at-134925-Picsart-CropImage.jpg"
+    },
+    {
       "title": "Mini-Heap",
       "link": "https://dailynous.com/2026/12/24/mini-heap-744/",
       "source": "Daily Nous",
@@ -2161,6 +2591,24 @@ window.DAILY_DIGEST_DATA = {
       "category": "philosophy",
       "summary": "Disclaimer: Sara Bizarro is a series editor at the Blog of the APA. The views expressed here are solely those of the author and do not necessarily represent or reflect the views of the American Philosophical Association or the Blog of the…",
       "published": "2026-12-24T13:00:00+00:00",
+      "image": null
+    },
+    {
+      "title": "Planning a 2027 trip to Scotland? Glasgow’s 5% tourist tax kicks in this January 2027, while Argyll and Bute voted to cap its flat £5-a-night fee at five nights",
+      "link": "https://secretglasgow.com/glasgow-5-visitor-levy-25-january-2027/",
+      "source": "Secret Glasgow",
+      "category": "events-glasgow",
+      "summary": "How the Scottish levies compare What it means for a group booking The post Planning a 2027 trip to Scotland? Glasgow’s 5% tourist tax kicks in this January 2027, while Argyll and Bute voted to cap its flat £5-a-night fee at five nights…",
+      "published": "2026-12-24T11:53:32+00:00",
+      "image": null
+    },
+    {
+      "title": "Which UK supermarkets are open on Christmas Day and Boxing Day this December? – check the holiday hours of Tesco, Sainsbury’s, Lidl, ASDA, and more",
+      "link": "https://secretglasgow.com/which-uk-supermarkets-are-open-on-christmas-day-and-boxing-day-this-december-check-the-holiday-hours-of-tesco-sainsburys-lidl-asda-and-more/",
+      "source": "Secret Glasgow",
+      "category": "events-glasgow",
+      "summary": "No matter how meticulously you plan for Christmas, there’s always something that slips through the cracks. Perhaps you’ve forgotten the cranberry sauce, underestimated how much wine your family can get through, or realised you’ve got…",
+      "published": "2026-12-24T11:04:04+00:00",
       "image": null
     },
     {
@@ -2245,6 +2693,15 @@ window.DAILY_DIGEST_DATA = {
       "image": "https://www.worldhistory.org/img/c/p/1500x1500/22499.jpeg"
     },
     {
+      "title": "The Michelin Bib Gourmand spot inside a 1900s Category A-listed Glasgow garage is serving a massive 13-dish festive feast for £35",
+      "link": "https://secretglasgow.com/michelin-guide-restaurant-in-glasgow-is-offering-a-massive-southeast-asian-festive-feast-ka-pao/",
+      "source": "Secret Glasgow",
+      "category": "events-glasgow",
+      "summary": "Tis’ the season of being merry, and what better way to celebrate than with plenty of food surrounded by the people you love? Well, Ka Pao has the answer, offering guests a massive festive feast featuring 13 dishes! Ka Pao is located in the…",
+      "published": "2026-12-23T16:47:02+00:00",
+      "image": null
+    },
+    {
       "title": "US AI regulations, from principles to (a lack of) actions",
       "link": "https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action/",
       "source": "Ars Technica AI",
@@ -2252,6 +2709,15 @@ window.DAILY_DIGEST_DATA = {
       "summary": "Dr. Alondra Nelson talks about how the US might handle AI regulation.",
       "published": "2026-12-23T16:01:07+00:00",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1296738401-1024x648.jpg"
+    },
+    {
+      "title": "Here’s when all of the major supermarkets in Glasgow open and close on Christmas Eve – find out the opening hours for Tesco, Sainsbury’s, ASDA, M&S, and more",
+      "link": "https://secretglasgow.com/heres-when-all-of-the-major-supermarkets-in-glasgow-open-and-close-on-christmas-eve-find-out-the-opening-hours-for-tesco-sainsburys-asda-ms-and-more/",
+      "source": "Secret Glasgow",
+      "category": "events-glasgow",
+      "summary": "Much like the rules of that brand-new board game that’ll no doubt be waiting under the tree for you this Christmas, supermarket opening hours over the festive period can be a tad confusing. But fear not, folks. Here’s our handy rundown of…",
+      "published": "2026-12-23T15:50:10+00:00",
+      "image": null
     },
     {
       "title": "Transforming raw NMR spectra into precise molecular structures",
@@ -2308,6 +2774,24 @@ window.DAILY_DIGEST_DATA = {
       "image": "https://th-thumbnailer.cdn-si-edu.com/SaJnhuAji2Y1Y4KcHN7uxWjz8A4=/420x240/filters:focal(750x500:751x501)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/ad/99/ad99cdec-0506-458b-a8e2-8c102c780dd7/wash.png"
     },
     {
+      "title": "Glasgow’s biggest shopping centres confirm major Christmas Eve and Boxing Day hour changes – with St Enoch Centre staying open until 1am while five rivals close early",
+      "link": "https://secretglasgow.com/glasgow-christmas-eve-st-enoch-fort-braehead-silverburn-buchanan-galleries/",
+      "source": "Secret Glasgow",
+      "category": "events-glasgow",
+      "summary": "Glasgow Fort Braehead Silverburn Buchanan Galleries St Enoch Centre and Princes Square Christmas Eve and Boxing Day at a glance The post Glasgow’s biggest shopping centres confirm major Christmas Eve and Boxing Day hour changes – with St…",
+      "published": "2026-12-23T12:29:39+00:00",
+      "image": null
+    },
+    {
+      "title": "Millions of drivers heading home for Christmas now have stronger protection from unfair private parking charges",
+      "link": "https://secretglasgow.com/millions-of-drivers-heading-home-for-christmas-now-have-stronger-protection-from-unfair-private-parking-charges/",
+      "source": "Secret Glasgow",
+      "category": "events-glasgow",
+      "summary": "Tougher protections against unfair private parking charges took effect on 21 December. They give drivers grace periods, a stronger right to appeal and a lower charge for honest mistakes. What changes for drivers The new Private Parking…",
+      "published": "2026-12-23T11:38:58+00:00",
+      "image": null
+    },
+    {
       "title": "Penny, here",
       "link": "https://aeon.co/videos/life-itself-seems-a-long-mystical-poem-for-95-year-old-penny",
       "source": "Aeon",
@@ -2315,6 +2799,15 @@ window.DAILY_DIGEST_DATA = {
       "summary": "On California’s wild coast, a free-spirited nonagenarian greets old age with Persian poetry and improvised piano - by Aeon Video Watch on Aeon",
       "published": "2026-12-23T11:01:00+00:00",
       "image": "https://images.aeonmedia.co/images/379a23d7-0e71-4f26-8863-d3bb6ed9c6f3/penny-here-landscape-1-v2.jpg?width=1200&quality=75&format=auto"
+    },
+    {
+      "title": "I visited Edinburgh's Christmas market on the busiest night of the year — I'd go back in a heartbeat",
+      "link": "https://www.edinburghlive.co.uk/best-in-edinburgh/whats-on-news/visited-edinburghs-christmas-market-busiest-35095168",
+      "source": "Edinburgh Live What's On",
+      "category": "events-edinburgh",
+      "summary": "Despite the warnings of massive queues and eye-watering prices, I decided to brave Princes Street Gardens on the Saturday before Christmas to see what it's really like.",
+      "published": "2026-12-23T10:55:02+00:00",
+      "image": "https://i2-prod.edinburghlive.co.uk/incoming/article35094530.ece/ALTERNATES/s615/0_Screenshot-26.png"
     },
     {
       "title": "Animating worlds",
@@ -2434,6 +2927,15 @@ window.DAILY_DIGEST_DATA = {
       "image": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202612/MIT-Hydrogen-Scheduling-01-press.jpg?itok=xQaqdHJe"
     },
     {
+      "title": "Manchester’s New Year’s Eve fireworks return as plans for two free city centre celebrations confirmed",
+      "link": "https://manchesterwire.co.uk/manchesters-new-years-eve-fireworks-return-as-plans-for-two-free-city-centre-celebrations-confirmed/",
+      "source": "Manchester Wire",
+      "category": "events-manchester",
+      "summary": "Two of Manchester’s historic public spaces will host free New Year’s Eve celebrations next week, with festivities set to take over both St Peter’s The post Manchester’s New Year’s Eve fireworks return as plans for two free city centre…",
+      "published": "2026-12-22T09:54:01+00:00",
+      "image": null
+    },
+    {
       "title": "This bacteria-powered computer gets more powerful as it grows",
       "link": "https://www.sciencedaily.com/releases/2026/12/261218221246.htm",
       "source": "ScienceDaily CS",
@@ -2542,6 +3044,15 @@ window.DAILY_DIGEST_DATA = {
       "image": "https://images.aeonmedia.co/images/feb1a67f-d9e0-4577-b031-ba920abf738e/essay-gettyimages-1294965815.jpg?width=1200&quality=75&format=auto"
     },
     {
+      "title": "The Science and Industry Museum explores links between Manchester, cotton and transatlantic slavery in major new exhibition",
+      "link": "https://manchesterwire.co.uk/the-science-and-industry-museum-explores-links-between-manchester-cotton-and-transatlantic-slavery-in-major-new-exhibition/",
+      "source": "Manchester Wire",
+      "category": "events-manchester",
+      "summary": "The Science and Industry Museum has unveiled details of a landmark exhibition exploring the links between Manchester, cotton and transatlantic slavery. The Cost of The post The Science and Industry Museum explores links between Manchester…",
+      "published": "2026-12-21T08:48:14+00:00",
+      "image": null
+    },
+    {
       "title": "A 72-year-old invention could unlock more powerful quantum computers",
       "link": "https://www.sciencedaily.com/releases/2026/12/261215010444.htm",
       "source": "ScienceDaily CS",
@@ -2596,6 +3107,24 @@ window.DAILY_DIGEST_DATA = {
       "image": "https://th-thumbnailer.cdn-si-edu.com/e4wnzDtEtxNj9jYEAJd8ql8pU9U=/420x240/filters:focal(750x500:751x501)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/20/46/20467d7c-16cf-4de3-a0ff-4b9b64ff66a8/booklist-2026-children.jpg"
     },
     {
+      "title": "The Jolly Christmas Postman delivers a magical festive day out for the full family at Lowry",
+      "link": "https://manchesterwire.co.uk/the-jolly-christmas-postman-delivers-a-magical-festive-day-out-for-the-full-family-at-lowry/",
+      "source": "Manchester Wire",
+      "category": "events-manchester",
+      "summary": "Based on the award-winning children’s book by much-loved duo Janet and Allan Ahlberg, a magical stage adaptation of The Jolly Christmas Postman touches down at The post The Jolly Christmas Postman delivers a magical festive day out for the…",
+      "published": "2026-12-18T09:00:42+00:00",
+      "image": null
+    },
+    {
+      "title": "New flights launched from Manchester airport to Sardinian port city of Olbia",
+      "link": "https://manchesterwire.co.uk/new-flights-launched-from-manchester-airport-to-sardinian-port-city-of-olbia/",
+      "source": "Manchester Wire",
+      "category": "events-manchester",
+      "summary": "easyJet has today announced a new route from Manchester Airport to Olbia in Sardinia. The new service will launch on Sun 2 May 2027, The post New flights launched from Manchester airport to Sardinian port city of Olbia appeared first on…",
+      "published": "2026-12-18T08:46:28+00:00",
+      "image": null
+    },
+    {
       "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
       "link": "https://huggingface.co/blog/qwen4-harness-adapters",
       "source": "Hugging Face",
@@ -2629,6 +3158,15 @@ window.DAILY_DIGEST_DATA = {
       "category": "ai",
       "summary": "",
       "published": "2026-12-17T17:52:43+00:00",
+      "image": null
+    },
+    {
+      "title": "Evita Too brings the gripping, chaotic tale of the world’s first female president to Lowry",
+      "link": "https://manchesterwire.co.uk/evita-too-brings-the-gripping-chaotic-tale-of-the-worlds-first-female-president-to-lowry/",
+      "source": "Manchester Wire",
+      "category": "events-manchester",
+      "summary": "Following sold-out runs at the Southbank Centre and the Edinburgh Fringe, the multi-award-winning Sh!t Theatre kicks off 2027 by launching the UK and international The post Evita Too brings the gripping, chaotic tale of the world’s first…",
+      "published": "2026-12-17T13:43:11+00:00",
       "image": null
     },
     {
@@ -2686,6 +3224,24 @@ window.DAILY_DIGEST_DATA = {
       "image": null
     },
     {
+      "title": "UK minimum wage will rise again in April 2027: what your monthly pay will be",
+      "link": "https://secretmanchester.com/uk-minimum-wage-rises-again-april-2027-monthly-pay/",
+      "source": "Secret Manchester",
+      "category": "events-manchester",
+      "summary": "The new rates from April 2027 What it means for your pay check What’s different this year Read more: “A gateway to everything the town centre has to offer”: First look at Bury Interchange’s new design ahead of its 2030 opening target The…",
+      "published": "2026-12-16T09:44:47+00:00",
+      "image": null
+    },
+    {
+      "title": "These are the best new openings coming to London in January – from weird and wonderful pizza to Paris-famous lobster rolls",
+      "link": "https://secretldn.com/new-openings-restaurants-london-january-2027/",
+      "source": "Secret London",
+      "category": "events-london",
+      "summary": "The post These are the best new openings coming to London in January – from weird and wonderful pizza to Paris-famous lobster rolls appeared first on Secret London .",
+      "published": "2026-12-14T18:55:00+00:00",
+      "image": null
+    },
+    {
       "title": "Tiny wires that outperform copper could revolutionize computer chips",
       "link": "https://www.sciencedaily.com/releases/2026/12/261213004654.htm",
       "source": "ScienceDaily CS",
@@ -2738,6 +3294,15 @@ window.DAILY_DIGEST_DATA = {
       "summary": "With a new technique, engineers could reduce the amount of time, money, and electricity required for AI training while developing models most suitable for their intended tasks.",
       "published": "2026-12-09T05:00:00+00:00",
       "image": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202612/MIT-TheseusNetwork-01-press.jpg?itok=nN4Q4a_9"
+    },
+    {
+      "title": "Where to spend New Year’s Eve 2026 in Manchester: From a 23rd-floor skyline Champagne party and dinosaur family raves to a 10am warehouse blowout",
+      "link": "https://secretmanchester.com/new-years-eve-events-parties-manchester/",
+      "source": "Secret Manchester",
+      "category": "events-manchester",
+      "summary": "The post Where to spend New Year’s Eve 2026 in Manchester: From a 23rd-floor skyline Champagne party and dinosaur family raves to a 10am warehouse blowout appeared first on Secret Manchester .",
+      "published": "2026-12-05T18:00:00+00:00",
+      "image": null
     },
     {
       "title": "The Ten Best Photography Books of 2026",
@@ -2855,6 +3420,24 @@ window.DAILY_DIGEST_DATA = {
       "summary": "Ἐν ἀρχῇ ἦν ὁ λόγος, καὶ ὁ λόγος ἦν πρὸς τὸν θεόν, καὶ θεὸς ἦν ὁ λόγος. In the beginning was the word, and the word was an attribute of God, and the word was God. John 1.1 (my translation) This isn’t a topic I’d normally write about…",
       "published": "2026-09-01T05:11:53.029000+00:00",
       "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgcRddXIRrLAkCi2EmUglovcPlAs8qx9M7ZFOLjcJsm2vLs6reJNplwc8NZeEUjxKz1bwlhqvCgU7mFvYE4M2bGWcbYkR5dHQagraQ1dcTqDuvKyjTWvbSg5laTeGsMu70Y9DtLMQ2UXiSpf0jKhiIEbC5pgZ43ZLmg5iesQOUq-_YYkGSCHkVQdYzT0YA/s72-w400-h245-c/Complement%20-%20Sinaiticus.jpg"
+    },
+    {
+      "title": "This is your last chance to check out some of the best art exhibitions in London in 2026 – from Frida Kahlo exhibitions to celebrations of street art",
+      "link": "https://secretldn.com/london-art-exhibitions-2026/",
+      "source": "Secret London",
+      "category": "events-london",
+      "summary": "Read more: An enormous Renoir mural has appeared in London The post This is your last chance to check out some of the best art exhibitions in London in 2026 – from Frida Kahlo exhibitions to celebrations of street art appeared first on…",
+      "published": "2026-07-03T03:55:00+00:00",
+      "image": null
+    },
+    {
+      "title": "London is home to the longest outdoor street market in Europe – and it boasts over 500 stalls",
+      "link": "https://secretldn.com/walthamstow-market-longest-outdoor-street-market-europe/",
+      "source": "Secret London",
+      "category": "events-london",
+      "summary": "It’s certainly no secret that London is rather keen on having the biggest, best, longest, and largest of things. And yet another shiny accolade to precariously shove into the capital’s jam-packed trophy cabinet comes in the form of…",
+      "published": "2026-06-30T17:57:00+00:00",
+      "image": null
     },
     {
       "title": "Best of SAPIENS 2025",
