@@ -13,6 +13,7 @@
     edinburgh: "Edinburgh",
     glasgow: "Glasgow",
     scotland: "Scotland",
+    england: "England",
     uk: "UK",
     italy: "Italy",
     "south-marche": "South Marche",
@@ -20,7 +21,7 @@
   };
 
   const CATEGORY_GROUPS = {
-    uk: ["uk", "scotland", "edinburgh", "glasgow"],
+    uk: ["uk", "england", "scotland", "edinburgh", "glasgow"],
     italy: ["italy", "south-marche"],
   };
 

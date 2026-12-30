@@ -191,6 +191,12 @@ FEEDS: list[dict[str, str]] = [
         "category": "scotland",
         "url": "https://www.theguardian.com/uk/scotland/rss",
     },
+    # England
+    {
+        "source": "BBC England",
+        "category": "england",
+        "url": "https://feeds.bbci.co.uk/news/england/rss.xml",
+    },
     # UK
     {
         "source": "BBC UK",

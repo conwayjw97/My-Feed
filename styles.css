@@ -30,6 +30,8 @@
   --accent-scotland-bg: #e2eaf6;
   --accent-uk: #3d4859;
   --accent-uk-bg: #e8ecf1;
+  --accent-england: #8c2d3a;
+  --accent-england-bg: #f5e5e7;
   --accent-italy: #245c36;
   --accent-italy-bg: #e4f0e7;
   --accent-south-marche: #7d4c24;
@@ -73,6 +75,8 @@
   --accent-scotland-bg: #1b2638;
   --accent-uk: #b2bfd1;
   --accent-uk-bg: #242830;
+  --accent-england: #e89ca6;
+  --accent-england-bg: #331f22;
   --accent-italy: #84cf9c;
   --accent-italy-bg: #1b2d21;
   --accent-south-marche: #e0ad82;
@@ -548,6 +552,11 @@ body {
 .badge.uk {
   color: var(--accent-uk);
   background: var(--accent-uk-bg);
+}
+
+.badge.england {
+  color: var(--accent-england);
+  background: var(--accent-england-bg);
 }
 
 .badge.italy {

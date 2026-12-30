@@ -2,8 +2,8 @@ name: Update My Feed
 
 on:
   schedule:
-    # Runs every day at 06:00 UTC and 18:00 UTC
-    - cron: "0 6,18 * * *"
+    # Runs every hour at minute 0 (UTC)
+    - cron: "0 * * * *"
   workflow_dispatch:
 
 permissions:
