@@ -157,6 +157,47 @@ FEEDS: list[dict[str, str]] = [
         "category": "cs",
         "url": "https://spectrum.ieee.org/feeds/feed.rss",
     },
+    {
+        "source": "Ars Technica Tech",
+        "category": "cs",
+        "url": "https://arstechnica.com/information-technology/feed/",
+    },
+    {
+        "source": "Lobsters",
+        "category": "cs",
+        "url": "https://lobste.rs/rss",
+    },
+    {
+        "source": "MIT Tech Review",
+        "category": "cs",
+        "url": "https://www.technologyreview.com/feed/",
+    },
+    # Cybersecurity
+    {
+        "source": "Krebs on Security",
+        "category": "cybersecurity",
+        "url": "https://krebsonsecurity.com/feed/",
+    },
+    {
+        "source": "BleepingComputer",
+        "category": "cybersecurity",
+        "url": "https://www.bleepingcomputer.com/feed/",
+    },
+    {
+        "source": "The Hacker News",
+        "category": "cybersecurity",
+        "url": "https://feeds.feedburner.com/TheHackersNews",
+    },
+    {
+        "source": "Ars Technica Security",
+        "category": "cybersecurity",
+        "url": "https://arstechnica.com/security/feed/",
+    },
+    {
+        "source": "Dark Reading",
+        "category": "cybersecurity",
+        "url": "https://www.darkreading.com/rss.xml",
+    },
     # AI
     {
         "source": "MIT News AI",

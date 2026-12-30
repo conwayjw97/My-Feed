@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="light dark">
   <title>My Feed</title>
-  <link rel="stylesheet" href="styles.css?v=12">
+  <link rel="stylesheet" href="styles.css?v=13">
 </head>
 <body>
   <div class="page">
@@ -66,13 +66,17 @@
               <span class="caret" aria-hidden="true">▾</span>
             </button>
             <div class="dropdown-menu" role="menu">
-              <button class="dropdown-item" type="button" role="menuitem" data-category="cs">
-                <span>Computer Science</span>
+              <button class="dropdown-item indent-1" type="button" role="menuitem" data-category="cs">
+                <span>General CS</span>
                 <span class="count" id="count-cs">0</span>
               </button>
               <button class="dropdown-item indent-1" type="button" role="menuitem" data-category="ai">
                 <span>AI</span>
                 <span class="count" id="count-ai">0</span>
+              </button>
+              <button class="dropdown-item indent-1" type="button" role="menuitem" data-category="cybersecurity">
+                <span>Cybersecurity</span>
+                <span class="count" id="count-cybersecurity">0</span>
               </button>
             </div>
           </div>
@@ -198,7 +202,7 @@
   </div>
 
   <!-- Local fallback data so index.html works directly via file:// without a server -->
-  <script src="data/feeds.js?v=12"></script>
-  <script src="app.js?v=12"></script>
+  <script src="data/feeds.js?v=13"></script>
+  <script src="app.js?v=13"></script>
 </body>
 </html>

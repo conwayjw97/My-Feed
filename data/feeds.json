@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-30T12:06:23.813956+00:00",
-  "totalItems": 371,
+  "updatedAt": "2026-12-30T12:29:47.076681+00:00",
+  "totalItems": 414,
   "sources": [
     {
       "source": "BBC Business",
@@ -164,6 +164,62 @@
       "count": 6
     },
     {
+      "source": "Ars Technica Tech",
+      "category": "cs",
+      "url": "https://arstechnica.com/information-technology/feed/",
+      "ok": true,
+      "count": 6
+    },
+    {
+      "source": "Lobsters",
+      "category": "cs",
+      "url": "https://lobste.rs/rss",
+      "ok": true,
+      "count": 6
+    },
+    {
+      "source": "MIT Tech Review",
+      "category": "cs",
+      "url": "https://www.technologyreview.com/feed/",
+      "ok": true,
+      "count": 6
+    },
+    {
+      "source": "Krebs on Security",
+      "category": "cybersecurity",
+      "url": "https://krebsonsecurity.com/feed/",
+      "ok": true,
+      "count": 5
+    },
+    {
+      "source": "BleepingComputer",
+      "category": "cybersecurity",
+      "url": "https://www.bleepingcomputer.com/feed/",
+      "ok": true,
+      "count": 6
+    },
+    {
+      "source": "The Hacker News",
+      "category": "cybersecurity",
+      "url": "https://feeds.feedburner.com/TheHackersNews",
+      "ok": true,
+      "count": 6
+    },
+    {
+      "source": "Ars Technica Security",
+      "category": "cybersecurity",
+      "url": "https://arstechnica.com/security/feed/",
+      "ok": true,
+      "count": 2
+    },
+    {
+      "source": "Dark Reading",
+      "category": "cybersecurity",
+      "url": "https://www.darkreading.com/rss.xml",
+      "ok": true,
+      "count": 6
+    },
+    {
       "source": "MIT News AI",
       "category": "ai",
       "url": "https://news.mit.edu/rss/topic/artificial-intelligence2",
@@ -175,7 +231,7 @@
       "category": "ai",
       "url": "https://arstechnica.com/ai/feed/",
       "ok": true,
-      "count": 6
+      "count": 5
     },
     {
       "source": "The Verge AI",
@@ -273,7 +329,7 @@
       "category": "scotland",
       "url": "https://feeds.bbci.co.uk/news/scotland/rss.xml",
       "ok": true,
-      "count": 2
+      "count": 3
     },
     {
       "source": "The Guardian Scotland",
@@ -432,6 +488,69 @@
   ],
   "items": [
     {
+      "title": "Women found dead following house fire in Edinburgh",
+      "link": "https://theedinburghreporter.co.uk/2026/12/women-found-dead-following-house-fire-in-edinburgh/",
+      "source": "The Edinburgh Reporter",
+      "category": "events-edinburgh",
+      "summary": "PHOTO ©2021 The Edinburgh Reporter \" data-large-file=\"https://i0.wp.com/theedinburghreporter.co.uk/wp-content/uploads/2021/07/04072021TERNelsonStSFRS-8.jpg?fit=696%2C464&ssl=1\" /> Police have confirmed that a woman was pronounced dead at…",
+      "published": "2026-12-30T12:23:47+00:00",
+      "image": "https://i0.wp.com/theedinburghreporter.co.uk/wp-content/uploads/2021/07/04072021TERNelsonStSFRS-8.jpg?fit=300%2C200&amp;ssl=1"
+    },
+    {
+      "title": "Family sentenced for keeping 84 dogs in squalor",
+      "link": "https://www.bbc.co.uk/news/articles/c9vg2z41vn68o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC England",
+      "category": "england",
+      "summary": "David Parkes, together with his wife and son, kept 84 dogs in poor conditions in Doncaster.",
+      "published": "2026-12-30T12:22:57+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c9b1/live/894c14d0-f2f5-11f1-9563-dd8fe5256796.png"
+    },
+    {
+      "title": "Met Office warns of ice, snow and delays across Greater Manchester for New Year’s Eve: full forecast & how to get around",
+      "link": "https://secretmanchester.com/met-office-snow-ice-warning-manchester-new-years-eve/",
+      "source": "Secret Manchester",
+      "category": "events-manchester",
+      "summary": "What the forecast says for New Year’s Eve How to prepare if you’re heading out Read more: Where to watch New Year’s Eve fireworks in Greater Manchester: from a free countdown in St Peter’s Square & DJs in Castlefield to a midnight party in…",
+      "published": "2026-12-30T12:22:24+00:00",
+      "image": null
+    },
+    {
+      "title": "Police investigating after rival groups clash at Cuba demonstration in Glasgow",
+      "link": "https://www.bbc.co.uk/news/articles/cwz003011407o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Scotland",
+      "category": "scotland",
+      "summary": "Scuffles broke out around the city's Buchanan Galleries and Royal Concert Hall on Tuesday, where protestors had gathered for an organised demonstration.",
+      "published": "2026-12-30T12:21:35+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0b06/live/bc82e990-0444-11f2-857b-116d6e26972c.jpg"
+    },
+    {
+      "title": "Emergency services at scene of crash on Chambers Street",
+      "link": "https://theedinburghreporter.co.uk/2026/12/emergency-services-at-scene-of-crash-on-chambers-street/",
+      "source": "The Edinburgh Reporter",
+      "category": "events-edinburgh",
+      "summary": "jrh \" data-image-caption=\" Police Scotland. Photo: Martin P. McAdam www.martinmcadam.com \" data-large-file=\"https://i0.wp.com/theedinburghreporter.co.uk/wp-content/uploads/2020/04/PoliceScotland2020SA907035.jpg?fit=696%2C464&ssl=1\" />…",
+      "published": "2026-12-30T12:17:09+00:00",
+      "image": "https://i0.wp.com/theedinburghreporter.co.uk/wp-content/uploads/2020/04/PoliceScotland2020SA907035.jpg?fit=300%2C200&amp;ssl=1"
+    },
+    {
+      "title": "Glasgow hit with further snow warning as Scotland-wide alert in place for Hogmanay",
+      "link": "https://www.glasgowlive.co.uk/news/glasgow-news/glasgow-hit-further-snow-warning-35118237",
+      "source": "Glasgow Live",
+      "category": "glasgow",
+      "summary": "The Met Office is urging people to be wary when travelling and to allow extra time for their journeys on Hogmanay.",
+      "published": "2026-12-30T12:16:09+00:00",
+      "image": "https://i2-prod.glasgowlive.co.uk/incoming/article33410632.ece/ALTERNATES/s615/0_Glasgow-snow.jpg"
+    },
+    {
+      "title": "Major Edinburgh city centre road taped off and buses diverted in 'ongoing incident'",
+      "link": "https://www.edinburghlive.co.uk/news/edinburgh-news/major-edinburgh-city-centre-road-35118286",
+      "source": "Edinburgh Live",
+      "category": "edinburgh",
+      "summary": "The area has been cordoned off.",
+      "published": "2026-12-30T12:14:59+00:00",
+      "image": "https://i2-prod.edinburghlive.co.uk/incoming/article35118267.ece/ALTERNATES/s615/0_Screenshot-2026-12-30-120639.png"
+    },
+    {
       "title": "Travel warning as snow and ice expected across most of Scotland",
       "link": "https://www.bbc.co.uk/news/articles/c5399vd1znp3o?at_medium=RSS&at_campaign=rss",
       "source": "BBC Edinburgh",
@@ -493,6 +612,15 @@
       "summary": "A kitchen expert has explained there are five things people should never pour down the sink to avoid a drain blockage - and it doesn't include Baileys",
       "published": "2026-12-30T11:49:17+00:00",
       "image": "https://i2-prod.glasgowlive.co.uk/news/article35118037.ece/ALTERNATES/s615/0_Plumber-Repairing-Bathroom-Sink-Pipes-Under-Countertop-With-Wrench-and-Hands-in-Low-Light.jpg"
+    },
+    {
+      "title": "New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions",
+      "link": "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html",
+      "source": "The Hacker News",
+      "category": "cybersecurity",
+      "summary": "Cybersecurity researchers have disclosed a new macOS information stealer named RPG Stealer that masquerades as a Google Chrome updater and can harvest a wide range of data from compromised Macs. According to Jamf Threat Labs, the malware…",
+      "published": "2026-12-30T11:42:48+00:00",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjgIMvNFeFYpTESKFed9mq736kzf_AsSvjVlPg3SkWI_fzVcGjirEIrABDmHguQ1pfiKnW2RN_ZhXB8QfHkMmbghZ0GIzYEFYfIka3pfAIhIG5e8hnRAXpUbZxfo_Nu2XDFEYYJwDZrU3no1HUwGroklmJnlMcd7l_8sBbPHXFBvqIWnjfwyTLSbeSuk2sT/s1600/chrome-macos.jpg"
     },
     {
       "title": "Lavori pubblici, Falconara guarda al 2027: dal Fanesi al nuovo polo scolastico",
@@ -891,6 +1019,33 @@
       "image": null
     },
     {
+      "title": "Job titles of the future: Neural implant trainer",
+      "link": "https://www.technologyreview.com/2026/12/30/1151811/job-titles-nicholas-card-neural-implant-trainer/",
+      "source": "MIT Tech Review",
+      "category": "cs",
+      "summary": "One morning in the summer of 2023, Nicholas Card sat down for the first of 84 training sessions with Casey Harrell, a climate activist whose speech was greatly impaired by amyotrophic lateral sclerosis (ALS). Days earlier, surgeons had…",
+      "published": "2026-12-30T10:00:00+00:00",
+      "image": null
+    },
+    {
+      "title": "Here are the climate highs and lows of 2026",
+      "link": "https://www.technologyreview.com/2026/12/30/1153957/climate-good-news-bad-news-2026/",
+      "source": "MIT Tech Review",
+      "category": "cs",
+      "summary": "Covering climate change in any given year requires making sense of a mishmash of advances and setbacks. We’re constantly bombarded with news of technological breakthroughs, market stumbles, policy progress, and worsening climate impacts…",
+      "published": "2026-12-30T10:00:00+00:00",
+      "image": null
+    },
+    {
+      "title": "Roundtables: Unveiling the 10 Breakthrough Technologies of 2027",
+      "link": "https://www.technologyreview.com/2026/12/30/1154540/roundtables-unveiling-the-10-breakthrough-technologies-of-2027/",
+      "source": "MIT Tech Review",
+      "category": "cs",
+      "summary": "Tuesday, January 12, 2027 Each year, MIT Technology Review publishes an annual list of the top ten breakthrough technologies that will have the greatest impact on how we live and work in the future. Join editor in chief Mat Honan…",
+      "published": "2026-12-30T10:00:00+00:00",
+      "image": null
+    },
+    {
       "title": "The much-loved Edinburgh businesses we lost in a 'tough year for trade'",
       "link": "https://www.edinburghlive.co.uk/news/edinburgh-news/much-loved-edinburgh-businesses-lost-35069050",
       "source": "Edinburgh Live",
@@ -942,6 +1097,15 @@
       "category": "south-marche",
       "summary": "Veglia, celebrazioni e Marcia della Pace: il vescovo Palmieri guida gli eventi locali",
       "published": "2026-12-30T09:29:36+00:00",
+      "image": null
+    },
+    {
+      "title": "Coinbase says Christmas Day hack didn't affect customer funds",
+      "link": "https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers/",
+      "source": "BleepingComputer",
+      "category": "cybersecurity",
+      "summary": "Coinbase, one of the world's largest cryptocurrency exchanges, says that attackers behind a crypto theft incident on Christmas Day didn't steal any customer funds. [...]",
+      "published": "2026-12-30T09:16:32+00:00",
       "image": null
     },
     {
@@ -1026,24 +1190,6 @@
       "image": "https://www.cronachepicene.it/wp-content/uploads/2026/12/28122026_122552_DSCN8534-mod-con-logo.jpg"
     },
     {
-      "title": "Fit West Lothian dad feared he was developing Alzhiemer's before massive tumour found",
-      "link": "https://www.edinburghlive.co.uk/news/edinburgh-news/fit-west-lothian-dad-feared-35116907",
-      "source": "Edinburgh Live",
-      "category": "edinburgh",
-      "summary": "\"It was so scary\"",
-      "published": "2026-12-30T08:43:26+00:00",
-      "image": "https://i2-prod.edinburghlive.co.uk/incoming/article35116921.ece/ALTERNATES/s615/0_Screenshot-641.png"
-    },
-    {
-      "title": "Man appears in court charged with alleged murder of Coatbridge pensioner",
-      "link": "https://www.glasgowlive.co.uk/news/glasgow-news/man-appears-court-charged-alleged-35116887",
-      "source": "Glasgow Live",
-      "category": "glasgow",
-      "summary": "Joseph Whelan, 26, was arrested in connection with the death and taken to hospital for treatment.",
-      "published": "2026-12-30T08:43:18+00:00",
-      "image": "https://i2-prod.glasgowlive.co.uk/incoming/article35115024.ece/ALTERNATES/s615/3_Coatbridge.png"
-    },
-    {
       "title": "Anger as village Christmas tree cut down by vandals",
       "link": "https://www.bbc.co.uk/news/articles/c8wyydryr45wo?at_medium=RSS&at_campaign=rss",
       "source": "BBC England",
@@ -1069,6 +1215,15 @@
       "summary": "The unit has been created to stop boats in remote areas amid fears that gangs will move operations.",
       "published": "2026-12-30T08:27:38+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7c4b/live/d0079ef0-0428-11f2-9be4-255d8ae9759a.jpg"
+    },
+    {
+      "title": "New BunkerBuster Linux kernel flaw lets attackers bypass firewalls",
+      "link": "https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls/",
+      "source": "BleepingComputer",
+      "category": "cybersecurity",
+      "summary": "A 12-year-old Linux kernel security flaw (dubbed BunkerBuster) can let remote attackers bypass host-based IPv6 firewall rules and reach internal or restricted network services like SSH, even when the firewall explicitly blocks external…",
+      "published": "2026-12-30T08:14:11+00:00",
+      "image": null
     },
     {
       "title": "“Giù le mani da Cuba”, centinaia in piazza Simonetti: da Ascoli un appello per la pace",
@@ -1107,13 +1262,13 @@
       "image": "https://assets.londonist.com/uploads/2026/11/thm515m_london_transport_dms1515_supercar_leyland_fleetline_dms_with_metro-cammell-weymann_bodywork.jpg"
     },
     {
-      "title": "Asian bank cyberattacks led to $20 million in unauthorized transfers. Customers could face longer waits",
-      "link": "https://www.cnbc.com/2026/12/30/asia-bank-cyberattacks-transfer-delays.html",
-      "source": "CNBC",
-      "category": "finance",
-      "summary": "Four attacks on Asian banks led to about $20 million in unauthorized transfers. Customers could face tighter limits and longer waits in 2027.",
-      "published": "2026-12-30T07:50:23+00:00",
-      "image": null
+      "title": "Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos",
+      "link": "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html",
+      "source": "The Hacker News",
+      "category": "cybersecurity",
+      "summary": "An active campaign has been observed using stolen images of well-known logos to conceal the command-and-control (C2) servers of a data stealer that has infected thousands of iPhones across more than 90 countries and territories in late…",
+      "published": "2026-12-30T07:57:59+00:00",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgUsteJ-gfCiPIIZ0VZEJYCOQ8z7XBM1pPGCzV_Fh0v0JilfTa8G9pmiwwB5CDQ8goAICyJcBiGYoYI3jjvhey0aaqWxFAGrIbXV__zgiNXXruBa5gBgajRYxLR5x2E8JLMhDZ_CHjyLJXScv96MTz0SsiRyUikf2eMmjwhsfGXZkOWRypb8S6Em9yAZ0AQ/s1600/1000134067.png"
     },
     {
       "title": "Ricostruzione pubblica, nel Piceno 155,8 milioni per 74 interventi: il nuovo Piano finanzia opere strategiche",
@@ -1161,15 +1316,6 @@
       "image": "https://i.guim.co.uk/img/media/d3555c264355ddd0a1b7078b86e2203239bc0d1f/480_0_4800_3840/master/4800.jpg?width=700&quality=85&auto=format&fit=max&s=c93dcdd84e508e0da61bf369c1eaeddf"
     },
     {
-      "title": "Our books of 2026",
-      "link": "https://theedinburghreporter.co.uk/2026/12/our-books-of-2026/",
-      "source": "The Edinburgh Reporter",
-      "category": "events-edinburgh",
-      "summary": "Photo by Sam Lion on Pexels.com \" data-large-file=\"https://i0.wp.com/theedinburghreporter.co.uk/wp-content/uploads/2026/12/pexels-sam-lion-6001451.jpg?fit=696%2C464&ssl=1\" /> The last twelve months have been the National Year of Reading in…",
-      "published": "2026-12-30T07:00:00+00:00",
-      "image": "https://i0.wp.com/theedinburghreporter.co.uk/wp-content/uploads/2026/12/pexels-sam-lion-6001451.jpg?fit=300%2C200&amp;ssl=1"
-    },
-    {
       "title": "‘Asbestos’, ‘arsenic’ and ‘unexploded’ German bomb risks as Trafford primary school demolition greenlit",
       "link": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/asbestos-arsenic-unexploded-german-bomb-35115404",
       "source": "MEN What's On",
@@ -1201,7 +1347,7 @@
       "link": "https://trinkle23897.github.io/beating-neural-nets/",
       "source": "Hacker News",
       "category": "cs",
-      "summary": "Article URL: https://trinkle23897.github.io/beating-neural-nets/ Comments URL: https://news.ycombinator.com/item?id=51115249 Points: 139 # Comments: 56",
+      "summary": "Article URL: https://trinkle23897.github.io/beating-neural-nets/ Comments URL: https://news.ycombinator.com/item?id=51115249 Points: 148 # Comments: 60",
       "published": "2026-12-30T06:35:19+00:00",
       "image": null
     },
@@ -1287,22 +1433,40 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e88e/live/587de3f0-fd37-11f1-bbf3-2f61110603a9.png"
     },
     {
-      "title": "How a horrific accident gave a Hollywood stuntwoman a new purpose",
-      "link": "https://www.bbc.co.uk/news/articles/cmge3p7j7x7go?at_medium=RSS&at_campaign=rss",
-      "source": "BBC England",
-      "category": "england",
-      "summary": "Olivia Jackson says she has come to terms with her life-changing injuries.",
-      "published": "2026-12-30T05:15:56+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/aa39/live/de7a8b60-f7cf-11f1-9602-df1e2a6c7f07.jpg"
+      "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
+      "link": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
+      "source": "The Hacker News",
+      "category": "cybersecurity",
+      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday placed four vulnerabilities affecting Teclib GLPI, pluginsGLPI, CAREL boss supervisors, and Nu.Validator to its Known Exploited Vulnerabilities (KEV) catalog…",
+      "published": "2026-12-30T05:18:45+00:00",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjCZZboCFvYOFu6neZitb0zbkVsR8g74jXsUWDbBypUMI1q9QWeYgtrH6tqfUmp23xG8qSuC1jB9yBzw7MDXiDQIxDT4L9cvH8MR69Okbmw0d8v_-MMH6Gaye1rzcwgZ5uiMK14MyXzcAil7qg3bZ7LW8iUPz6boZnA50Fnz_YhlM-COsPxOFJKUWV7VHKj/s1600/cisa-www.jpg"
     },
     {
       "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
       "link": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
       "source": "Hacker News",
       "category": "cs",
-      "summary": "Article URL: https://twitter.com/GeorgeLubaretsi/status/2138044288638337072 Comments URL: https://news.ycombinator.com/item?id=51114459 Points: 618 # Comments: 252",
+      "summary": "Article URL: https://twitter.com/GeorgeLubaretsi/status/2138044288638337072 Comments URL: https://news.ycombinator.com/item?id=51114459 Points: 675 # Comments: 272",
       "published": "2026-12-30T04:39:27+00:00",
       "image": null
+    },
+    {
+      "title": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
+      "link": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html",
+      "source": "The Hacker News",
+      "category": "cybersecurity",
+      "summary": "An intruder gained access to some of the Apache Software Foundation's internal systems, backups, and the credentials stored there, the foundation said in a security notice posted last week. The way in was a public demo of Apache Syncope…",
+      "published": "2026-12-30T02:38:42+00:00",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgbc4NoscVtF67lvndXEJp3Zn7msKO-1d3Kw4KZPxcLa5iVbPjt1i4lFkZ89HKeail8PkKIEMYonqyH-sluAxTffhs1iCg7saUQr4upebdF-6liJKjXY_MlJb1uCSbvgMUph0FS6op6sXeNpKCUMXQC1EKxNIyJvSiLb3tsmiEIGCQBmc9PyosE7OAZCP4/s1600/apache-hacked.jpg"
+    },
+    {
+      "title": "Why One-Size-Fits-All AI Governance Fails in APAC",
+      "link": "https://www.darkreading.com/cybersecurity-operations/one-size-ai-governance-fails-apac",
+      "source": "Dark Reading",
+      "category": "cybersecurity",
+      "summary": "Global AI strategies often fall short in the Asia-Pacific region. In this video Q&A, IQSIGHT's Sudhir Tiku explains why localized governance, edge AI, and data sovereignty matter, and how to find a better approach.",
+      "published": "2026-12-30T02:00:00+00:00",
+      "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt5c9765566beff374/6b25c03205416f185314b7c7/global1800_NicoElNino_GettyImages.jpg?width=720&quality=80&disable=upscale"
     },
     {
       "title": "India's biggest corporate feuds that went public in 2026",
@@ -1312,6 +1476,15 @@
       "summary": "Two of India's most respected conglomerates, the Tata and TVS groups, are navigating well-publicised boardroom disputes.",
       "published": "2026-12-30T01:40:10+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a5f8/live/7291bb40-03f9-11f2-ab2d-b3a3434c66a4.jpg"
+    },
+    {
+      "title": "I'm Leaving GitHub, Personally",
+      "link": "https://matthewsanabria.com/posts/leaving-github-personally/",
+      "source": "Lobsters",
+      "category": "cs",
+      "summary": "Comments",
+      "published": "2026-12-30T01:32:46+00:00",
+      "image": null
     },
     {
       "title": "Jarvis",
@@ -1696,7 +1869,7 @@
       "link": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
       "source": "Hacker News",
       "category": "cs",
-      "summary": "Article URL: https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/ Comments URL: https://news.ycombinator.com/item?id=51111927 Points: 297 # Comments: 24",
+      "summary": "Article URL: https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/ Comments URL: https://news.ycombinator.com/item?id=51111927 Points: 300 # Comments: 24",
       "published": "2026-12-29T23:33:38+00:00",
       "image": null
     },
@@ -1746,15 +1919,6 @@
       "image": "https://storage.ghost.io/c/51/f8/51f871d8-b6be-4a73-b958-0ca4fff0110a/content/images/2026/12/Fofanah-fairy-with-Oli-Papa-1.jpg"
     },
     {
-      "title": "Edinburgh’s Torchlight Procession 2026 – in photos",
-      "link": "https://theedinburghreporter.co.uk/2026/12/edinburghs-torchlight-procession-2026-in-photos/",
-      "source": "The Edinburgh Reporter",
-      "category": "events-edinburgh",
-      "summary": "Edinburgh’s Hogmanay Torchlight Procession. © 2026 Martin McAdam. \" data-large-file=\"https://i0.wp.com/theedinburghreporter.co.uk/wp-content/uploads/2026/12/Edinburghs-Hogmanay-Torchlight-Procession._20261229_DSC09886-1.jpg?fit=696%2C464&ss…",
-      "published": "2026-12-29T22:28:06+00:00",
-      "image": "https://i0.wp.com/theedinburghreporter.co.uk/wp-content/uploads/2026/12/Edinburghs-Hogmanay-Torchlight-Procession._20261229_DSC09886-1.jpg?fit=300%2C200&amp;ssl=1"
-    },
-    {
       "title": "Telegram Releases TinyASR, a 34 MB Speech Recognition Model",
       "link": "https://www.marktechpost.com/2026/12/29/telegram-tinyasr-apache-2-on-device-speech-recognition/",
       "source": "MarkTechPost",
@@ -1768,7 +1932,7 @@
       "link": "https://hkattelu.com/blog/why-is-everyone-making-the-same-game/",
       "source": "Hacker News",
       "category": "cs",
-      "summary": "Article URL: https://hkattelu.com/blog/why-is-everyone-making-the-same-game/ Comments URL: https://news.ycombinator.com/item?id=51110905 Points: 607 # Comments: 409",
+      "summary": "Article URL: https://hkattelu.com/blog/why-is-everyone-making-the-same-game/ Comments URL: https://news.ycombinator.com/item?id=51110905 Points: 613 # Comments: 414",
       "published": "2026-12-29T22:09:08+00:00",
       "image": null
     },
@@ -1782,11 +1946,20 @@
       "image": null
     },
     {
+      "title": "What Trump’s Cuba strike could mean for China’s Taiwan plans",
+      "link": "https://www.cnbc.com/2026/12/29/trump-cuba-china-taiwan.html",
+      "source": "CNBC",
+      "category": "finance",
+      "summary": "Trump reportedly warned lawmakers over the holidays that a Chinese attack on Taiwan is \"inevitable\" now that an export controls bill has passed.",
+      "published": "2026-12-29T21:31:47+00:00",
+      "image": null
+    },
+    {
       "title": "String operations are evil",
       "link": "https://boppreh.com/strings",
       "source": "Hacker News",
       "category": "cs",
-      "summary": "Article URL: https://boppreh.com/strings Comments URL: https://news.ycombinator.com/item?id=51110347 Points: 198 # Comments: 97",
+      "summary": "Article URL: https://boppreh.com/strings Comments URL: https://news.ycombinator.com/item?id=51110347 Points: 203 # Comments: 98",
       "published": "2026-12-29T21:29:12+00:00",
       "image": null
     },
@@ -1806,6 +1979,24 @@
       "category": "cs",
       "summary": "For example one I came across that I found really great is called The Machinery of Life It basically explains how proteins are made and lots of different cellular machinery/processes in about 150 pages with a bunch of visualizations Any…",
       "published": "2026-12-29T20:50:58+00:00",
+      "image": null
+    },
+    {
+      "title": "glibc local privilege escalation bug",
+      "link": "https://wakefield.co/research/glibc-local-privilege-escalation",
+      "source": "Lobsters",
+      "category": "cs",
+      "summary": "Comments",
+      "published": "2026-12-29T20:41:35+00:00",
+      "image": null
+    },
+    {
+      "title": "PaperCut patches seven flaws exploited in zero-day attacks",
+      "link": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
+      "source": "BleepingComputer",
+      "category": "cybersecurity",
+      "summary": "PaperCut has released emergency security updates for its NG and MF print management software, addressing seven flaws, some of them exploited in attacks against internet-exposed servers. [...]",
+      "published": "2026-12-29T20:36:45+00:00",
       "image": null
     },
     {
@@ -1860,6 +2051,15 @@
       "category": "events-london",
       "summary": "The post Hidden structural oddities along your London commute appeared first on Secret London .",
       "published": "2026-12-29T20:00:00+00:00",
+      "image": null
+    },
+    {
+      "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
+      "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
+      "source": "BleepingComputer",
+      "category": "cybersecurity",
+      "summary": "A critical vulnerability (CVE-2026-81735) in UI-TARS, ByteDance's open-source AI agent project, is being exploited in attacks to execute commands without authentication. [...]",
+      "published": "2026-12-29T19:17:32+00:00",
       "image": null
     },
     {
@@ -1953,12 +2153,12 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0d4f/live/fbacac20-0393-11f2-961e-b970dd85c568.jpg"
     },
     {
-      "title": "The London Buzz – 29th Dec 2026",
-      "link": "https://www.ianvisits.co.uk/articles/the-london-buzz-29th-dec-2026-95301/",
-      "source": "IanVisits",
-      "category": "events-london",
-      "summary": "Today’s London news round-up: Read more ›",
-      "published": "2026-12-29T17:00:16+00:00",
+      "title": "niri v26.12 released",
+      "link": "https://mastodon.online/@YaLTeR/117870110467920545",
+      "source": "Lobsters",
+      "category": "cs",
+      "summary": "Comments",
+      "published": "2026-12-29T17:00:23+00:00",
       "image": null
     },
     {
@@ -1980,6 +2180,15 @@
       "image": "https://th-thumbnailer.cdn-si-edu.com/hesWajDBiXSKqHibCo2m3xyIVm4=/420x240/filters:focal(750x500:751x501)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/6f/f4/6ff4102e-59f1-4150-a211-208f5cb0dece/smithmag-publicdomain-2026.jpg"
     },
     {
+      "title": "Wyoming declares state of emergency after flood of cyberattacks",
+      "link": "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/",
+      "source": "BleepingComputer",
+      "category": "cybersecurity",
+      "summary": "The State of Wyoming declared a state of emergency on Monday following multiple cyberattacks, the most recent of which affected government systems this month. [...]",
+      "published": "2026-12-29T16:32:43+00:00",
+      "image": null
+    },
+    {
       "title": "Everything you need to know about Italy's 2027 winter sales",
       "link": "https://www.thelocal.it/20261229/everything-you-need-to-know-about-italys-2027-winter-sales",
       "source": "The Local Italy",
@@ -1996,6 +2205,24 @@
       "summary": "The firm now has 10 business days of breathing room from its creditors as efforts continue to find a new owner.",
       "published": "2026-12-29T16:18:28+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cc69/live/c4e5d310-02bc-11f2-8f7a-674c63c71558.jpg"
+    },
+    {
+      "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
+      "link": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
+      "source": "The Hacker News",
+      "category": "cybersecurity",
+      "summary": "Google on Tuesday disclosed that an unknown attacker exploited a flaw involving an employee credential to breach a testing environment and steal copies of Gemini 4 Hydrogen and Carbon code. The cyber intrusion, which took place on December…",
+      "published": "2026-12-29T16:11:48+00:00",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhE9QFtTmjKb5SuLFh7Q7spn_TsGsve0uD5MrPQfQNqhYyzHMxoQfCVGKJw8wm8v99RImL66TwSF2wvLsq1Ag4sKdQwO4bcC4SFz8GJ4tMxlDodX-K695o6XKPvcFXES97q6KGcY57tQoJigaKAplM8w9so7l4dr_-TWFweWD_hwA80S4m3mEbbUyUHdMq5/s1600/gemini-code.jpg"
+    },
+    {
+      "title": "Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code",
+      "link": "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html",
+      "source": "The Hacker News",
+      "category": "cybersecurity",
+      "summary": "Anthropic on Tuesday said it has removed an \"intrusive module\" that was quietly slipped into the Claude Desktop app, and that it plans to remove similar code from its Android and iOS apps. In a statement posted today, the artificial…",
+      "published": "2026-12-29T16:11:45+00:00",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg9nyTdbG-fq6iN5KJYG5VZmL4FCPyFjr8IciYaIbJXtyMvm75GKZdDnmhAh7hpwJCGgQye9VvOEPAQIQniiY8ITckTKISSJrhALWcckerUxpDhWfmYGTCc0PcDA5mWI5yJ9BMSnu3dQH2hM6k61Q02YPti5cJ7j7BCfSFJGWspFBKkDETuPxgUDB2FMBoS/s1600/claude-ai.jpg"
     },
     {
       "title": "Snow and ice warnings for parts of UK as colder weather set to arrive",
@@ -2079,6 +2306,15 @@
       "image": "https://www.wantedinrome.com/i/preview/storage/uploads/2026/12/Leaning_Tower_Pisa_parachute_jump.jpg"
     },
     {
+      "title": "The next wave of software innovation will come from removing layers",
+      "link": "https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers",
+      "source": "Lobsters",
+      "category": "cs",
+      "summary": "Comments",
+      "published": "2026-12-29T15:20:08+00:00",
+      "image": null
+    },
+    {
       "title": "Pine martens spotted in Glasgow as species recovers from near extinction",
       "link": "https://www.bbc.co.uk/news/articles/cqp88vz4nmp2o?at_medium=RSS&at_campaign=rss",
       "source": "BBC Glasgow",
@@ -2106,6 +2342,15 @@
       "image": null
     },
     {
+      "title": "Google confirms hackers stole Gemini 4 AI model code in breach",
+      "link": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
+      "source": "BleepingComputer",
+      "category": "cybersecurity",
+      "summary": "Google has disclosed a cybersecurity incident where a threat actor breached a cloud testing environment and stole code from two of its Gemini artificial intelligence models. [...]",
+      "published": "2026-12-29T15:00:16+00:00",
+      "image": null
+    },
+    {
       "title": "Who Gets the Moon’s Radio Spectrum?",
       "link": "https://spectrum.ieee.org/moon-radio-spectrum",
       "source": "IEEE Spectrum",
@@ -2113,6 +2358,15 @@
       "summary": "In October and November of 2027, representatives from an expected 160 or so countries will meet in Shanghai to parcel out radio frequencies for different applications— on Earth , and now on the moon, too. They’ll gather at the…",
       "published": "2026-12-29T15:00:03+00:00",
       "image": "https://spectrum.ieee.org/media-library/digital-collage-of-earth-and-moon-linked-by-colorful-geometric-data-patterns.png?id=68942953&width=980"
+    },
+    {
+      "title": "3 AI Adoption Risks That Can Be Corrected — If You Act Now",
+      "link": "https://www.darkreading.com/cybersecurity-operations/ai-adoption-risks-corrected-act-now",
+      "source": "Dark Reading",
+      "category": "cybersecurity",
+      "summary": "Rapid deployment of AI has expanded enterprise attack surfaces with insecure MCP servers, over-privileged agents, and other issues that threat actors are all too eager to weaponize.",
+      "published": "2026-12-29T14:30:00+00:00",
+      "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt4c7f8bd3b9d5e81d/6b2c1f1bf60ce6cf63b66476/aitrend-Techa_Tungateja-Getty-2284440452.jpg?width=720&quality=80&disable=upscale"
     },
     {
       "title": "After right-wing turn, Bengal Biennale considers how to 'contend with darkness'",
@@ -2140,6 +2394,24 @@
       "summary": "Sony may have been using personal data it automatically collects from PlayStation accounts to train its AI systems for the last few months despite informing users of the change only last week. According to a notification sent to…",
       "published": "2026-12-29T14:14:03+00:00",
       "image": null
+    },
+    {
+      "title": "Mummers, wassail and folklore: Bankside’s Twelfth Night with free riverside revels",
+      "link": "https://www.ianvisits.co.uk/articles/mummers-wassail-and-folklore-bankside-marks-twelfth-night-with-free-riverside-revels-2-95134/",
+      "source": "IanVisits",
+      "category": "events-london",
+      "summary": "Bankside’s annual Twelfth Night revels will return on Sunday 10th January, as the Lions Part troupe of actors perform a mummers play for free. Read more ›",
+      "published": "2026-12-29T14:00:31+00:00",
+      "image": null
+    },
+    {
+      "title": "Panic, Prepare & Nothing Happens: The Paradox of Crisis Prevention",
+      "link": "https://www.darkreading.com/cyber-risk/panic-prepare-nothing-paradox-crisis-prevention",
+      "source": "Dark Reading",
+      "category": "cybersecurity",
+      "summary": "Y2K’s real lesson was not that nothing failed, but that early action kept failure contained. The post-quantum transition now calls for that same discipline.",
+      "published": "2026-12-29T14:00:00+00:00",
+      "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltbd237808971a2f10/6b2b05e0f60ce69d01b6615e/lifesaver_dominoes_Pla2na_getty.jpg?width=720&quality=80&disable=upscale"
     },
     {
       "title": "Glasgow southside cafe with 'loyal following' goes up for sale",
@@ -2205,6 +2477,15 @@
       "image": "https://cdn.sanity.io/images/cxgd3urn/production/2fbff6c20b622785bc4a63796757a15abc6ffb22-3071x2047.jpg?w=460"
     },
     {
+      "title": "Why is everyone excited to be unemployed?",
+      "link": "https://foal.neocities.org/post/llm_programming",
+      "source": "Lobsters",
+      "category": "cs",
+      "summary": "Comments",
+      "published": "2026-12-29T10:21:24+00:00",
+      "image": null
+    },
+    {
       "title": "Vatican says Max the puppy is a gift to the papal household, not the pope's pet",
       "link": "https://www.wantedinrome.com/news/vatican-says-max-the-puppy-is-a-gift-to-papal-household-not-popes-pet.html",
       "source": "Wanted in Rome",
@@ -2228,6 +2509,24 @@
       "source": "NPR Business",
       "category": "finance",
       "summary": "New Polymarket accounts bet on U.S. attack on Cuba hours before the missiles hit, and then withdraw profits \"into the wind,\" analyst says",
+      "published": "2026-12-29T10:00:00+00:00",
+      "image": null
+    },
+    {
+      "title": "How will we know when we’ve found life beyond Earth?",
+      "link": "https://www.technologyreview.com/2026/12/29/1152476/biosignatures-how-will-we-know-life-beyond-earth/",
+      "source": "MIT Tech Review",
+      "category": "cs",
+      "summary": "MIT Technology Review Explains: Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more from the series here. Fifty years ago, an ungainly robot stood alone…",
+      "published": "2026-12-29T10:00:00+00:00",
+      "image": null
+    },
+    {
+      "title": "Four predictions for cybersecurity in 2027",
+      "link": "https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/",
+      "source": "MIT Tech Review",
+      "category": "cs",
+      "summary": "In the final stretch of 2026, it seemed like every day brought news of another outage, breach, vulnerability, or cyberattack. Not even the world’s biggest companies or government agencies were immune. Over a single week in November…",
       "published": "2026-12-29T10:00:00+00:00",
       "image": null
     },
@@ -2322,6 +2621,15 @@
       "image": null
     },
     {
+      "title": "Linux man-pages are no longer maintained due to lack of funding",
+      "link": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x%40devuan/",
+      "source": "Lobsters",
+      "category": "cs",
+      "summary": "Comments",
+      "published": "2026-12-29T01:08:58+00:00",
+      "image": null
+    },
+    {
       "title": "AI’s gift to workers in 2027 could be more security holes to patch",
       "link": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
       "source": "TechCrunch AI",
@@ -2338,15 +2646,6 @@
       "summary": "A token factory is computing infrastructure that turns power and prompts into AI tokens at volume. The name covers data centers, hosted APIs and software for GPU operators. This guide explains how one works, what tokens cost to make and…",
       "published": "2026-12-28T21:47:17+00:00",
       "image": "https://www.marktechpost.com/wp-content/uploads/2026/12/what-is-a-token-factory-01-meaning-150x150.png"
-    },
-    {
-      "title": "Not the Lake District or the Highlands: Less than an hour from Manchester, this 45-mile Peak District route is Britain’s most-searched scenic drive",
-      "link": "https://secretmanchester.com/most-scenic-drive-snake-pass-cat-and-fiddle-peak-district/",
-      "source": "Secret Manchester",
-      "category": "events-manchester",
-      "summary": "The ten most-searched scenic drives The climbs to approach with care Read more: ‘One of the most ambitious schemes anywhere in the UK’: the 14-mile, £2bn Manchester–Sheffield tunnel under the Peak District that would cut journeys by 30…",
-      "published": "2026-12-28T20:55:00+00:00",
-      "image": null
     },
     {
       "title": "The 5 Roy Lichtenstein Paintings That Define His Market",
@@ -2421,6 +2720,15 @@
       "image": "https://spectrum.ieee.org/media-library/stylized-pink-microchip-with-organic-neuron-like-pattern-on-dark-blue-background.png?id=68941512&width=980"
     },
     {
+      "title": "A Tour of Hacktivism in the United States",
+      "link": "https://www.darkreading.com/cyber-risk/tour-of-hacktivism-united-states",
+      "source": "Dark Reading",
+      "category": "cybersecurity",
+      "summary": "Dark Reading Confidential Episode 24: Threat landscape experts offer an overview of hacktivism in the US, including what is and isn't hacktivism, and who needs to care about it.",
+      "published": "2026-12-28T14:30:00+00:00",
+      "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt0469f94bd17817ff/6642699959fdc64aa5f9c5fa/dark-reading-confidential-logo-sq.jpg?width=720&quality=80&disable=upscale"
+    },
+    {
       "title": "Glasgow restaurant to shut down for good after nearly 30 years in business",
       "link": "https://www.glasgowlive.co.uk/whats-on/food-drink-news/glasgow-restaurant-shut-down-good-35111352",
       "source": "Glasgow Live What's On",
@@ -2430,10 +2738,19 @@
       "image": "https://i2-prod.glasgowlive.co.uk/whats-on/food-drink-news/article35111367.ece/ALTERNATES/s615/940180503_18656999980017160_971989542192415243_n.jpg"
     },
     {
+      "title": "Re-Evaluating the Cyber Crystal Ball: Did 2026 Live Up to Expectations?",
+      "link": "https://www.darkreading.com/threat-intelligence/cyber-crystal-ball-2026-expectation",
+      "source": "Dark Reading",
+      "category": "cybersecurity",
+      "summary": "A year after Dark Reading’s 2026 prediction roundup, the results show which cybersecurity trends accelerated, which stalled, and where AI changed the story without rewriting the fundamentals.",
+      "published": "2026-12-28T14:00:00+00:00",
+      "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltad4f803119696e03/6b2c3c71488430095ca11e6f/crystalball-powerof-forever-GettyImages-1362755444.jpg?width=720&quality=80&disable=upscale"
+    },
+    {
       "title": "2026 was the year that AI changed security forever",
       "link": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
-      "source": "Ars Technica AI",
-      "category": "ai",
+      "source": "Ars Technica Tech",
+      "category": "cs",
       "summary": "The good, the bad, and the hype of AI's role in today's security regimens.",
       "published": "2026-12-28T13:00:38+00:00",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2023/04/getty-security-illustration-1152x648.jpg"
@@ -2473,6 +2790,15 @@
       "summary": "The English word wall is derived from the Latin vallus, meaning \"stake\" or \"post,\" and designated the wood-stake and earth palisade which formed the outer edge of a fortification. The palisades were in use early on and are mentioned by…",
       "published": "2026-12-28T10:00:01+00:00",
       "image": "https://www.worldhistory.org/img/c/p/1500x1500/123.jpg"
+    },
+    {
+      "title": "This invisible light could make indoor air safer",
+      "link": "https://www.technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer/",
+      "source": "MIT Tech Review",
+      "category": "cs",
+      "summary": "Hitching a ride on a microscopic respiratory particle, an influenza virus ventures from an infected person’s lungs. Before anyone else breathes it in, an air filter might capture it, ventilation might carry it outside, or—if new…",
+      "published": "2026-12-28T10:00:00+00:00",
+      "image": null
     },
     {
       "title": "'Ice hockey in the Hydro arena can become a festive tradition'",
@@ -2734,6 +3060,15 @@
       "summary": "From climate finance and carbon markets to clean energy innovation, the MIT community brought perspectives to global climate discussions that led to real-world progress.",
       "published": "2026-12-24T16:40:00+00:00",
       "image": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202612/mit-sloan-cop31.jpg?itok=NCuRCwBo"
+    },
+    {
+      "title": "The Case for Boring Cybersecurity: Why the Basics Still Do the Heavy Lifting",
+      "link": "https://www.darkreading.com/cybersecurity-operations/boring-cybersecurity-basics-still-do-heavy-lifting",
+      "source": "Dark Reading",
+      "category": "cybersecurity",
+      "summary": "Security culture works best when the dull, essential routines become the easiest thing for people to do.",
+      "published": "2026-12-24T14:30:00+00:00",
+      "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltc7b6e3fa835daba6/6b2c208f41cbf41d5ea3816e/boring-easy-freshsplash-getty-1496098052.jpg?width=720&quality=80&disable=upscale"
     },
     {
       "title": "Three Edinburgh restaurants named in new Michelin Guide as Scottish eateries shine",
@@ -3132,6 +3467,15 @@
       "image": null
     },
     {
+      "title": "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
+      "link": "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/",
+      "source": "Krebs on Security",
+      "category": "cybersecurity",
+      "summary": "The Department of Justice (DOJ) today unsealed an indictment against two French nationals wanted for alleged involvement with ShinyHunters, a prolific data theft and cyber extortion group. Meanwhile, the alleged leader of the cybercrime…",
+      "published": "2026-12-21T23:05:56+00:00",
+      "image": null
+    },
+    {
       "title": "Vibe coders take on Strava's $80 \"Year in Sport\" paywall",
       "link": "https://arstechnica.com/ai/2026/12/vibe-coders-take-on-stravas-80-year-in-sport-paywall/",
       "source": "Ars Technica AI",
@@ -3240,6 +3584,15 @@
       "image": null
     },
     {
+      "title": "PBS station learned “important lessons” after losing access to 50TB of data",
+      "link": "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/",
+      "source": "Ars Technica Tech",
+      "category": "cs",
+      "summary": "Nine PBS couldn't access the data after its cloud service provider ghosted it.",
+      "published": "2026-12-18T22:55:08+00:00",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2269291981-1024x648.jpg"
+    },
+    {
       "title": "Why Europe’s search data sharing mandate puts users’ privacy at risk",
       "link": "https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk/",
       "source": "Google Research",
@@ -3249,6 +3602,15 @@
       "image": "https://storage.googleapis.com/gweb-research2023-media/original_images/Open_Graph.jpg"
     },
     {
+      "title": "State Department takes systems offline amid cybersecurity investigation",
+      "link": "https://arstechnica.com/gadgets/2026/12/state-department-takes-systems-offline-amid-cybersecurity-investigation/",
+      "source": "Ars Technica Security",
+      "category": "cybersecurity",
+      "summary": "The shutdown comes amid active exploitation of a critical Windows flaw.",
+      "published": "2026-12-18T20:48:59+00:00",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Exterior_of_the_United_States_Department_of_State_Harry_S_Truman_Building-1152x648.jpg"
+    },
+    {
       "title": "Mathematical proof discovery with Gemini",
       "link": "https://research.google/blog/mathematical-proof-discovery-with-gemini/",
       "source": "Google Research",
@@ -3256,6 +3618,15 @@
       "summary": "Algorithms & Theory",
       "published": "2026-12-18T19:40:00+00:00",
       "image": "https://storage.googleapis.com/gweb-research2023-media/original_images/Open_Graph.jpg"
+    },
+    {
+      "title": "A new era of meaner, stealthier payment card skimming attacks is dawning",
+      "link": "https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/",
+      "source": "Ars Technica Tech",
+      "category": "cs",
+      "summary": "A raft of reports document that more than 100 sites have been infected in recent weeks.",
+      "published": "2026-12-18T17:23:52+00:00",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/data-theft-online-1152x648.jpg"
     },
     {
       "title": "Beyond the bottleneck: Rapid AI prototyping with Model Specializer",
@@ -3411,6 +3782,24 @@
       "image": null
     },
     {
+      "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
+      "link": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+      "source": "Krebs on Security",
+      "category": "cybersecurity",
+      "summary": "The recent proliferation of easy to use AI-based cyberattack platforms has unleashed a torrent of data breaches and tech outages across corporate America and the U.S. government in recent weeks. Security experts warn these attack platforms…",
+      "published": "2026-12-16T03:00:29+00:00",
+      "image": null
+    },
+    {
+      "title": "One of the most critical Windows vulnerabilities ever keeps getting hammered",
+      "link": "https://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered/",
+      "source": "Ars Technica Tech",
+      "category": "cs",
+      "summary": "The NemesIIS fallout is still very much in play.",
+      "published": "2026-12-14T21:38:06+00:00",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2023/09/code-vulnerability-security-1000x648.jpg"
+    },
+    {
       "title": "These are the best new openings coming to London in January – from weird and wonderful pizza to Paris-famous lobster rolls",
       "link": "https://secretldn.com/new-openings-restaurants-london-january-2027/",
       "source": "Secret London",
@@ -3429,6 +3818,24 @@
       "image": null
     },
     {
+      "title": "VMware now requires “entitlement-verified logins” to access support articles",
+      "link": "https://arstechnica.com/information-technology/2026/12/vmware-now-requires-entitlement-verified-logins-to-access-support-articles/",
+      "source": "Ars Technica Tech",
+      "category": "cs",
+      "summary": "This will boost \"platform security,\" Broadcom tells Ars.",
+      "published": "2026-12-11T21:21:37+00:00",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/02/GettyImages-2188662122-1024x648.jpg"
+    },
+    {
+      "title": "Sanctioned Exchange Cryptomus Rebrands, Embraces Botnet Model",
+      "link": "https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/",
+      "source": "Krebs on Security",
+      "category": "cybersecurity",
+      "summary": "Cryptomus, a cybercrime-friendly cryptocurrency exchange recently sanctioned by the United Kingdom for processing billions of dollars in transactions benefiting Russian banks, is now undertaking its fifth reincarnation. In the weeks since…",
+      "published": "2026-12-11T13:07:34+00:00",
+      "image": null
+    },
+    {
       "title": "This metal normally needs 1,800°F to restructure. Researchers did it at room temperature",
       "link": "https://www.sciencedaily.com/releases/2026/12/261209060230.htm",
       "source": "ScienceDaily CS",
@@ -3436,6 +3843,24 @@
       "summary": "Researchers accidentally discovered that a tiny diamond tip can restructure an extremely heat-resistant metal at room temperature, accomplishing what normally requires intense heat. The breakthrough could unlock new ways to repair…",
       "published": "2026-12-11T11:50:52+00:00",
       "image": null
+    },
+    {
+      "title": "The passport data of world leaders was exposed by flaws in border systems",
+      "link": "https://arstechnica.com/security/2026/12/the-passport-data-of-world-leaders-was-exposed-by-flaws-in-border-systems/",
+      "source": "Ars Technica Security",
+      "category": "cybersecurity",
+      "summary": "Sensitive data of millions of travelers exposed, including gov. officials, top execs, celebrities.",
+      "published": "2026-12-11T11:00:59+00:00",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-74618124-1152x648.jpg"
+    },
+    {
+      "title": "Critical Windows vulnerability is under mass exploitation by a hacker free-for-all",
+      "link": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/",
+      "source": "Ars Technica Tech",
+      "category": "cs",
+      "summary": "Thousands of organizations have already been hit by NemesIIS exploits. Many may not know it.",
+      "published": "2026-12-10T21:02:53+00:00",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2023/07/exploit-vulnerability-security-1-500x500.jpg"
     },
     {
       "title": "Clouds Have Inspired Great Artists for Centuries. This Photographer Turned His Snapshots of Them Into Stunning Self-Portraits",
@@ -3474,6 +3899,15 @@
       "image": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202612/MIT-TheseusNetwork-01-press.jpg?itok=nN4Q4a_9"
     },
     {
+      "title": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
+      "link": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
+      "source": "Krebs on Security",
+      "category": "cybersecurity",
+      "summary": "Microsoft today released updates to plug more than 1,300 security holes in Windows and related software, the second-largest Patch Tuesday ever for Redmond. The software giant also warned that attackers are exploiting a critical, as-yet…",
+      "published": "2026-12-09T00:42:14+00:00",
+      "image": null
+    },
+    {
       "title": "Where to spend New Year’s Eve 2026 in Manchester: From a 23rd-floor skyline Champagne party and dinosaur family raves to a 10am warehouse blowout",
       "link": "https://secretmanchester.com/new-years-eve-events-parties-manchester/",
       "source": "Secret Manchester",
@@ -3490,6 +3924,15 @@
       "summary": "Our favorite titles this year stretch our understanding of the human experience",
       "published": "2026-12-04T13:00:00+00:00",
       "image": "https://th-thumbnailer.cdn-si-edu.com/5ASl18AeIGoQo0DH-JBDCFR-HFg=/420x240/filters:focal(750x500:751x501)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/89/77/897732d1-504f-47a8-ae92-56019194afa0/booklist-2026-photography-v2.jpg"
+    },
+    {
+      "title": "Lawmakers Probe Data Security at ID Verification Firms",
+      "link": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
+      "source": "Krebs on Security",
+      "category": "cybersecurity",
+      "summary": "Lawmakers in the House and Senate are investigating the data security and privacy practices of leading ID verification companies, following the recent data breach at IDScan.net that exposed digital scans of more than 153 million drivers…",
+      "published": "2026-12-02T15:17:48+00:00",
+      "image": null
     },
     {
       "title": "With a Counterexample, Mathematicians Show That It’s an Unfair World",

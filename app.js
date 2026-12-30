@@ -8,8 +8,9 @@
     anthropology: "Anthropology",
     philosophy: "Philosophy",
     sociology: "Sociology",
-    cs: "Computer Science",
+    cs: "General CS",
     ai: "AI",
+    cybersecurity: "Cybersecurity",
     classics: "Classics",
     edinburgh: "Edinburgh",
     glasgow: "Glasgow",
@@ -31,7 +32,7 @@
 
   const CATEGORY_GROUPS = {
     wikipedia: ["on-this-day", "dyk", "tfa", "potd", "mostread"],
-    cs: ["cs", "ai"],
+    cs: ["cs", "ai", "cybersecurity"],
     uk: ["uk", "england", "scotland", "edinburgh", "glasgow"],
     italy: ["italy", "south-marche"],
     events: ["events-edinburgh", "events-glasgow", "events-manchester", "events-london"],
