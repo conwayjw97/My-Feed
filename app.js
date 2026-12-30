@@ -193,10 +193,18 @@
     return link;
   }
 
+  function matchesCategory(itemCategory, selected) {
+    if (selected === "all") return true;
+    if (selected.startsWith("group:")) {
+      const group = selected.slice(6);
+      const cats = CATEGORY_GROUPS[group] || [];
+      return cats.includes(itemCategory);
+    }
+    return itemCategory === selected;
+  }
+
   function renderSourceFilters(items) {
-    const relevant = state.category === "all"
-      ? items
-      : items.filter((item) => item.category === state.category);
+    const relevant = items.filter((item) => matchesCategory(item.category, state.category));
 
     const sources = Array.from(new Set(relevant.map((item) => item.source))).sort();
     els.sourceFilters.innerHTML = "";
@@ -261,8 +269,8 @@
       const total = cats.reduce((sum, c) => sum + (categoryCounts[c] || 0), 0);
       const groupEl = document.getElementById(`count-group-${group}`);
       if (groupEl) {
-        const isGroupActive = cats.includes(state.category);
-        groupEl.textContent = String(isGroupActive ? (categoryCounts[state.category] || 0) : total);
+        const isSubActive = cats.includes(state.category);
+        groupEl.textContent = String(isSubActive ? (categoryCounts[state.category] || 0) : total);
       }
     });
 
@@ -271,7 +279,7 @@
     // Filter
     const q = state.query.trim().toLowerCase();
     const filtered = items.filter((item) => {
-      if (state.category !== "all" && item.category !== state.category) return false;
+      if (!matchesCategory(item.category, state.category)) return false;
       if (state.source !== "all" && item.source !== state.source) return false;
       if (q) {
         const haystack = `${item.title} ${item.summary} ${item.source} ${item.category}`.toLowerCase();
@@ -307,10 +315,11 @@
       const cats = CATEGORY_GROUPS[group] || [];
       const trigger = dd.querySelector(".dropdown-trigger");
       const label = dd.querySelector(".dropdown-label");
-      const isActive = cats.includes(state.category);
-      trigger.classList.toggle("active", isActive);
+      const isGroupSelected = state.category === `group:${group}`;
+      const isSubActive = cats.includes(state.category);
+      trigger.classList.toggle("active", isGroupSelected || isSubActive);
       const baseLabel = GROUP_LABELS[group] || group;
-      if (isActive && state.category !== group) {
+      if (isSubActive && state.category !== group) {
         label.textContent = `${baseLabel} › ${CATEGORY_LABELS[state.category] || state.category}`;
       } else {
         label.textContent = baseLabel;
@@ -341,15 +350,27 @@
     });
 
     els.dropdowns.forEach((dd) => {
+      const group = dd.dataset.group;
       const trigger = dd.querySelector(".dropdown-trigger");
+      const caret = dd.querySelector(".caret");
+
+      // Clicking the caret toggles the dropdown menu (handy on mobile/touch)
+      if (caret) {
+        caret.addEventListener("click", (e) => {
+          e.stopPropagation();
+          const isOpen = dd.classList.contains("open");
+          closeAllDropdowns();
+          if (!isOpen) {
+            dd.classList.add("open");
+            trigger.setAttribute("aria-expanded", "true");
+          }
+        });
+      }
+
+      // Clicking the main tab jumps straight to all items in that group
       trigger.addEventListener("click", (e) => {
         e.stopPropagation();
-        const isOpen = dd.classList.contains("open");
-        closeAllDropdowns();
-        if (!isOpen) {
-          dd.classList.add("open");
-          trigger.setAttribute("aria-expanded", "true");
-        }
+        selectCategory(`group:${group}`);
       });
     });
 
