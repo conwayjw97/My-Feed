@@ -36,6 +36,12 @@
   --accent-scotland-bg: #e2eaf6;
   --accent-uk: #3d4859;
   --accent-uk-bg: #e8ecf1;
+  --accent-europe: #214a8a;
+  --accent-europe-bg: #e4ecf7;
+  --accent-us: #2f4369;
+  --accent-us-bg: #e6ebf2;
+  --accent-east-asia: #8a3a22;
+  --accent-east-asia-bg: #f6e7e2;
   --accent-england: #8c2d3a;
   --accent-england-bg: #f5e5e7;
   --accent-italy: #245c36;
@@ -89,6 +95,12 @@
   --accent-scotland-bg: #1b2638;
   --accent-uk: #b2bfd1;
   --accent-uk-bg: #242830;
+  --accent-europe: #8eb5f2;
+  --accent-europe-bg: #1c273a;
+  --accent-us: #9db7e6;
+  --accent-us-bg: #1d2536;
+  --accent-east-asia: #ed9b82;
+  --accent-east-asia-bg: #33201b;
   --accent-england: #e89ca6;
   --accent-england-bg: #331f22;
   --accent-italy: #84cf9c;
@@ -660,6 +672,21 @@ body {
 .badge.uk {
   color: var(--accent-uk);
   background: var(--accent-uk-bg);
+}
+
+.badge.europe {
+  color: var(--accent-europe);
+  background: var(--accent-europe-bg);
+}
+
+.badge.us {
+  color: var(--accent-us);
+  background: var(--accent-us-bg);
+}
+
+.badge.east-asia {
+  color: var(--accent-east-asia);
+  background: var(--accent-east-asia-bg);
 }
 
 .badge.england {

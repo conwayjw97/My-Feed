@@ -356,6 +356,84 @@ FEEDS: list[dict[str, str]] = [
         "category": "uk",
         "url": "https://www.theguardian.com/uk-news/rss",
     },
+    # Europe
+    {
+        "source": "BBC Europe",
+        "category": "europe",
+        "url": "https://feeds.bbci.co.uk/news/world/europe/rss.xml",
+    },
+    {
+        "source": "The Guardian Europe",
+        "category": "europe",
+        "url": "https://www.theguardian.com/world/europe-news/rss",
+    },
+    {
+        "source": "Euronews",
+        "category": "europe",
+        "url": "https://www.euronews.com/rss?format=mrss&level=theme&name=news",
+    },
+    {
+        "source": "DW Europe",
+        "category": "europe",
+        "url": "https://rss.dw.com/rdf/rss-en-eu",
+    },
+    {
+        "source": "France 24 Europe",
+        "category": "europe",
+        "url": "https://www.france24.com/en/europe/rss",
+    },
+    # US
+    {
+        "source": "BBC US & Canada",
+        "category": "us",
+        "url": "https://feeds.bbci.co.uk/news/world/us_and_canada/rss.xml",
+    },
+    {
+        "source": "The Guardian US",
+        "category": "us",
+        "url": "https://www.theguardian.com/us-news/rss",
+    },
+    {
+        "source": "NPR News",
+        "category": "us",
+        "url": "https://feeds.npr.org/1001/rss.xml",
+    },
+    {
+        "source": "PBS NewsHour",
+        "category": "us",
+        "url": "https://www.pbs.org/newshour/feeds/rss/nation",
+    },
+    # East Asia
+    {
+        "source": "SCMP Asia",
+        "category": "east-asia",
+        "url": "https://www.scmp.com/rss/3/feed",
+    },
+    {
+        "source": "SCMP China",
+        "category": "east-asia",
+        "url": "https://www.scmp.com/rss/4/feed",
+    },
+    {
+        "source": "BBC Asia",
+        "category": "east-asia",
+        "url": "https://feeds.bbci.co.uk/news/world/asia/rss.xml",
+    },
+    {
+        "source": "The Guardian Asia",
+        "category": "east-asia",
+        "url": "https://www.theguardian.com/world/asia/rss",
+    },
+    {
+        "source": "CNA Asia",
+        "category": "east-asia",
+        "url": "https://www.channelnewsasia.com/api/v1/rss-outbound-feed?_format=xml&category=6511",
+    },
+    {
+        "source": "Japan Times",
+        "category": "east-asia",
+        "url": "https://www.japantimes.co.jp/feed/",
+    },
     # Italy
     {
         "source": "ANSA Italy",
