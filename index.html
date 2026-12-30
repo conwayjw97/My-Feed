@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="light dark">
   <title>My Feed</title>
-  <link rel="stylesheet" href="styles.css?v=13">
+  <link rel="stylesheet" href="styles.css?v=14">
 </head>
 <body>
   <div class="page">
@@ -175,10 +175,16 @@
           </div>
         </div>
 
-        <label class="search-wrap" aria-label="Search headlines">
-          <span class="search-icon" aria-hidden="true">⌕</span>
-          <input id="search-input" type="search" placeholder="Search headlines or sources…" autocomplete="off">
-        </label>
+        <div class="toolbar-right">
+          <div class="sort-toggle" role="group" aria-label="Sort order">
+            <button id="sort-for-you" class="sort-btn active" type="button" data-sort="for-you" title="Rank by freshness + what you click on">For You</button>
+            <button id="sort-latest" class="sort-btn" type="button" data-sort="latest" title="Strict newest-first order">Latest</button>
+          </div>
+          <label class="search-wrap" aria-label="Search headlines">
+            <span class="search-icon" aria-hidden="true">⌕</span>
+            <input id="search-input" type="search" placeholder="Search headlines or sources…" autocomplete="off">
+          </label>
+        </div>
       </nav>
     </header>
 
@@ -197,12 +203,15 @@
       <div id="sources-summary" class="sources-summary"></div>
       <p class="footer-note">
         Curated from open, non-paywalled RSS feeds. Automatically refreshes via GitHub Actions when hosted on GitHub Pages.
+        <span class="footer-sep">·</span>
+        <span id="taste-status">Personalization stored locally on this device.</span>
+        <button id="reset-taste" class="link-btn" type="button">Reset taste</button>
       </p>
     </footer>
   </div>
 
   <!-- Local fallback data so index.html works directly via file:// without a server -->
-  <script src="data/feeds.js?v=13"></script>
-  <script src="app.js?v=13"></script>
+  <script src="data/feeds.js?v=14"></script>
+  <script src="app.js?v=14"></script>
 </body>
 </html>

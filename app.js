@@ -46,11 +46,141 @@
     events: "Events",
   };
 
+  const PREFS_KEY = "myfeed-prefs-v1";
+  const SORT_KEY = "myfeed-sort-v1";
+  const HALF_LIFE_DAYS = 14;
+  const STOP_WORDS = new Set([
+    "about", "after", "again", "against", "among", "around", "because", "before",
+    "being", "between", "could", "during", "every", "first", "found", "from",
+    "have", "here", "into", "just", "know", "like", "make", "many", "more",
+    "most", "near", "news", "next", "only", "other", "over", "said", "says",
+    "should", "show", "some", "still", "such", "take", "than", "that", "their",
+    "them", "then", "there", "these", "they", "this", "those", "through", "time",
+    "today", "under", "very", "want", "were", "what", "when", "where", "which",
+    "while", "will", "with", "would", "year", "years", "your",
+  ]);
+
+  function emptyPrefs() {
+    return {
+      updatedAt: Date.now(),
+      categories: {},
+      sources: {},
+      keywords: {},
+      clickedLinks: {},
+      totalClicks: 0,
+      totalTabViews: 0,
+    };
+  }
+
+  function loadPrefs() {
+    try {
+      const raw = localStorage.getItem(PREFS_KEY);
+      if (!raw) return emptyPrefs();
+      const parsed = JSON.parse(raw);
+      const prefs = { ...emptyPrefs(), ...parsed };
+      // Apply gentle exponential time decay since last save
+      const elapsedDays = Math.max(0, (Date.now() - (prefs.updatedAt || Date.now())) / 86400000);
+      if (elapsedDays > 0.25) {
+        const decay = Math.pow(0.5, elapsedDays / HALF_LIFE_DAYS);
+        ["categories", "sources", "keywords"].forEach((bucket) => {
+          Object.keys(prefs[bucket] || {}).forEach((k) => {
+            const next = prefs[bucket][k] * decay;
+            if (next < 0.05) {
+              delete prefs[bucket][k];
+            } else {
+              prefs[bucket][k] = next;
+            }
+          });
+        });
+        // Prune clickedLinks older than 21 days
+        const cutoff = Date.now() - 21 * 86400000;
+        Object.keys(prefs.clickedLinks || {}).forEach((url) => {
+          if (prefs.clickedLinks[url] < cutoff) delete prefs.clickedLinks[url];
+        });
+        prefs.updatedAt = Date.now();
+        savePrefs(prefs);
+      }
+      return prefs;
+    } catch (_) {
+      return emptyPrefs();
+    }
+  }
+
+  function savePrefs(prefs) {
+    try {
+      prefs.updatedAt = Date.now();
+      localStorage.setItem(PREFS_KEY, JSON.stringify(prefs));
+    } catch (_) {
+      // Storage disabled or quota exceeded; ignore gracefully
+    }
+  }
+
+  function extractKeywords(title) {
+    if (!title) return [];
+    const tokens = title.toLowerCase().match(/[a-z]{4,}/g) || [];
+    const unique = new Set();
+    tokens.forEach((t) => {
+      if (!STOP_WORDS.has(t)) unique.add(t);
+    });
+    return Array.from(unique).slice(0, 8);
+  }
+
+  function recordCategoryView(cat) {
+    if (!cat || cat === "all") return;
+    if (cat.startsWith("group:")) {
+      const cats = CATEGORY_GROUPS[cat.slice(6)] || [];
+      cats.forEach((c) => {
+        state.prefs.categories[c] = (state.prefs.categories[c] || 0) + 0.5;
+      });
+    } else {
+      state.prefs.categories[cat] = (state.prefs.categories[cat] || 0) + 1;
+    }
+    state.prefs.totalTabViews = (state.prefs.totalTabViews || 0) + 1;
+    savePrefs(state.prefs);
+    updateTasteStatus();
+  }
+
+  function recordArticleClick(item) {
+    if (!item || !item.link) return;
+    state.prefs.categories[item.category] = (state.prefs.categories[item.category] || 0) + 3;
+    state.prefs.sources[item.source] = (state.prefs.sources[item.source] || 0) + 2.5;
+    extractKeywords(item.title).forEach((kw) => {
+      state.prefs.keywords[kw] = (state.prefs.keywords[kw] || 0) + 1;
+    });
+    state.prefs.clickedLinks[item.link] = Date.now();
+    state.prefs.totalClicks = (state.prefs.totalClicks || 0) + 1;
+    savePrefs(state.prefs);
+    updateTasteStatus();
+  }
+
+  function scoreItem(item) {
+    const pubMs = item.published ? new Date(item.published).getTime() : 0;
+    const ageHours = pubMs > 0 ? Math.max(0, (Date.now() - pubMs) / 3600000) : 72;
+    // Recency base score: decays smoothly over hours/days
+    const recencyScore = Math.max(0, 12 - Math.log1p(ageHours) * 2.1);
+
+    // Personalization boost (log-scaled so no single category/source monopolizes)
+    const catScore = Math.log1p(state.prefs.categories[item.category] || 0) * 1.4;
+    const srcScore = Math.log1p(state.prefs.sources[item.source] || 0) * 1.25;
+    let kwScore = 0;
+    extractKeywords(item.title).forEach((kw) => {
+      kwScore += Math.log1p(state.prefs.keywords[kw] || 0) * 0.45;
+    });
+    kwScore = Math.min(kwScore, 3.0);
+
+    // Slightly nudge already-clicked articles down so fresh unread items surface
+    const readPenalty = state.prefs.clickedLinks[item.link] ? -2.2 : 0;
+
+    return recencyScore + catScore + srcScore + kwScore + readPenalty;
+  }
+
   const state = {
     data: null,
     category: "all",
     source: "all",
     query: "",
+    sort: localStorage.getItem(SORT_KEY) === "latest" ? "latest" : "for-you",
+    prefs: loadPrefs(),
   };
 
   const els = {
@@ -62,13 +192,28 @@
     dropdowns: Array.from(document.querySelectorAll(".tab-dropdown")),
     dropdownItems: Array.from(document.querySelectorAll(".dropdown-item[data-category]")),
     countAll: document.getElementById("count-all"),
+    sortForYou: document.getElementById("sort-for-you"),
+    sortLatest: document.getElementById("sort-latest"),
     searchInput: document.getElementById("search-input"),
     sourceFilters: document.getElementById("source-filters"),
     articlesGrid: document.getElementById("articles-grid"),
     emptyState: document.getElementById("empty-state"),
     resetFilters: document.getElementById("reset-filters"),
     sourcesSummary: document.getElementById("sources-summary"),
+    tasteStatus: document.getElementById("taste-status"),
+    resetTaste: document.getElementById("reset-taste"),
   };
+
+  function updateTasteStatus() {
+    if (!els.tasteStatus) return;
+    const clicks = state.prefs.totalClicks || 0;
+    const tabs = state.prefs.totalTabViews || 0;
+    if (clicks === 0 && tabs === 0) {
+      els.tasteStatus.textContent = "Personalization learns locally as you click.";
+    } else {
+      els.tasteStatus.textContent = `Personalized from ${clicks} article click${clicks === 1 ? "" : "s"} & ${tabs} tab visit${tabs === 1 ? "" : "s"} (local to this browser).`;
+    }
+  }
 
   function initTheme() {
     const saved = localStorage.getItem("digest-theme");
@@ -134,10 +279,21 @@
 
   function createCard(item, { featured = false } = {}) {
     const link = document.createElement("a");
-    link.className = featured ? "card featured" : "card";
+    const isRead = Boolean(state.prefs.clickedLinks[item.link]);
+    link.className = (featured ? "card featured" : "card") + (isRead ? " read" : "");
     link.href = item.link;
     link.target = "_blank";
     link.rel = "noopener noreferrer";
+    link.addEventListener("click", () => {
+      recordArticleClick(item);
+      link.classList.add("read");
+    });
+    link.addEventListener("auxclick", (e) => {
+      if (e.button === 1) {
+        recordArticleClick(item);
+        link.classList.add("read");
+      }
+    });
 
     if (item.image) {
       const imgWrap = document.createElement("div");
@@ -295,6 +451,12 @@
       return true;
     });
 
+    if (state.sort === "for-you") {
+      filtered.sort((a, b) => scoreItem(b) - scoreItem(a));
+    } else {
+      filtered.sort((a, b) => (b.published || "").localeCompare(a.published || ""));
+    }
+
     renderSourceFilters(items);
 
     els.articlesGrid.innerHTML = "";
@@ -342,14 +504,45 @@
     });
   }
 
-  function selectCategory(cat) {
+  function selectCategory(cat, { track = true } = {}) {
     state.category = cat;
     state.source = "all";
+    if (track) recordCategoryView(cat);
     closeAllDropdowns();
     render();
   }
 
+  function updateSortButtons() {
+    if (els.sortForYou) els.sortForYou.classList.toggle("active", state.sort === "for-you");
+    if (els.sortLatest) els.sortLatest.classList.toggle("active", state.sort === "latest");
+  }
+
   function wireEvents() {
+    if (els.sortForYou) {
+      els.sortForYou.addEventListener("click", () => {
+        state.sort = "for-you";
+        localStorage.setItem(SORT_KEY, state.sort);
+        updateSortButtons();
+        render();
+      });
+    }
+    if (els.sortLatest) {
+      els.sortLatest.addEventListener("click", () => {
+        state.sort = "latest";
+        localStorage.setItem(SORT_KEY, state.sort);
+        updateSortButtons();
+        render();
+      });
+    }
+    if (els.resetTaste) {
+      els.resetTaste.addEventListener("click", () => {
+        state.prefs = emptyPrefs();
+        savePrefs(state.prefs);
+        updateTasteStatus();
+        render();
+      });
+    }
+
     els.directTabs.forEach((tab) => {
       tab.addEventListener("click", () => {
         selectCategory(tab.dataset.category || "all");
@@ -426,6 +619,8 @@
   async function init() {
     initTheme();
     els.todayDate.textContent = formatToday();
+    updateSortButtons();
+    updateTasteStatus();
     wireEvents();
 
     state.data = await loadData();
