@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2027-01-01T01:46:04.348941+00:00",
-  "totalItems": 567,
+  "updatedAt": "2027-01-01T09:03:46.651255+00:00",
+  "totalItems": 569,
   "sources": [
     {
       "source": "BBC Business",
@@ -125,8 +125,9 @@
       "source": "BrooklynVegan",
       "category": "music",
       "url": "https://www.brooklynvegan.com/feed/",
-      "ok": true,
-      "count": 6
+      "ok": false,
+      "error": "HTTP Error 403: Forbidden",
+      "count": 0
     },
     {
       "source": "Stereogum",
@@ -421,14 +422,14 @@
       "category": "uk",
       "url": "https://feeds.bbci.co.uk/news/uk/rss.xml",
       "ok": true,
-      "count": 5
+      "count": 3
     },
     {
       "source": "The Guardian UK",
       "category": "uk",
       "url": "https://www.theguardian.com/uk-news/rss",
       "ok": true,
-      "count": 4
+      "count": 6
     },
     {
       "source": "BBC Europe",
@@ -666,10 +667,604 @@
       "category": "dyk",
       "url": "https://en.wikipedia.org/api/rest_v1/feed/featured/",
       "ok": true,
-      "count": 11
+      "count": 19
     }
   ],
   "items": [
+    {
+      "title": "Crowds fill Times Square as New York welcomes 2027 with ball drop",
+      "link": "https://www.euronews.com/video/2027/01/01/crowds-fill-times-square-as-new-york-welcomes-2027-with-ball-drop",
+      "source": "Euronews",
+      "category": "europe",
+      "summary": "New York's Times Square welcomed 2027 with the famous ball drop, music from Train and Carly Rae Jepsen, and extra security amid Iran war concerns.",
+      "published": "2027-01-01T09:00:21+00:00",
+      "image": "https://images.euronews.com/articles/stories/10/05/47/22/696x392_cmsv2_068bf158-af69-5a2d-8f50-07dde9037001-10054722.jpg"
+    },
+    {
+      "title": "How royal authority became central to Malaysia’s Anwar-Umno rift",
+      "link": "https://www.scmp.com/week-asia/politics/article/3380040/how-royal-authority-became-central-malaysias-anwar-umno-rift",
+      "source": "SCMP Asia",
+      "category": "east-asia",
+      "summary": "The deepening rift within Malaysia’s government has turned royal authority into a competing source of political legitimacy for Prime Minister Anwar Ibrahim and his embattled coalition partner Umno, complicating efforts to reconcile…",
+      "published": "2027-01-01T09:00:18+00:00",
+      "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2027/01/01/b81eca95-cb3a-47b3-99df-6053f4328eee_7ed6baa2.jpg?itok=MCfqmQNJ&v=1798786647"
+    },
+    {
+      "title": "Vous et Nous by Brigitte Fontaine & Areski Belkacem at 50",
+      "link": "https://thequietus.com/opinion-and-essays/anniversary/brigitte-fontaine-areski-vous-et-nous-review/",
+      "source": "The Quietus",
+      "category": "music",
+      "summary": "Jeremy Allen on the long tail of the future-heralding, countercultural gem which initially slipped between the cracks on release half a century ago From chanson to chaabi, freak folk to free jazz, one of the great joys of Brigitte…",
+      "published": "2027-01-01T09:00:00+00:00",
+      "image": "https://thequietus.com/app/uploads/2026/12/vous-et-nous.avif"
+    },
+    {
+      "title": "Manchester Central Library’s Roman Pantheon architecture",
+      "link": "https://secretmanchester.com/manchester-central-librarys-roman-pantheon-architecture/",
+      "source": "Secret Manchester",
+      "category": "events-manchester",
+      "summary": "The post Manchester Central Library’s Roman Pantheon architecture appeared first on Secret Manchester .",
+      "published": "2027-01-01T09:00:00+00:00",
+      "image": null
+    },
+    {
+      "title": "Vento forte nelle Marche, 30 interventi dei Vigili del fuoco",
+      "link": "https://www.ansa.it/marche/notizie/2027/01/01/vento-forte-nelle-marche-30-interventi-dei-vigili-del-fuoco_f51a5c42-1b2f-43ba-883b-11b46c589929.html",
+      "source": "ANSA Marche",
+      "category": "south-marche",
+      "summary": "Tra l'Anconetano e il Maceratese. Oggi allerta arancione per le zone interne della regione",
+      "published": "2027-01-01T08:53:37+00:00",
+      "image": null
+    },
+    {
+      "title": "Storm Eric ushers in UK new year with snow, ice and wind warnings",
+      "link": "https://www.theguardian.com/uk-news/2027/jan/01/storm-eric-ushers-in-uk-new-year-with-snow-ice-and-wind-warnings",
+      "source": "The Guardian Scotland",
+      "category": "scotland",
+      "summary": "Snow expected in parts of Wales, Midlands and southern England, with ice warnings covering much of Scotland Weather warnings are in place across parts of the UK as Storm Eric is forecast to bring heavy rain, strong winds and snow on New…",
+      "published": "2027-01-01T08:45:36+00:00",
+      "image": "https://i.guim.co.uk/img/media/084a90b0b31a0a7b7a38dd8a2c6918603bcff5f8/270_0_2834_2268/master/2834.jpg?width=700&quality=85&auto=format&fit=max&s=cc64cef7cc1302a4d3dfea582f4f90ef"
+    },
+    {
+      "title": "More than 2,400 swimmers brave icy North Sea in Denmark's New Year swim",
+      "link": "https://www.euronews.com/video/2027/01/01/more-than-2400-swimmers-brave-icy-north-sea-in-denmarks-new-year-swim",
+      "source": "Euronews",
+      "category": "europe",
+      "summary": "More than 2,400 swimmers in colourful costumes plunged into Denmark’s icy North Sea at Søndervig for a festive New Year dip watched by 3,000 spectators.",
+      "published": "2027-01-01T08:31:34+00:00",
+      "image": "https://images.euronews.com/articles/stories/10/05/46/61/696x392_cmsv2_26958db1-de5c-5919-b887-da02f6fa0a2e-10054661.jpg"
+    },
+    {
+      "title": "Storm Eric brings snow and strong winds on New Year's Day",
+      "link": "https://www.bbc.co.uk/weather/articles/crvgg8jelg1xo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC England",
+      "category": "england",
+      "summary": "Some snow, ice and strong winds are in the forecast as people celebrate the new year.",
+      "published": "2027-01-01T08:26:42+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/acee/live/985efa30-053a-11f2-857b-116d6e26972c.jpg"
+    },
+    {
+      "title": "Missing man's family deserve answers, say police",
+      "link": "https://www.bbc.co.uk/news/articles/c6e3398q3x38o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC England",
+      "category": "england",
+      "summary": "The probe into the disappearance of Mohammed Riaz Noor continues.",
+      "published": "2027-01-01T08:08:28+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ca29/live/bf198830-02be-11f2-b462-6bbda1ac84cb.jpg"
+    },
+    {
+      "title": "April local elections to test resilience of Takaichi and ruling bloc",
+      "link": "https://www.japantimes.co.jp/news/2027/01/01/japan/politics/spring-local-elections/",
+      "source": "Japan Times",
+      "category": "east-asia",
+      "summary": "Voters' financial woes are seen as a key issue, but attention may fall on the challenges surrounding more foreign nationals in the country.",
+      "published": "2027-01-01T08:08:00+00:00",
+      "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2027/01/01/thumbs/400x400/580957.jpg"
+    },
+    {
+      "title": "Will the Iran war end in 2027? Why experts see a prolonged standoff",
+      "link": "https://www.cnbc.com/2027/01/01/will-the-iran-war-end-in-2027.html",
+      "source": "CNBC",
+      "category": "finance",
+      "summary": "A June deal unraveled. The U.S. and Iran are at odds over sanctions and a naval blockade, and analysts differ on the prospects for a ceasefire in 2027",
+      "published": "2027-01-01T08:05:30+00:00",
+      "image": null
+    },
+    {
+      "title": "‘I’ve completely stopped using the oven’: how British households cope with ever-higher energy bills",
+      "link": "https://www.theguardian.com/money/2027/jan/01/how-readers-cope-with-ever-higher-energy-bills",
+      "source": "The Guardian UK",
+      "category": "uk",
+      "summary": "Even before the 26% Ofgem price cap rise some people were finding normal activities such as cooking and putting on the heating out of reach Energy bills for millions of British households are due to leap from Friday, as the Ofgem price cap…",
+      "published": "2027-01-01T08:00:14+00:00",
+      "image": "https://i.guim.co.uk/img/media/3538c16a1da34a9eecac3a188917c025d7a29d4b/642_23_6172_4940/master/6172.jpg?width=700&quality=85&auto=format&fit=max&s=c0cf52d6883ced3942ea1fe5c83c2001"
+    },
+    {
+      "title": "UK launches tariffs on high-carbon imports to level playing field for domestic firms",
+      "link": "https://www.theguardian.com/environment/2027/jan/01/uk-launches-tariffs-on-high-carbon-imports",
+      "source": "The Guardian UK",
+      "category": "uk",
+      "summary": "Green levies will initially cover aluminium, cement, fertiliser, hydrogen, iron and steel High-carbon goods imported into the UK are to face financial penalties for the first time, based on their impact on the climate. However, some…",
+      "published": "2027-01-01T08:00:13+00:00",
+      "image": "https://i.guim.co.uk/img/media/990c6efcbd756384530aa2d46fdff72bd1edc1b7/960_0_4566_3656/master/4566.jpg?width=700&quality=85&auto=format&fit=max&s=a789bd22f02010f6efa5b2d27cd6732d"
+    },
+    {
+      "title": "Catholic Pirates and Greek Merchants: A Maritime History of the Mediterranean",
+      "link": "https://www.worldhistory.org/review/575/catholic-pirates-and-greek-merchants-a-maritime-hi/",
+      "source": "World History Encyclopedia",
+      "category": "history",
+      "summary": "\"Catholic Pirates and Greek Merchants\" is worth recommending for its revisionist perspective on early modern Mediterranean history. It defies the so-called early secularization of the region that examines the role of religious identities…",
+      "published": "2027-01-01T08:00:08+00:00",
+      "image": "https://pup-assets.imgix.net/onix/images/9780691141978.jpg?w=410&auto=format"
+    },
+    {
+      "title": "In 1958, work began on a reservoir that would swallow a Rochdale village of 46 houses; 68 years later, a plaque on the dam wall is the only reminder of it",
+      "link": "https://secretmanchester.com/greenbooth-reservoir-rochdale-drowned-village-greater-manchester/",
+      "source": "Secret Manchester",
+      "category": "events-manchester",
+      "summary": "How Greenbooth village disappeared under the water Walking around the Naden Valley reservoirs Read more: Britain’s best countryside pub for winter walkers is just 1 hour from Manchester, with 497 nearby trails and over 90% four-star-plus…",
+      "published": "2027-01-01T08:00:00+00:00",
+      "image": null
+    },
+    {
+      "title": "More than 30 dead and dozens missing in Kashmir avalanche that buried village",
+      "link": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Asia",
+      "category": "east-asia",
+      "summary": "The death toll is expected to go up as rescue operations at the remote village in Gurez valley enter the second day.",
+      "published": "2027-01-01T07:50:49+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3035/live/1e112a10-0584-11f2-aa76-ddabb8e2293b.jpg"
+    },
+    {
+      "title": "Trump says US working to get stranded Americans out of Cuba",
+      "link": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC US & Canada",
+      "category": "us",
+      "summary": "The US president said he had been briefed on Israeli intelligence that Cuba could target his Florida estate - though Israel's former prime minister has denied knowledge of this.",
+      "published": "2027-01-01T07:43:07+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ad9a/live/dbf4e3e0-0562-11f2-a92c-210c80b6c0cc.jpg"
+    },
+    {
+      "title": "How a drunk neighbour inspired a 90s classic",
+      "link": "https://www.bbc.co.uk/news/articles/cmly7dg41yl5o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC England",
+      "category": "england",
+      "summary": "How the Chumbawamba song Tubthumping, released 30 years ago this year, became a timeless anthem.",
+      "published": "2027-01-01T07:38:12+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d373/live/f79e8870-05b8-11f2-86e8-45d32d4a2c92.jpg"
+    },
+    {
+      "title": "Bollinger reveals how long your opened New Year's Eve Champagne really lasts",
+      "link": "https://www.manchestereveningnews.co.uk/whats-on/food-drink-news/bollinger-reveals-how-long-your-35119788",
+      "source": "MEN What's On",
+      "category": "events-manchester",
+      "summary": "Bollinger, one of the most prestigious Champagne houses, has shared its advice on how to preserve your opened bubbly into the new year",
+      "published": "2027-01-01T07:30:00+00:00",
+      "image": "https://i2-prod.manchestereveningnews.co.uk/news/article35119786.ece/ALTERNATES/s615/0_Cropped-Hand-Pouring-Champagne-In-Flute-From-Bottle-Over-Table.jpg"
+    },
+    {
+      "title": "Sober morning raves and book clubs for the people ditching alcohol",
+      "link": "https://www.bbc.co.uk/news/articles/ckedqn6g5xl3o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC England",
+      "category": "england",
+      "summary": "More people are turning away from alcohol and seeking alternative ways to connect socially.",
+      "published": "2027-01-01T07:19:39+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/aa90/live/e0998320-03a9-11f2-a41a-23ad6c33c3a9.png"
+    },
+    {
+      "title": "US planning commission approves Trump's DC golf course project despite public opposition",
+      "link": "https://www.euronews.com/2027/01/01/us-planning-commission-approves-trumps-dc-golf-course-project-despite-public-opposition",
+      "source": "Euronews",
+      "category": "europe",
+      "summary": "Trump's efforts to put his personal stamp on Washington have been met with multiple legal challenges, and groundbreaking for the 76-metre triumphal arch has been temporarily put on hold by two federal judges.",
+      "published": "2027-01-01T07:13:41+00:00",
+      "image": "https://images.euronews.com/articles/stories/10/05/46/20/696x392_cmsv2_3ef2feae-06c2-5558-a63d-5b544bd51a18-10054620.jpg"
+    },
+    {
+      "title": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
+      "link": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html",
+      "source": "The Hacker News",
+      "category": "cybersecurity",
+      "summary": "Foxit has disclosed that it has been the target of a coordinated cyber attack targeting its systems, including Foxit Admin Console, following reports of mass malicious sign-ins to FoxIT PDF SSO applications. \"Attackers exploited a…",
+      "published": "2027-01-01T07:02:29+00:00",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhuabpgWW_P8VyF_uVYeygyI5lNKB6wkjg_yOjtwMrpdc6TZ6ehnpPXfgOPgkR7RwYwOROtN96BbIF-UhxklIsOmjbRr5tBTpoByHb2_d5yvOCF7fyKUSUth9BgaH1Gz0bow2pF2TEQu0cp1mo8fxAT_2AJyLy0QWqmZWSW1_Tp9bHp6OXnU775w00e_xBI/s1600/1000136494.png"
+    },
+    {
+      "title": "Record numbers sought help with energy debt in 2026, says Citizens Advice",
+      "link": "https://www.theguardian.com/money/2027/jan/01/energy-debt-in-2026-citizens-advice-price-rise",
+      "source": "The Guardian UK",
+      "category": "uk",
+      "summary": "Charity ‘bracing’ for an increase in inquiries from those on prepayment meters after Friday’s price rise Energy bills jump: how to switch providers and is it worth it? A record number of people turned to Citizens Advice for help with…",
+      "published": "2027-01-01T07:00:14+00:00",
+      "image": "https://i.guim.co.uk/img/media/8b24427436e772250b7e4ae2b347a1bae80f49c8/286_0_2701_2162/master/2701.jpg?width=700&quality=85&auto=format&fit=max&s=67eab4369fd4416c6aa8c75fcc7e1586"
+    },
+    {
+      "title": "Death of doctor arrested over ‘poison’ liquor post revives rule-of-law debate in China",
+      "link": "https://www.scmp.com/news/china/politics/article/3380027/death-doctor-arrested-over-poison-liquor-post-revives-rule-law-debate-china",
+      "source": "SCMP China",
+      "category": "east-asia",
+      "summary": "Tan Qindong, a former Chinese anaesthesiologist whose arrest over a social media post sparked nationwide discussions on the limits of police power and free speech, died on Monday. He was 47. Tan’s wife, Liu Xuan, wrote on social media on…",
+      "published": "2027-01-01T07:00:14+00:00",
+      "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2027/01/01/0026c321-9572-412d-81f8-ced054b38eef_9eea3fb8.jpg?itok=UwmzjHLR&v=1798780748"
+    },
+    {
+      "title": "Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens",
+      "link": "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html",
+      "source": "The Hacker News",
+      "category": "cybersecurity",
+      "summary": "Business process automation platform Zapier has disclosed a security incident involving customer records and configuration data. The company said an unauthorized third-party used a Zapier team member's account to gain access to Looker, its…",
+      "published": "2027-01-01T06:54:38+00:00",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjjVjoQWi8FlRBkkjeN8NKIswsJIN4xUiOiyX9V6mW8OgmzB0Zks3szkC598MAU6al8hk6oDyTwPi2iQdDNUfEy8Y6WH6O1JZr3T0hFH8KIO4TiovIMmtNV87RYprSbvebXRpq5-LfZ_hbqVzJTmypkDlSGU_I6VknzGBvYoXaFI6kSM9R2phlKShonKA46/s1600/1000136492.jpg"
+    },
+    {
+      "title": "Two arrested after man dies in Slough triple stabbing",
+      "link": "https://www.bbc.co.uk/news/articles/cm4gg7g9n3v7o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC England",
+      "category": "england",
+      "summary": "Another man is in hospital in a serious condition, while a woman suffered injuries to an arm, police say.",
+      "published": "2027-01-01T06:39:10+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/66fa/live/bbcf3dc0-05b4-11f2-b3ed-6d760572a643.png"
+    },
+    {
+      "title": "Hackers race to weaponize recently discovered iOS vulnerabilities, researchers say",
+      "link": "https://www.japantimes.co.jp/business/2027/01/01/tech/hackers-ios-vulnerabilities/",
+      "source": "Japan Times",
+      "category": "east-asia",
+      "summary": "One exploit could steal web traffic data that might allow hackers to log into a target's accounts without a password or additional authentication.",
+      "published": "2027-01-01T06:30:00+00:00",
+      "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2027/01/01/thumbs/400x400/582037.jpg"
+    },
+    {
+      "title": "Six new flight routes launching from Manchester Airport in 2027 for your next holiday",
+      "link": "https://www.manchestereveningnews.co.uk/whats-on/whats-on-news/six-new-flight-routes-launching-35115790",
+      "source": "MEN What's On",
+      "category": "events-manchester",
+      "summary": "From beach getaways to the home of Lego, Manchester Airport is adding several new routes to its network in 2027 with flights by Jet2, TUI and more",
+      "published": "2027-01-01T06:28:18+00:00",
+      "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35115817.ece/ALTERNATES/s615/0_Bodrum-Turkey.jpg"
+    },
+    {
+      "title": "Over 30 Manchester events to look forward to in 2027 including Oasis, Parklife and the BRITs",
+      "link": "https://www.manchestereveningnews.co.uk/whats-on/whats-on-news/over-30-manchester-events-look-35089526",
+      "source": "MEN What's On",
+      "category": "events-manchester",
+      "summary": "Oasis, Parklife, Steps, the Darts Premier League and the G2O Leaders' Summit ensures there's literally something for everyone this year",
+      "published": "2027-01-01T06:28:05+00:00",
+      "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35090350.ece/ALTERNATES/s615/0_Oasis-Dont-Look-Back-in-Anger.jpg"
+    },
+    {
+      "title": "Rescuers search for avalanche survivors in Kashmir where dozens are feared dead",
+      "link": "https://www.scmp.com/news/asia/south-asia/article/3380034/rescuers-search-avalanche-survivors-kashmir-where-dozens-are-feared-dead",
+      "source": "SCMP Asia",
+      "category": "east-asia",
+      "summary": "Rescuers were searching through thick layers of snow Friday for survivors and bodies, a day after authorities in Indian-controlled Kashmir said at least 65 people were feared dead in an avalanche that buried a remote Himalayan village…",
+      "published": "2027-01-01T06:18:54+00:00",
+      "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2027/01/01/804a7814-800d-4dd6-a071-a9531727a2d5_a901f7f5.jpg?itok=1qvX6_3U&v=1798784333"
+    },
+    {
+      "title": "Live: Russia and Ukraine mark New Year as truce appears to hold",
+      "link": "https://www.france24.com/en/europe/20270101-live-russia-and-ukraine-mark-new-year-as-truce-appears-to-hold",
+      "source": "France 24 Europe",
+      "category": "europe",
+      "summary": "A 48-hour truce between Russia and Ukraine largely appeared to hold overnight on Thursday as both countries marked the New Year, despite some reports of violations on both sides. Follow our liveblog for the latest updates.",
+      "published": "2027-01-01T06:10:28+00:00",
+      "image": "https://s.france24.com/media/display/e36fb8ec-05a9-11f2-ab92-c96e65c7c051/w:1024/p:16x9/2026-12-31T235119Z-356984875-RC2AJPAZ71KA-RTRMADP-3-NEW-YEAR-UKRAINE.jpg"
+    },
+    {
+      "title": "50+ January 2027 food and drink offers at Greater Manchester restaurants and bars",
+      "link": "https://www.manchestereveningnews.co.uk/whats-on/food-drink-news/50-january-2027-food-drink-35084814",
+      "source": "MEN What's On",
+      "category": "events-manchester",
+      "summary": "There's plenty on offer over the next month",
+      "published": "2027-01-01T06:09:22+00:00",
+      "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35085287.ece/ALTERNATES/s615/0_facundobustamantecom.jpg"
+    },
+    {
+      "title": "Andy Burnham government confirms major £3,000 change affecting millions in UK",
+      "link": "https://www.manchestereveningnews.co.uk/news/uk-news/andy-burnham-government-confirms-major-35124472",
+      "source": "MEN What's On",
+      "category": "events-manchester",
+      "summary": "Some people have been able to make a full-time living by becoming an online seller",
+      "published": "2027-01-01T06:07:07+00:00",
+      "image": "https://i2-prod.manchestereveningnews.co.uk/whats-on/shopping/article33363682.ece/ALTERNATES/s615/1_Conscious-consumption-and-online-shopping-a-woman-photographs-or-records-a-video-of-a-sweater-on-a-hanger-at-home.jpg"
+    },
+    {
+      "title": "New Year's Day 2027 pub quiz: Test your general knowledge with these 20 questions",
+      "link": "https://www.manchestereveningnews.co.uk/news/uk-news/new-years-day-2027-quiz-35056699",
+      "source": "MEN What's On",
+      "category": "events-manchester",
+      "summary": "See how you fared in the first Friday Pub Quiz leaderboard of the year",
+      "published": "2027-01-01T06:04:21+00:00",
+      "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article29356742.ece/ALTERNATES/s615/5_GVs-of-Founders-Hall-1.jpg"
+    },
+    {
+      "title": "Lower bills and less waste: How to make your New Year’s resolutions more sustainable",
+      "link": "https://www.euronews.com/2027/01/01/spend-less-eat-healthier-declutter-simple-new-years-resolutions-that-are-also-kind-to-the-",
+      "source": "Euronews",
+      "category": "europe",
+      "summary": "From washing clothes at lower temperatures to making meals from leftovers, small changes can have big environmental and financial benefits.",
+      "published": "2027-01-01T06:02:32+00:00",
+      "image": "https://images.euronews.com/articles/stories/09/59/89/02/696x392_cmsv2_5ce02d5e-8a47-51cd-8739-d372668dc607-9598902.jpg"
+    },
+    {
+      "title": "Latest news bulletin | January 1st, 2027 – Morning",
+      "link": "https://www.euronews.com/video/2027/01/01/latest-news-bulletin-january-1st-2027-morning",
+      "source": "Euronews",
+      "category": "europe",
+      "summary": "Catch up with the most important stories from around Europe and beyond this January 1st, 2027 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
+      "published": "2027-01-01T06:00:32+00:00",
+      "image": "https://images.euronews.com/articles/stories/10/05/45/67/696x392_cmsv2_2864f213-fc42-5a95-9e96-1ff1c52c74cd-10054567.jpg"
+    },
+    {
+      "title": "More than 1,000 under-fives with obesity treated in English hospitals in 2026",
+      "link": "https://www.theguardian.com/society/2027/jan/01/more-than-1000-under-fives-with-obesity-treated-in-english-hospitals-in-2026",
+      "source": "The Guardian UK",
+      "category": "uk",
+      "summary": "NHS data analysis alarms public health experts who fear government has axed plan forcing retailers to sell healthier food More than 1,000 children with obesity aged four and under were treated in hospital in England last year, according to…",
+      "published": "2027-01-01T06:00:13+00:00",
+      "image": "https://i.guim.co.uk/img/media/76f942f41947736fffc59db9dfeeb64f339c6466/0_0_3540_2832/master/3540.jpg?width=700&quality=85&auto=format&fit=max&s=f613cf25b069e2ab74cbf101bb9105d1"
+    },
+    {
+      "title": "EVs cause electricity use in Great Britain to climb for third year in a row",
+      "link": "https://www.theguardian.com/business/2027/jan/01/evs-electricity-use-great-britain-ai-air-conditioning",
+      "source": "The Guardian UK",
+      "category": "uk",
+      "summary": "Growing appetite for AI and air conditioning also behind rising power consumption, says Carbon Brief Decades of falling electricity use have come to an end in Great Britain after the growing popularity of electric vehicles caused power…",
+      "published": "2027-01-01T06:00:13+00:00",
+      "image": "https://i.guim.co.uk/img/media/af8803afbd8543f46d9762a14b43d2b64e8dea6c/0_0_3483_2786/master/3483.jpg?width=700&quality=85&auto=format&fit=max&s=1f19c336e2aa9677895c4001674e45f2"
+    },
+    {
+      "title": "Risks for economy and environment if datacentre rollout bungled, MP warns",
+      "link": "https://www.theguardian.com/uk-news/2027/jan/01/ai-datacentre-rollout-risk-economy-environment-mp-toby-perkins",
+      "source": "The Guardian UK",
+      "category": "uk",
+      "summary": "Exclusive: Toby Perkins says stakes high for growth and green transition as ministers plan increase in AI capacity Britain’s economic growth and environmental targets could be put at risk if ministers mishandle policies on large…",
+      "published": "2027-01-01T06:00:11+00:00",
+      "image": "https://i.guim.co.uk/img/media/b06cb76a8d1930cd7908c77e28a524a5ece8ed02/1342_0_6726_5381/master/6726.jpg?width=700&quality=85&auto=format&fit=max&s=03cc3a1e369e4e82e236f4da32534bee"
+    },
+    {
+      "title": "Edinburgh professor who worked on Jurassic Park movies says it's 'like a dream'",
+      "link": "https://www.edinburghlive.co.uk/news/edinburgh-news/edinburgh-professor-who-worked-jurassic-35123017",
+      "source": "Edinburgh Live",
+      "category": "edinburgh",
+      "summary": "\"They literally come to life on the screen in front of me, and it's really beautiful'",
+      "published": "2027-01-01T06:00:00+00:00",
+      "image": "https://i2-prod.edinburghlive.co.uk/incoming/article35122996.ece/ALTERNATES/s615/0_JS427752058.jpg"
+    },
+    {
+      "title": "Turkey: LGBTQ+ community under pressure expects worse in 2027",
+      "link": "https://www.dw.com/en/turkey-lgbtq-community-under-pressure-expects-worse-in-2027/a-80066324?maca=en-rss-en-eu-2092-rdf",
+      "source": "DW Europe",
+      "category": "europe",
+      "summary": "This year has been tough for Turkey's LGBTQ+ people. Activists fear the situation will deteriorate in 2027, but they are braced for resistance.",
+      "published": "2027-01-01T06:00:00+00:00",
+      "image": null
+    },
+    {
+      "title": "'History will judge my years in office', French president Emmanuel Macron says in final New Year address",
+      "link": "https://www.euronews.com/2027/01/01/history-will-judge-my-years-in-office-french-president-emmanuel-macron-says-in-final-new-y",
+      "source": "Euronews",
+      "category": "europe",
+      "summary": "Macron, first elected in 2017 and returned in 2022, is due to hand over to a successor in May. France's presidential election, is scheduled for April 11 and April 25, 2027.",
+      "published": "2027-01-01T05:57:02+00:00",
+      "image": "https://images.euronews.com/articles/stories/10/05/45/31/696x392_cmsv2_ef7efb26-6885-526c-95e8-e78f77b3dd38-10054531.jpg"
+    },
+    {
+      "title": "Dow dumped record amount of likely cancer-causing toxin into Mississippi River",
+      "link": "https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/",
+      "source": "Hacker News",
+      "category": "cs",
+      "summary": "Article URL: https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/ Comments URL: https://news.ycombinator.com/item?id=51143406 Points: 118 # Comments: 23",
+      "published": "2027-01-01T05:54:22+00:00",
+      "image": null
+    },
+    {
+      "title": "CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation",
+      "link": "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html",
+      "source": "The Hacker News",
+      "category": "cybersecurity",
+      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that threat actors are actively exploiting a newly patched security flaw in the HaloPSA platform. The agency, on Thursday, added CVE-2026-160777 (CVSS v4 score…",
+      "published": "2027-01-01T05:47:13+00:00",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi7O1aGK3luR-c9ly2jscK75gsqDt-J8Qy82kUw_dK_hIdKvrmHNvqv4rXaE3Fqx7q7hIFStSaXE6dUl-LJNF68dflpclMXD8fxHhxVIF27yULXvrTw0DeFY8ecsy5q8BjDLeHV2UrkT39GZ51-SDfiC0r6xd-bQ321z0ccXVOclXZjx2dJMTcVJLJ9Gwoh/s1600/1000136446.jpg"
+    },
+    {
+      "title": "Beijing vows 'countermeasures' after US bans Chinese car sales",
+      "link": "https://www.channelnewsasia.com/east-asia/us-chinese-car-sales-ban-beijing-countermeasures-6745651",
+      "source": "CNA Asia",
+      "category": "east-asia",
+      "summary": "US President Donald Trump signed legislation earlier this week banning the sale of Chinese vehicles in the domestic market until at least 2042.",
+      "published": "2027-01-01T05:43:00+00:00",
+      "image": "https://dam.mediacorp.sg/image/upload/s--le_jL4fi--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2023-11:afp_watermark_14112023,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/mediacorp/cna/image/2027/01/01/afp-20270101-e3rf763-v1-highres-fileschinauseconomytrade.jpg?itok=t4m1Hwb9"
+    },
+    {
+      "title": "California high court rejects governor's request to commute hundreds of death row sentences",
+      "link": "https://www.npr.org/2027/01/01/nx-s1-6098528/california-high-court-rejects-governors-request-commute-hundreds-death-row-sentences",
+      "source": "NPR News",
+      "category": "us",
+      "summary": "The decision deals a blow to Newsom, a Democrat, who wants to grant clemency to all 548 people on California's death row before he leaves office in January after eight years and as he considers a run for president.",
+      "published": "2027-01-01T05:22:10+00:00",
+      "image": null
+    },
+    {
+      "title": "AI and chip demand seen continuing to support Japanese economy in 2027",
+      "link": "https://www.japantimes.co.jp/business/2027/01/01/economy/ai-chips-demand-japanese-economy/",
+      "source": "Japan Times",
+      "category": "east-asia",
+      "summary": "It remains to be seen whether a planned tax cut can boost inflation-hurt private consumption.",
+      "published": "2027-01-01T05:19:00+00:00",
+      "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2027/01/01/thumbs/400x400/582036.jpg"
+    },
+    {
+      "title": "The strongest El Niño in decades is set to push up shipping and food prices in 2027",
+      "link": "https://www.cnbc.com/2027/01/01/el-nino-shipping-costs-food-prices-2027.html",
+      "source": "CNBC",
+      "category": "finance",
+      "summary": "The strongest El Niño since 1950 could raise shipping costs and food prices in 2027 as weather disrupts crop production and complicates freight routes.",
+      "published": "2027-01-01T05:01:01+00:00",
+      "image": null
+    },
+    {
+      "title": "Happy Public Domain Day from Dalí and Babar the Elephant",
+      "link": "https://hyperallergic.com/happy-public-domain-day-from-dali-and-babar-the-elephant/",
+      "source": "Hyperallergic",
+      "category": "art",
+      "summary": "Several artworks published in 1931 are now free to use and remix in the United States, with some important caveats.",
+      "published": "2027-01-01T05:01:00+00:00",
+      "image": "https://storage.ghost.io/c/51/f8/51f871d8-b6be-4a73-b958-0ca4fff0110a/content/images/2026/12/the-persistence-of-memory.jpg"
+    },
+    {
+      "title": "Democrats won the states. Now, they have a chance to rewrite the US’s voting rules",
+      "link": "https://www.theguardian.com/us-news/2027/jan/01/democrats-voting-electoral-college",
+      "source": "The Guardian US",
+      "category": "us",
+      "summary": "Midterm wins could give the party enough votes for a compact that could effectively end the electoral college The huge Democratic wins at both the state and congressional level in the November midterms have given the party a huge…",
+      "published": "2027-01-01T05:00:11+00:00",
+      "image": "https://i.guim.co.uk/img/media/e866d730f84593df228118ea9ddabfc740c187d8/32_0_4501_3600/master/4501.jpg?width=700&quality=85&auto=format&fit=max&s=edd4706f6d347b9249dad46244037ee1"
+    },
+    {
+      "title": "The year ahead: What the world can expect in 2027",
+      "link": "https://www.npr.org/2027/01/01/nx-s1-6097248/year-ahead-world-2027",
+      "source": "NPR News",
+      "category": "us",
+      "summary": "2026 began with a dramatic U.S. military operation in Venezuela, ending Nicolás Maduro's presidency. It closed with another U.S. military intervention in Latin America, this time targeting Cuba. As a new year begins, what's next for the…",
+      "published": "2027-01-01T05:00:00+00:00",
+      "image": null
+    },
+    {
+      "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+      "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "category": "finance",
+      "summary": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
+      "published": "2027-01-01T04:10:27+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f9a0/live/ce48cbe0-0570-11f2-ae76-e99a99eb498d.jpg"
+    },
+    {
+      "title": "What is the arts body China’s first lady Peng Liyuan helps lead?",
+      "link": "https://www.scmp.com/news/china/politics/article/3379958/what-arts-body-chinas-first-lady-peng-liyuan-helps-lead",
+      "source": "SCMP China",
+      "category": "east-asia",
+      "summary": "Videos of attendees dancing after the latest national congress of the China Federation of Literary and Art Circles (CFLAC) went viral on Chinese social media last month, renewing curiosity about an organisation little known outside the…",
+      "published": "2027-01-01T04:00:17+00:00",
+      "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/31/9504e0a9-4d22-417b-90d7-2cb95d27cc81_ae27e761.jpg?itok=dYe-eN1n&v=1798710712"
+    },
+    {
+      "title": "North Korea’s Kim vows ‘all possible support’ for Putin – at what price?",
+      "link": "https://www.scmp.com/week-asia/politics/article/3380018/north-koreas-kim-vows-all-possible-support-putin-what-price",
+      "source": "SCMP Asia",
+      "category": "east-asia",
+      "summary": "Despite renewed pledges of solidarity, the scale of North Korea’s continued backing for Russia’s war in Ukraine in 2027 will hinge on what Moscow delivers in return, analysts say. In a New Year message to Russian President Vladimir Putin…",
+      "published": "2027-01-01T03:58:20+00:00",
+      "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2027/01/01/86804e12-0080-4a04-99fc-eebaa0244239_b028aef4.jpg?itok=ErBMATGt&v=1798775898"
+    },
+    {
+      "title": "Capodanno, petardi e botti provocano piccoli incendi nel Piceno: in fiamme sterpaglie e un’auto",
+      "link": "https://www.cronachepicene.it/2027/01/01/capodanno-petardi-e-botti-provocano-piccoli-incendi-nel-piceno-in-fiamme-sterpaglie-e-unauto/636956/",
+      "source": "Cronache Picene",
+      "category": "south-marche",
+      "summary": "INTERVENTI dei Vigili del fuoco tra la notte di San Silvestro e le prime ore del nuovo anno. A Porto d'Ascoli coinvolta anche un'autovettura. Grave incidente a Lido di Fermo: ferito un 19enne. A Cossignano, alle ore 12 del 31 dicembre, le…",
+      "published": "2027-01-01T03:28:52+00:00",
+      "image": "https://www.cronachepicene.it/wp-content/uploads/2027/01/ascoli2.jpeg"
+    },
+    {
+      "title": "Trump says ‘nothing imminent’ on Iran strikes as Tehran seeks regional talks",
+      "link": "https://www.japantimes.co.jp/news/2027/01/01/world/politics/trump-iran-strikes-talks/",
+      "source": "Japan Times",
+      "category": "east-asia",
+      "summary": "Trump has repeatedly said he could resume strikes on Iran. At his Mar-a-Lago club on Wednesday, national security officials discussed options.",
+      "published": "2027-01-01T03:22:00+00:00",
+      "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2027/01/01/thumbs/400x400/582035.jpg"
+    },
+    {
+      "title": "Taiwan’s leader says relations with U.S. remain ‘strong and robust’",
+      "link": "https://www.japantimes.co.jp/news/2027/01/01/asia-pacific/politics/taiwan-lai-us-trump-china/",
+      "source": "Japan Times",
+      "category": "east-asia",
+      "summary": "Taiwanese President Lai Ching-te's remarks come after U.S. President Donald Trump sparked alarm over Washington's commitment to Taipei.",
+      "published": "2027-01-01T03:22:00+00:00",
+      "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2027/01/01/thumbs/400x400/582034.jpg"
+    },
+    {
+      "title": "Survivors, bereaved mark anniversary of deadly Crans-Montana bar fire",
+      "link": "https://www.france24.com/en/europe/20270101-survivors-bereaved-mark-anniversary-of-deadly-crans-montana-bar-fire",
+      "source": "France 24 Europe",
+      "category": "europe",
+      "summary": "Mourners gathered at the Swiss ski resort of Crans-Montana on Friday to mark the one year anniversary of a deadly fire that broke out in a bar killing 41 people gathered to celebrate the New Year. A criminal investigation into the incident…",
+      "published": "2027-01-01T03:16:07+00:00",
+      "image": "https://s.france24.com/media/display/aed3daae-0591-11f2-a67f-dda51d11c6f2/w:1024/p:16x9/2775cb2c1435672c92ac5599ee0771f995f9a4f0.jpg"
+    },
+    {
+      "title": "Capodanno in servizio nel Piceno, il volto di chi veglia sulla comunità: soccorritori e forze dell’ordine in prima linea",
+      "link": "https://www.cronachepicene.it/2027/01/01/capodanno-in-servizio-nel-piceno-il-volto-di-chi-veglia-sulla-comunita-soccorritori-e-forze-dellordine-in-prima-linea/636326/",
+      "source": "Cronache Picene",
+      "category": "south-marche",
+      "summary": "DALLE centrali operative alle strade, dalle piazze agli ospedali: donne e uomini hanno attraversato la notte tra il 2026 e il 2027 garantendo sicurezza e assistenza. Un brindisi mancato con i propri cari, turni senza pause e la…",
+      "published": "2027-01-01T03:13:27+00:00",
+      "image": "https://www.cronachepicene.it/wp-content/uploads/2027/01/9c318c2e-de9a-4d5c-a794-dc7900965aba.webp"
+    },
+    {
+      "title": "Australian ex-minister questions whether plane hit Pentagon on 9/11",
+      "link": "https://www.scmp.com/news/asia/australasia/article/3380013/australian-ex-minister-questions-whether-plane-hit-pentagon-9/11",
+      "source": "SCMP Asia",
+      "category": "east-asia",
+      "summary": "Australia’s former finance minister has questioned whether a plane actually hit the Pentagon during the September 11, 2001 attacks on the United States, in comments released Friday quickly disavowed by the country’s ex-leader. Nick…",
+      "published": "2027-01-01T03:12:06+00:00",
+      "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2027/01/01/5f815191-b1b8-4a38-bd8e-0a1d46d16bf8_bc48cb9a.jpg?itok=HWnkPw_Z&v=1798773122"
+    },
+    {
+      "title": "Vance silent on Cuba as Trump interventions loom over 2028 bid",
+      "link": "https://www.japantimes.co.jp/news/2027/01/01/world/politics/vance-presidential-bid-cuba/",
+      "source": "Japan Times",
+      "category": "east-asia",
+      "summary": "The silence underscores the challenges Vance faces as an avowed skeptic of foreign entanglements serving a president willing to deploy military power.",
+      "published": "2027-01-01T03:01:00+00:00",
+      "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2027/01/01/thumbs/400x400/582033.jpg"
+    },
+    {
+      "title": "Poker player, pilot and part-time wrestler among new Traitors contestants",
+      "link": "https://www.bbc.co.uk/news/articles/cxlyyqglyr4jo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC UK",
+      "category": "uk",
+      "summary": "The 23 contestants also include a political assistant, an A&E nurse, a bus driver, a farmer and a primary school teacher.",
+      "published": "2027-01-01T02:07:11+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9509/live/bf008420-053e-11f2-857b-116d6e26972c.jpg"
+    },
+    {
+      "title": "ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories",
+      "link": "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html",
+      "source": "The Hacker News",
+      "category": "cybersecurity",
+      "summary": "Some of the software showing up in this week's crime reports is stuff you'd happily pay for. Remote support tools, for one. The people using them to break into networks have little reason to build their own. Even an upgrade meant to make…",
+      "published": "2027-01-01T02:03:26+00:00",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgPnbazKB4VuY65Vp3PzRDbZ_N-Cb41YjnQHlH71q8Ppv53zFqj6GV_R__oApE0bqlxXKVsCsK1eYpu5U9Y_EfMOvlbYzHZ2Gu4WWjZXlcNeGmXkb93VtdZQx_dMCsaZycT2pAsLoCWo2QdVD-4wDG4D4HqscmHisS4CXYQog7-4uSEkfnpOj-B6Y0SaLsR/s1600/tt-day.jpg"
+    },
+    {
+      "title": "Pakistan says 18 soldiers killed in clashes with militants in flashpoint province",
+      "link": "https://www.scmp.com/news/asia/south-asia/article/3380008/pakistan-says-18-soldiers-killed-clashes-militants-flashpoint-province",
+      "source": "SCMP Asia",
+      "category": "east-asia",
+      "summary": "Eighteen Pakistani soldiers and 23 militants were killed in fighting in the country’s southwestern Balochistan province near the border with Afghanistan, the military said in a statement Thursday. Following operations in Noshki and…",
+      "published": "2027-01-01T02:01:57+00:00",
+      "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2027/01/01/6499607f-e622-4fdb-b00c-20aa1bf441e4_2e50d3b9.jpg?itok=FUwM6TZC&v=1798768915"
+    },
+    {
+      "title": "Taiwan question and tech rivalry to test US-China ties in 2027, Wang Jisi warns",
+      "link": "https://www.scmp.com/news/china/diplomacy/article/3379975/taiwan-question-and-tech-rivalry-test-us-china-ties-2027-wang-jisi-warns",
+      "source": "SCMP China",
+      "category": "east-asia",
+      "summary": "A full reversal in US-China ties is unlikely in 2027, but friction and periodic volatility will be hard to avoid, veteran Peking University academic Wang Jisi predicts. “Stability will hinge not only on how often the two countries’ leaders…",
+      "published": "2027-01-01T02:00:35+00:00",
+      "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/31/1b0ba6cf-d014-4ce1-a7e4-acb63cc3f4f8_8066a526.jpg?itok=vw3mjhe5&v=1798718979"
+    },
+    {
+      "title": "Board approves Trump's plan to remake DC park into pro-level golf course",
+      "link": "https://www.bbc.co.uk/news/articles/c9p88knenvzeo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC US & Canada",
+      "category": "us",
+      "summary": "Some Washingtonians have opposed overhauling the golf course and had sued to stop the meeting.",
+      "published": "2027-01-01T01:46:16+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5f45/live/2e40d500-048c-11f2-8bbd-1fb17f04c9ed.jpg"
+    },
     {
       "title": "Quoting Ben Collins",
       "link": "https://simonwillison.net/2027/Jan/1/ben-collins/",
@@ -677,6 +1272,24 @@
       "category": "ai",
       "summary": "The best New Years Resolution I ever had was the year when I vowed if an article, song, joke, painting, TV show, movie, or anything moved me in some new or real way, I'd make a real effort to reach out to that person and let them know it…",
       "published": "2027-01-01T01:39:12+00:00",
+      "image": null
+    },
+    {
+      "title": "Esplode una bomba carta: 19enne gravemente ferito a una mano",
+      "link": "https://www.cronachefermane.it/2027/01/01/esplode-una-bomba-carta-19enne-gravemente-ferito-a-una-mano/807967/",
+      "source": "Cronache Fermane",
+      "category": "south-marche",
+      "summary": "L'INCIDENTE a Lido di Fermo si è verificato intorno all'1.30 della notte di Capodanno. Il giovane è stato trasferito all'ospedale di Torrette in ambulanza. Ferito anche un amico, accompagnato al \"Murri\"",
+      "published": "2027-01-01T01:33:34+00:00",
+      "image": null
+    },
+    {
+      "title": "Keeping SSH keys off my laptop",
+      "link": "https://gavin.carothers.name/2026/12/31/keeping-ssh-keys-off-my-laptop/",
+      "source": "Hacker News",
+      "category": "cs",
+      "summary": "Article URL: https://gavin.carothers.name/2026/12/31/keeping-ssh-keys-off-my-laptop/ Comments URL: https://news.ycombinator.com/item?id=51141224 Points: 104 # Comments: 31",
+      "published": "2027-01-01T01:13:03+00:00",
       "image": null
     },
     {
@@ -707,46 +1320,10 @@
       "image": "https://i.guim.co.uk/img/media/526d305e364475ded650fe42cce689e502eee896/337_0_4424_3539/master/4424.jpg?width=700&quality=85&auto=format&fit=max&s=2387f5b0e1d0db380b9f4949575cfd34"
     },
     {
-      "title": "Russia and Ukraine mark the New Year after trading accusations of breaking truce",
-      "link": "https://www.japantimes.co.jp/news/2027/01/01/world/russia-ukraine-new-year-truce/",
-      "source": "Japan Times",
-      "category": "east-asia",
-      "summary": "Both sides completed a large prisoner-of-war exchange, but many Ukrainians were celebrating amid widespread power cuts linked to Russian strikes.",
-      "published": "2027-01-01T01:01:00+00:00",
-      "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2027/01/01/thumbs/400x400/582032.jpg"
-    },
-    {
-      "title": "The world’s richest got richer for a fourth straight year in 2026",
-      "link": "https://www.japantimes.co.jp/business/2027/01/01/economy/world-richest-got-richer-2026/",
-      "source": "Japan Times",
-      "category": "east-asia",
-      "summary": "The 500 wealthiest people added $617 billion to their collective fortunes in 2026, according to the Bloomberg Billionaires Index.",
-      "published": "2027-01-01T01:00:00+00:00",
-      "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/31/thumbs/400x400/582001.jpg"
-    },
-    {
-      "title": "New Year's Eve LIVE as a very rainy Manchester rings in 2027 ahead of huge firework show",
-      "link": "https://www.manchestereveningnews.co.uk/whats-on/whats-on-news/new-years-eve-live-manchester-35121844",
-      "source": "MEN What's On",
-      "category": "events-manchester",
-      "summary": "It's time to say goodbye to 2026",
-      "published": "2027-01-01T00:44:59+00:00",
-      "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35124695.ece/ALTERNATES/s615/1_1000060626.jpg"
-    },
-    {
-      "title": "Stop young people being 'left behind', archbishop to say in new year speech",
-      "link": "https://www.bbc.co.uk/news/articles/c6lyywgkd0jjo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC UK",
-      "category": "uk",
-      "summary": "Archbishop of Canterbury Dame Sarah Mullally will use her new year message to highlight problems facing young people, including loneliness and unemployment.",
-      "published": "2027-01-01T00:23:20+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5cc5/live/c3f183d0-0534-11f2-99bc-6bc8f8b395ce.jpg"
-    },
-    {
       "title": "Energy bills rise for millions as new price cap kicks in",
       "link": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC UK",
-      "category": "uk",
+      "source": "BBC Business",
+      "category": "finance",
       "summary": "Costs are going up by 26% but more than 20 million households will receive a one-off £100 payment.",
       "published": "2027-01-01T00:03:35+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/26a8/live/2dec95f0-0449-11f2-b2f2-99ab563de293.jpg"
@@ -768,15 +1345,6 @@
       "summary": "A cyberattack on Maybank Singapore in which security checks were bypassed to transfer money out of customers’ accounts has raised fresh concerns about the evolving nature of bank breaches as cybercriminals gain access to increasingly…",
       "published": "2027-01-01T00:00:16+00:00",
       "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/31/b859f043-0c77-469e-9844-edf5f788088d_bbe71b79.jpg?itok=wjOUPdYJ&v=1798708853"
-    },
-    {
-      "title": "China’s Xi calls for peaceful Taiwan ties as Trump remarks stir concern",
-      "link": "https://www.japantimes.co.jp/news/2027/01/01/asia-pacific/politics/xi-jinping-china-taiwan-new-year/",
-      "source": "Japan Times",
-      "category": "east-asia",
-      "summary": "Xi's emphasis on peaceful engagement was a shift from recent speeches in which he said that China's \"reunification\" with Taiwan could not be stopped.",
-      "published": "2027-01-01T00:00:00+00:00",
-      "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/31/thumbs/400x400/582000.jpg"
     },
     {
       "title": "2019 — NASA",
@@ -1148,6 +1716,78 @@
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Porto_Covo_January_2014-10a.jpg/960px-Porto_Covo_January_2014-10a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
     },
     {
+      "title": "Avengers: Doomsday",
+      "link": "https://en.wikipedia.org/wiki/Avengers%3A_Doomsday",
+      "source": "Wikipedia Most Read",
+      "category": "mostread",
+      "summary": "274,387 views today — 2026 Marvel Studios film",
+      "published": "2027-01-01T00:00:00+00:00",
+      "image": "https://upload.wikimedia.org/wikipedia/en/e/ee/Avengers_Doomsday_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+    },
+    {
+      "title": "King (2026 film)",
+      "link": "https://en.wikipedia.org/wiki/King_(2026_film)",
+      "source": "Wikipedia Most Read",
+      "category": "mostread",
+      "summary": "220,669 views today — Indian film by Siddharth Anand",
+      "published": "2027-01-01T00:00:00+00:00",
+      "image": "https://upload.wikimedia.org/wikipedia/en/f/fd/King_%28Hindi_film%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+    },
+    {
+      "title": "Werwulf",
+      "link": "https://en.wikipedia.org/wiki/Werwulf",
+      "source": "Wikipedia Most Read",
+      "category": "mostread",
+      "summary": "184,047 views today — 2026 film by Robert Eggers",
+      "published": "2027-01-01T00:00:00+00:00",
+      "image": "https://upload.wikimedia.org/wikipedia/en/7/73/Werwulf_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+    },
+    {
+      "title": "Deaths in 2026",
+      "link": "https://en.wikipedia.org/wiki/Deaths_in_2026",
+      "source": "Wikipedia Most Read",
+      "category": "mostread",
+      "summary": "154,974 views today — The following notable deaths occurred in 2026. Names are reported under the date of death, in alphabetical order. A typical entry reports information in the following sequence:Name, age, country of…",
+      "published": "2027-01-01T00:00:00+00:00",
+      "image": null
+    },
+    {
+      "title": "Irandu Vaanam",
+      "link": "https://en.wikipedia.org/wiki/Irandu_Vaanam",
+      "source": "Wikipedia Most Read",
+      "category": "mostread",
+      "summary": "147,504 views today — 2026 Indian film",
+      "published": "2027-01-01T00:00:00+00:00",
+      "image": "https://upload.wikimedia.org/wikipedia/en/d/d1/Irandu_Vaanam.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+    },
+    {
+      "title": "Harry Potter (TV series)",
+      "link": "https://en.wikipedia.org/wiki/Harry_Potter_(TV_series)",
+      "source": "Wikipedia Most Read",
+      "category": "mostread",
+      "summary": "125,013 views today — HBO fantasy television series",
+      "published": "2027-01-01T00:00:00+00:00",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Harry_Potter_TV_series_logo.png/330px-Harry_Potter_TV_series_logo.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "title": "Dune: Part Three",
+      "link": "https://en.wikipedia.org/wiki/Dune%3A_Part_Three",
+      "source": "Wikipedia Most Read",
+      "category": "mostread",
+      "summary": "115,905 views today — 2026 film by Denis Villeneuve",
+      "published": "2027-01-01T00:00:00+00:00",
+      "image": "https://upload.wikimedia.org/wikipedia/en/7/7b/Dune_Part_Three_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+    },
+    {
+      "title": "Mary Bell",
+      "link": "https://en.wikipedia.org/wiki/Mary_Bell",
+      "source": "Wikipedia Most Read",
+      "category": "mostread",
+      "summary": "98,033 views today — Britain's youngest female killer (1957–2026)",
+      "published": "2027-01-01T00:00:00+00:00",
+      "image": "https://upload.wikimedia.org/wikipedia/en/d/df/Mary_Flora_Bell_ScotswoodA.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+    },
+    {
       "title": "NSA issues rare public warning on AI's threat to digital security",
       "link": "https://www.pbs.org/newshour/show/ai-warningsnsa-issues-rare-public-warning-on-ais-threat-to-digital-security",
       "source": "PBS NewsHour",
@@ -1184,33 +1824,6 @@
       "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/House2-1024x683.jpg"
     },
     {
-      "title": "What Do People Do All Day?",
-      "link": "https://bcantrill.dtrace.org/2026/12/31/what-do-people-do-all-day/",
-      "source": "Hacker News",
-      "category": "cs",
-      "summary": "Article URL: https://bcantrill.dtrace.org/2026/12/31/what-do-people-do-all-day/ Comments URL: https://news.ycombinator.com/item?id=51140369 Points: 136 # Comments: 85",
-      "published": "2026-12-31T23:45:18+00:00",
-      "image": null
-    },
-    {
-      "title": "U.S. raises tariff on Canadian autos, intensifying trade war",
-      "link": "https://www.japantimes.co.jp/business/2027/01/01/economy/us-raises-tariff-canadian-cars/",
-      "source": "Japan Times",
-      "category": "east-asia",
-      "summary": "U.S. leader Donald Trump has raised tariffs on Canadian passenger vehicles and automotive parts to 35% from 25%, reigniting a trade war with Ottawa.",
-      "published": "2026-12-31T23:43:00+00:00",
-      "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2027/01/01/thumbs/400x400/582029.jpg"
-    },
-    {
-      "title": "Over 12,000 still in temporary housing three years after Noto quake",
-      "link": "https://www.japantimes.co.jp/news/2027/01/01/japan/temporary-housing-noto-quake/",
-      "source": "Japan Times",
-      "category": "east-asia",
-      "summary": "A total of about 3,200 disaster public housing units are planned. But construction began for only about 800 of the total as of the end of November.",
-      "published": "2026-12-31T23:41:00+00:00",
-      "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2027/01/01/thumbs/400x400/582030.jpg"
-    },
-    {
       "title": "The growing problem of fabricated scientific research",
       "link": "https://www.pbs.org/newshour/show/the-growing-problem-of-fabricated-scientific-research",
       "source": "PBS NewsHour",
@@ -1226,16 +1839,7 @@
       "category": "ai",
       "summary": "It's the last day of 2026 and two separate labs are rushing out one last model. SpaceX Super Intelligence (they embraced the \"SI\" embarrassment by renaming from SpaceXSI earlier this year - the name switched in their Terms of Service on…",
       "published": "2026-12-31T23:33:36+00:00",
-      "image": null
-    },
-    {
-      "title": "In New Year’s message, Takaichi vows to tangible economic results in 2027",
-      "link": "https://www.japantimes.co.jp/business/2027/01/01/economy/takaichi-2027-japan-new-year/",
-      "source": "Japan Times",
-      "category": "east-asia",
-      "summary": "The prime minister said her administration took a \"powerful step forward in 2026,\" and that the Japanese economy is \"now starting to roar ahead.\"",
-      "published": "2026-12-31T23:32:00+00:00",
-      "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2027/01/01/thumbs/400x400/582028.jpg"
+      "image": "https://static.simonwillison.net/static/2026/grok-5-pelican.webp"
     },
     {
       "title": "Tony Plohetski and Geoff Bennett discuss making peace with parents on 'Settle In'",
@@ -1245,15 +1849,6 @@
       "summary": "Award-winning investigative journalist Tony Plohetski spent years estranged from his father after coming out as gay while in college. But rather than cut his father off, Plohetski spent the last year of his father's life interviewing him…",
       "published": "2026-12-31T23:30:18+00:00",
       "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/settlein-2-1024x581.jpg"
-    },
-    {
-      "title": "Tackling cost of living crisis at heart of plans for 2027, says Burnham",
-      "link": "https://www.theguardian.com/politics/2026/dec/31/cost-of-living-plans-2027-andy-burnham-new-year-message",
-      "source": "The Guardian UK",
-      "category": "uk",
-      "summary": "PM says in new year message that now is the time to get UK ‘back on the right track’ – but makes no mention of energy price cap rise Andy Burnham has said his government has “done the talking” as he put tackling the cost of living crisis…",
-      "published": "2026-12-31T23:30:03+00:00",
-      "image": "https://i.guim.co.uk/img/media/94c2c64f8450bdd4d19bd704f1864a165b279cc4/401_0_4007_3205/master/4007.jpg?width=700&quality=85&auto=format&fit=max&s=623c67f614e21b86621652396f8b86b9"
     },
     {
       "title": "The iconic images of 2026 – and the photojournalists who captured them",
@@ -1364,7 +1959,7 @@
       "image": null
     },
     {
-      "title": "Tattle HN: Opus 5.5 is aggressivly checking licenses",
+      "title": "Tell HN: Opus 5.5 is aggressively checking licenses",
       "link": "https://news.ycombinator.com/item?id=51139671",
       "source": "Hacker News",
       "category": "cs",
@@ -1373,22 +1968,31 @@
       "image": null
     },
     {
-      "title": "Mary Bell, who killed two boys in 1968 when she was 11, dies",
-      "link": "https://www.theguardian.com/uk-news/2026/dec/31/mary-bell-manslaughter-martin-brown-brian-howe-dies",
-      "source": "The Guardian UK",
-      "category": "uk",
-      "summary": "Killer – found guilty of manslaughter of Martin Brown, four, and Brian Howe, three, in Newcastle – was given new identity Mary Bell, who was convicted of killing two small children in the 1960s, has died aged 69. Bell, Britain’s youngest…",
-      "published": "2026-12-31T22:14:26+00:00",
-      "image": "https://i.guim.co.uk/img/media/475bbfc5a309a8402c9c215a1f7e97430ce07d42/95_13_3384_2705/master/3384.jpg?width=700&quality=85&auto=format&fit=max&s=47cd10b4107cc156ca0cf102f8e3f898"
+      "title": "Open Problems in History",
+      "link": "https://historyproblems.com/about",
+      "source": "Hacker News",
+      "category": "cs",
+      "summary": "The list is at https://historyproblems.com/ Comments URL: https://news.ycombinator.com/item?id=51139625 Points: 159 # Comments: 48",
+      "published": "2026-12-31T22:28:34+00:00",
+      "image": null
     },
     {
       "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
       "link": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
       "source": "Hacker News",
       "category": "cs",
-      "summary": "Article URL: https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions Comments URL: https://news.ycombinator.com/item?id=51139415 Points: 123 # Comments: 90",
+      "summary": "Article URL: https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions Comments URL: https://news.ycombinator.com/item?id=51139415 Points: 188 # Comments: 132",
       "published": "2026-12-31T22:05:10+00:00",
       "image": null
+    },
+    {
+      "title": "Watch: Fireworks, drones and bell tolling at new year celebrations across the world",
+      "link": "https://www.bbc.co.uk/news/videos/c3qjj4x7vvjeo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC UK",
+      "category": "uk",
+      "summary": "Revellers in Asia, the Middle East, Africa and Europe have welcomed in 2027.",
+      "published": "2026-12-31T22:01:34+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/14d4/live/be93ab60-05a8-11f2-8af9-4b6c6cc2187e.jpg"
     },
     {
       "title": "The future of AI is in China, says computational psychologist Michal Kosinski",
@@ -1400,15 +2004,6 @@
       "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/31/019c8880-9045-489b-b975-65224db07dbb_3e2d2c1f.jpg?itok=YpV1V0QR&v=1798698290"
     },
     {
-      "title": "Swimming 3km in crocodile-inhabited waters: The Indonesian women risking their lives to make a living",
-      "link": "https://www.channelnewsasia.com/asia/indonesia-women-water-gatherers-passauq-wai-sulawesi-6738436",
-      "source": "CNA Asia",
-      "category": "east-asia",
-      "summary": "For generations, women in Indonesia’s West Sulawesi have made a living collecting and selling river water. But the physically demanding tradition could soon disappear.",
-      "published": "2026-12-31T22:00:00+00:00",
-      "image": "https://dam.mediacorp.sg/image/upload/s--27Zzo-xr--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2021-08:cna,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/mediacorp/cna/image/2026/12/23/indonesia_majene_water-gatherer_passauq-wai-27.jpg?itok=4AHpJh4h"
-    },
-    {
       "title": "Man who retired at 35, Singapore’s hidden youth and more: 10 CNA stories from 2026",
       "link": "https://www.channelnewsasia.com/cna-insider/insider/10-stories-2026-retired-35-singapore-hidden-youth-trauma-6741426",
       "source": "CNA Asia",
@@ -1416,6 +2011,15 @@
       "summary": "From the safety of children’s toys to the habits leaving young adults exhausted, CNA explored everyday concerns, extraordinary personal journeys and the challenges facing communities across Asia and beyond.",
       "published": "2026-12-31T22:00:00+00:00",
       "image": "https://dam.mediacorp.sg/image/upload/s--pH6aqL3P--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2021-08:cna,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/mediacorp/cna/image/2026/09/23/otrd_textless_finding_ep4.00_17_10_14.still005.jpg?itok=MGMhgtuV"
+    },
+    {
+      "title": "Swimming 3km in crocodile-inhabited waters: The Indonesian women risking their lives to make a living",
+      "link": "https://www.channelnewsasia.com/asia/indonesia-women-water-gatherers-passauq-wai-sulawesi-6738436",
+      "source": "CNA Asia",
+      "category": "east-asia",
+      "summary": "For generations, women in Indonesia’s West Sulawesi have made a living collecting and selling river water. But the physically demanding tradition could soon disappear.",
+      "published": "2026-12-31T22:00:00+00:00",
+      "image": "https://dam.mediacorp.sg/image/upload/s--27Zzo-xr--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2021-08:cna,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/mediacorp/cna/image/2026/12/23/indonesia_majene_water-gatherer_passauq-wai-27.jpg?itok=4AHpJh4h"
     },
     {
       "title": "Child killer Mary Bell has died",
@@ -1436,15 +2040,6 @@
       "image": "https://s.france24.com/media/display/73856086-052c-11f2-a16b-b345180e84f4/w:1024/p:16x9/FOTO-PORTADA-UCRANIA-INTERCAMBIO-31-DIC.jpg"
     },
     {
-      "title": "Trump says US working to get stranded Americans out of Cuba",
-      "link": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC US & Canada",
-      "category": "us",
-      "summary": "The US president said he had been briefed on Israeli intelligence that Cuba could target his Florida estate - though Israel's former prime minister has denied knowledge of this.",
-      "published": "2026-12-31T21:46:27+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ad9a/live/dbf4e3e0-0562-11f2-a92c-210c80b6c0cc.jpg"
-    },
-    {
       "title": "New year celebrations around the world – in pictures",
       "link": "https://www.theguardian.com/uk-news/gallery/2026/dec/31/new-year-celebrations-around-the-world-in-pictures",
       "source": "The Guardian Europe",
@@ -1452,15 +2047,6 @@
       "summary": "Revellers across the globe welcome the arrival of 2027 with spectacular fireworks and festivities Continue reading...",
       "published": "2026-12-31T21:44:20+00:00",
       "image": "https://i.guim.co.uk/img/media/21fb42b4bdc87a190f7ba29c3bd1e6d45acd7c90/334_0_3332_2666/master/3332.jpg?width=700&quality=85&auto=format&fit=max&s=54d9e6141f2eef85114ebd98c3fa1f11"
-    },
-    {
-      "title": "India is happy to manufacture for the West – but it won’t cut China out",
-      "link": "https://www.scmp.com/opinion/asia-opinion/article/3379860/india-happy-manufacture-west-it-wont-cut-china-out",
-      "source": "SCMP Asia",
-      "category": "east-asia",
-      "summary": "Over five days in December, India concluded a major trade deal with Canada, announced an interim deal with the United States and finalised a free-trade agreement with the European Union – the largest FTA for either side. And the West…",
-      "published": "2026-12-31T21:30:08+00:00",
-      "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/31/2f514efa-6f81-441a-9c9d-fadc47343c62_88d36c8f.jpg?itok=Dn6WAunu&v=1798646992"
     },
     {
       "title": "A Pennsylvania butcher shop gets creative to deal with high costs",
@@ -1481,24 +2067,6 @@
       "image": null
     },
     {
-      "title": "Trump's latest plans to reshape Washington face dramatic New Year's Eve vote",
-      "link": "https://www.bbc.co.uk/news/articles/c9p88knenvzeo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC US & Canada",
-      "category": "us",
-      "summary": "Some Washingtonians have opposed overhauling the golf course and had sued to stop the meeting.",
-      "published": "2026-12-31T21:13:59+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5f45/live/2e40d500-048c-11f2-8bbd-1fb17f04c9ed.jpg"
-    },
-    {
-      "title": "Opus 5.6 refuses to engage in jokes about Anthropic or Dario",
-      "link": "https://twitter.com/thdxr/status/2138493207973376212",
-      "source": "Hacker News",
-      "category": "cs",
-      "summary": "Article URL: https://twitter.com/thdxr/status/2138493207973376212 Comments URL: https://news.ycombinator.com/item?id=51138850 Points: 334 # Comments: 129",
-      "published": "2026-12-31T21:12:35+00:00",
-      "image": null
-    },
-    {
       "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
       "link": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss",
       "source": "BBC US & Canada",
@@ -1506,15 +2074,6 @@
       "summary": "Following the US airstrikes on Cuba, people on the island worry about what may lie in store.",
       "published": "2026-12-31T21:12:28+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a0da/live/427797e0-0516-11f2-83aa-1be806eb3ef7.jpg"
-    },
-    {
-      "title": "Murder arrest as Battersea stab victim named",
-      "link": "https://www.bbc.co.uk/news/articles/cq8jje2vvj7xo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC UK",
-      "category": "uk",
-      "summary": "The victim has been named as Jason Ellington. He was found with stab wounds in Battersea.",
-      "published": "2026-12-31T21:08:31+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/31d7/live/c43f45a0-0437-11f2-867a-3f6d23f2a099.jpg"
     },
     {
       "title": "The UK will officially get a three-day working week in 2027 due to ‘substitute’ bank holidays – here’s when",
@@ -1544,15 +2103,6 @@
       "image": "https://i.guim.co.uk/img/media/354e1073ccf4994a0cd952b39963f013fa978d64/262_0_4338_3470/master/4338.jpg?width=700&quality=85&auto=format&fit=max&s=278912f61f43b128a612256b8b4d9ceb"
     },
     {
-      "title": "Grok 5",
-      "link": "https://spacexsi.com/news/grok-5",
-      "source": "Hacker News",
-      "category": "cs",
-      "summary": "Article URL: https://spacexsi.com/news/grok-5 Comments URL: https://news.ycombinator.com/item?id=51138528 Points: 682 # Comments: 484",
-      "published": "2026-12-31T20:43:39+00:00",
-      "image": null
-    },
-    {
       "title": "Trump signs car ban, Nasa space bill targeting China, as Beijing condemns move",
       "link": "https://www.scmp.com/news/us/economy-trade-business/article/3380000/trump-signs-two-key-bills-targeting-china-beijing-condemns-move",
       "source": "SCMP China",
@@ -1580,12 +2130,12 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d66c/live/0050c140-046f-11f2-bf77-69cfcc2b6d8b.jpg"
     },
     {
-      "title": "Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes",
-      "link": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
-      "source": "CNBC",
-      "category": "finance",
-      "summary": "Brent and WTI crude futures rose after The New York Times reported that President Donald Trump was considering major new strikes on Iran.",
-      "published": "2026-12-31T20:07:56+00:00",
+      "title": "The Contract Is the DRM, or, That One Time I Was an Expert Witness",
+      "link": "https://zyghost.com/articles/expert-witness.html",
+      "source": "Lobsters",
+      "category": "cs",
+      "summary": "Comments",
+      "published": "2026-12-31T20:13:39+00:00",
       "image": null
     },
     {
@@ -1596,15 +2146,6 @@
       "summary": "Li Rong still pictures her son’s smiling, youthful face as it was when she last saw him before he left China to study in the United States. Nowadays, when she hears about his classmates’ weddings, she thinks about how he might have been…",
       "published": "2026-12-31T20:03:41+00:00",
       "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2027/01/01/d0a4b269-9837-4b5c-bbeb-2a2c84709231_40779e09.jpg?itok=k5BFWm_U&v=1798747420"
-    },
-    {
-      "title": "Hong Kong rings in 2027 with its longest-ever fireworks show",
-      "link": "https://www.euronews.com/video/2026/12/31/hong-kong-welcomes-2027-with-its-largest-ever-fireworks-show",
-      "source": "Euronews",
-      "category": "europe",
-      "summary": "Hong Kong welcomed 2027 with more than 50,000 fireworks over Victoria Harbour, in what organisers called the city's largest-ever New Year's Eve display.",
-      "published": "2026-12-31T19:59:20+00:00",
-      "image": "https://images.euronews.com/articles/stories/10/05/40/36/696x392_cmsv2_9e996d2f-e2c6-502f-a5ce-512ffa2d7841-10054036.jpg"
     },
     {
       "title": "Gwangju Biennale Foundation Ousts President Over Taiwan Controversy",
@@ -1706,42 +2247,6 @@
       "image": null
     },
     {
-      "title": "Rome's Capuchin crypt turns human bones into religious art",
-      "link": "https://www.euronews.com/video/2026/12/31/romes-capuchin-crypt-turns-human-bones-into-religious-art",
-      "source": "Euronews",
-      "category": "europe",
-      "summary": "Built from 1626, the Capuchin crypt’s bone art reflects Franciscan beliefs on death and resurrection, yet humidity and metro vibrations endanger it.",
-      "published": "2026-12-31T18:29:58+00:00",
-      "image": "https://images.euronews.com/articles/stories/10/05/38/74/696x392_cmsv2_44aa4e8b-d398-5b75-a2e6-39cf5ebc7a9b-10053874.jpg"
-    },
-    {
-      "title": "'What a dump' slams James Martin as he says pub is worst he's ever eaten in",
-      "link": "https://www.manchestereveningnews.co.uk/whats-on/food-drink-news/what-dump-slams-james-martin-35123847",
-      "source": "MEN What's On",
-      "category": "events-manchester",
-      "summary": "Pub bosses have apologised directly to the TV chef and said they are investigating",
-      "published": "2026-12-31T18:27:20+00:00",
-      "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35123858.ece/ALTERNATES/s615/0_AMR_MEN_311226_JMjpeg.jpg"
-    },
-    {
-      "title": "Teen dead and eight hurt after car crashes with bus",
-      "link": "https://www.bbc.co.uk/news/articles/cw4gg93z1dvmo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC England",
-      "category": "england",
-      "summary": "The 17-year-old driver died, while another teenager and five bus passengers were seriously injured.",
-      "published": "2026-12-31T18:24:35+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5c69/live/1f0e3810-051e-11f2-8926-5b8e201ee494.png"
-    },
-    {
-      "title": "Manchester Airport's fastest growing destinations for 2027 served by Jet2, TUI, Ryanair and more",
-      "link": "https://www.manchestereveningnews.co.uk/whats-on/whats-on-news/manchester-airports-fastest-growing-destinations-35097237",
-      "source": "MEN What's On",
-      "category": "events-manchester",
-      "summary": "Waterfront cities, beach resorts and mountain getaways are among Manchester Airport's up-and-coming holiday hotspots for 2027",
-      "published": "2026-12-31T18:21:37+00:00",
-      "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35097507.ece/ALTERNATES/s615/0_98898608.jpg"
-    },
-    {
       "title": "2026, un anno che più pazzo non si può: ora la Samb sogna la normalizzazione Colantuono-Polcino",
       "link": "https://www.cronachepicene.it/2026/12/31/2026-un-anno-che-piu-pazzo-non-si-puo-ora-la-samb-sogna-la-normalizzazione-colantuono-polcino/636835/",
       "source": "Cronache Picene",
@@ -1778,15 +2283,6 @@
       "image": null
     },
     {
-      "title": "Hong Kong welcomes 2027 with the largest fireworks display in its history",
-      "link": "https://www.euronews.com/2026/12/31/hong-kong-welcomes-2027-with-the-largest-fireworks-display-in-its-history",
-      "source": "Euronews",
-      "category": "europe",
-      "summary": "The spectacular show was witnessed by more than 400,000 people who watched on from both sides of Victoria Harbour.",
-      "published": "2026-12-31T17:59:33+00:00",
-      "image": "https://images.euronews.com/articles/stories/10/05/41/88/696x392_cmsv2_6e7406f8-5526-5fd9-9309-f37a050ac6ae-10054188.jpg"
-    },
-    {
       "title": "CMU’s Latent Space Programming Lifts MiniMax-H3 to 64.9% on Physics-IQ",
       "link": "https://www.marktechpost.com/2026/12/31/cmu-latent-space-programming-minimax-h3/",
       "source": "MarkTechPost",
@@ -1796,30 +2292,12 @@
       "image": "https://www.youtube.com/embed/Kzend4JQKIk"
     },
     {
-      "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
-      "link": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Asia",
-      "category": "east-asia",
-      "summary": "Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley.",
-      "published": "2026-12-31T17:53:40+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c169/live/6f723c30-0540-11f2-857b-116d6e26972c.jpg"
-    },
-    {
       "title": "Building a tiny proof checker",
       "link": "https://bernsteinbear.com/blog/tiny-proof/",
       "source": "Lobsters",
       "category": "cs",
       "summary": "Comments",
       "published": "2026-12-31T17:51:55+00:00",
-      "image": null
-    },
-    {
-      "title": "Houthis deploy mines at oil chokepoint in southern Red Sea, Saudi military says",
-      "link": "https://www.cnbc.com/2026/12/31/houthi-mine-red-sea-saudi-arabia-iran-war.html",
-      "source": "CNBC",
-      "category": "finance",
-      "summary": "The Saudi-led coalition fighting the Houthis has discovered and removed 26 naval mines so far, said a spokesman for the coalition in a statement.",
-      "published": "2026-12-31T17:45:33+00:00",
       "image": null
     },
     {
@@ -1838,24 +2316,6 @@
       "category": "finance",
       "summary": "From AI agents going \"rogue\" to record-breaking mega-listings of AI companies on the stock market, AI demanded our attention and triggered concern.",
       "published": "2026-12-31T17:31:03+00:00",
-      "image": null
-    },
-    {
-      "title": "World welcomes 2027 with fireworks and fanfare",
-      "link": "https://www.scmp.com/news/world/article/3379995/fireworks-australia-and-new-zealand-world-welcomes-2027",
-      "source": "SCMP Asia",
-      "category": "east-asia",
-      "summary": "Auckland in New Zealand and Sydney in Australia welcomed 2027 with spectacular fireworks on Thursday, kicking off New Year’s celebrations around the globe amid heightened security and hopes for a more peaceful year. Auckland rang in the…",
-      "published": "2026-12-31T17:29:24+00:00",
-      "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2027/01/01/8a3c49ad-9d5b-4ea1-9ea7-2d60c1a04042_d62d4a30.jpg?itok=xE41Ubqc&v=1798763506"
-    },
-    {
-      "title": "In Greece, efforts grow to revive the craft of traditional wooden boat-building",
-      "link": "https://www.npr.org/2026/12/31/g-s1-126659/greece-wooden-boat-building-fishing",
-      "source": "NPR News",
-      "category": "us",
-      "summary": "The boat-building tradition goes back thousands of years in Greece, but has declined dramatically in recent years. A new generation of guardians is emerging and making an effort to revive the craft.",
-      "published": "2026-12-31T17:24:51+00:00",
       "image": null
     },
     {
@@ -1913,24 +2373,6 @@
       "image": null
     },
     {
-      "title": "Latest news bulletin | December 31st, 2026 – Evening",
-      "link": "https://www.euronews.com/video/2026/12/31/latest-news-bulletin-december-31st-2026-evening",
-      "source": "Euronews",
-      "category": "europe",
-      "summary": "Catch up with the most important stories from around Europe and beyond this December 31st, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
-      "published": "2026-12-31T17:00:26+00:00",
-      "image": "https://images.euronews.com/articles/stories/10/05/43/18/696x392_cmsv2_259c7f51-7293-52c1-b66e-9488f5f40f7a-10054318.jpg"
-    },
-    {
-      "title": "Mahmood ‘putting officers’ lives at risk’ by lending credibility to two-tier policing claims",
-      "link": "https://www.theguardian.com/uk-news/2026/dec/31/mahmood-putting-officers-lives-at-risk-by-lending-credibility-to-two-tier-policing-claims",
-      "source": "The Guardian UK",
-      "category": "uk",
-      "summary": "Exclusive: Former senior Met officer Neil Basu also says home secretary is undermining efforts to protect black and Asian communities Shabana Mahmood is putting police officers’ lives at risk and undermining efforts to protect black and…",
-      "published": "2026-12-31T17:00:01+00:00",
-      "image": "https://i.guim.co.uk/img/media/5fcdac1dad52e16d28d7b22d74c0643f7e6068d2/547_0_7920_6336/master/7920.jpg?width=700&quality=85&auto=format&fit=max&s=09548f262beb2a2c954840fc2cadd0fd"
-    },
-    {
       "title": "«Nel 2027 alle aziende sanitarie 90 milioni in più» L’annucio di Calcinaro",
       "link": "https://www.cronachepicene.it/2026/12/31/nel-2027-alle-aziende-sanitarie-90-milioni-in-piu-lannucio-di-calcinaro/636821/",
       "source": "Cronache Picene",
@@ -1949,33 +2391,6 @@
       "image": null
     },
     {
-      "title": "Councillor's knuckle duster a mistake, says party",
-      "link": "https://www.bbc.co.uk/news/articles/cmx227pyzv4qo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC England",
-      "category": "england",
-      "summary": "Reform UK says it will not take action against Theresa Arnold following her conviction.",
-      "published": "2026-12-31T16:45:16+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0c91/live/1e2dbdf0-0530-11f2-99bc-6bc8f8b395ce.jpg"
-    },
-    {
-      "title": "Police issue warning as viral ‘mog battles’ descend on Britain’s high streets",
-      "link": "https://www.theguardian.com/society/2026/dec/31/police-issue-warning-as-viral-mog-battles-descend-on-britains-high-streets",
-      "source": "The Guardian UK",
-      "category": "uk",
-      "summary": "Latest trend has seen hundreds of young men gather across Liverpool, Plymouth and Belfast to compete based on physical appearance Boys and young men with razor-sharp cheekbones are meeting up on high streets across Britain this week to…",
-      "published": "2026-12-31T16:42:18+00:00",
-      "image": "https://i.guim.co.uk/img/media/bf091d247829785e66ec4b992023d45836863ed8/464_0_4640_3712/master/4640.jpg?width=700&quality=85&auto=format&fit=max&s=d4bcd9d35ea7ba6a23a5e38cfc240fbf"
-    },
-    {
-      "title": "Japan marks the arrival of 2027 with ancient Buddhist traditions",
-      "link": "https://www.euronews.com/video/2026/12/31/japan-marks-the-arrival-of-2027-with-ancient-buddhist-traditions",
-      "source": "Euronews",
-      "category": "europe",
-      "summary": "Monks in Kyoto and crowds in Tokyo rang temple bells 108 times for Joya no Kane, seeking purification, then made Hatsumode visits to pray for a lucky 2027.",
-      "published": "2026-12-31T16:27:05+00:00",
-      "image": "https://images.euronews.com/articles/stories/10/05/42/49/696x392_cmsv2_3993a54b-e38d-5831-9214-adbc18bffe34-10054249.jpg"
-    },
-    {
       "title": "Why Putin finally admitted that a Russian cruise missile entered NATO territory",
       "link": "https://www.france24.com/en/europe/20261231-why-putin-finally-admitted-that-a-russian-cruise-missile-entered-nato-territory",
       "source": "France 24 Europe",
@@ -1983,15 +2398,6 @@
       "summary": "Russian President Vladimir Putin admitted for the first time this week that a Russian missile entered NATO territory by crossing into Finland’s airspace. While he told Finnish President Alexander Stubb that the wayward missile had been…",
       "published": "2026-12-31T16:26:03+00:00",
       "image": "https://s.france24.com/media/display/9b853d1c-0398-11f2-a585-b345180e84f4/w:1024/p:16x9/img-poutine-missile-finlande.jpg"
-    },
-    {
-      "title": "Underwater teams join search for missing teenager",
-      "link": "https://www.bbc.co.uk/news/articles/c69vve0231yyo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC England",
-      "category": "england",
-      "summary": "Jach, 19, was reportedly last seen on the evening of 17 December in Salford.",
-      "published": "2026-12-31T16:22:31+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6c35/live/487e8680-052f-11f2-99bc-6bc8f8b395ce.png"
     },
     {
       "title": "Anthropic confirms failed cyberattacks amid Google AI breach",
@@ -2073,15 +2479,6 @@
       "summary": "Price cap hike will wipe out £100 energy support payments as the typical gas and electricity bill climbs by £440 a year How to switch providers and is it worth it? Millions of households face an “intolerable” winter paying some of the…",
       "published": "2026-12-31T15:46:13+00:00",
       "image": "https://i.guim.co.uk/img/media/47354e3dd1e94f3768a788d2170d68d8adaf78ed/555_3276_6577_5265/master/6577.jpg?width=700&quality=85&auto=format&fit=max&s=c6251213b38a30bbb9c21e44082eab60"
-    },
-    {
-      "title": "Mother found dead at home helped women flee violence, family say",
-      "link": "https://www.bbc.co.uk/news/articles/cqvggpd251g3o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC England",
-      "category": "england",
-      "summary": "Melanie Carew's family say she \"always believed in the best of people\", after her death on Monday.",
-      "published": "2026-12-31T15:45:42+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/33ff/live/f691f330-0433-11f2-b462-6bbda1ac84cb.jpg"
     },
     {
       "title": "FTSE 100 ends the year 10% up despite war and rising interest rates",
@@ -2174,15 +2571,6 @@
       "image": null
     },
     {
-      "title": "Alle sette aziende sanitarie delle Marche 90 milioni in più rispetto al 2026",
-      "link": "https://www.ansa.it/marche/notizie/2026/12/31/alle-sette-aziende-sanitarie-delle-marche-90-milioni-in-piu-rispetto-al-2026_18753db9-07be-4ebd-a769-5ea052fe2177.html",
-      "source": "ANSA Marche",
-      "category": "south-marche",
-      "summary": "L'annuncio della Regione. Calcinaro: \"più possibilità di rispondere a esigenze cittadini\"",
-      "published": "2026-12-31T15:14:52+00:00",
-      "image": null
-    },
-    {
       "title": "Sicurezza nel Piceno nel 2026, 43 arresti e 40mila controlli della Polizia",
       "link": "https://www.ansa.it/marche/notizie/2026/12/31/sicurezza-nel-piceno-nel-2026-43-arresti-e-40mila-controlli-della-polizia_fb3e8c83-f989-4059-9862-4cf72f8606bd.html",
       "source": "ANSA Marche",
@@ -2201,15 +2589,6 @@
       "image": null
     },
     {
-      "title": "'Big loss' as popular Altrincham Market shop closes with immediate effect after 12 years",
-      "link": "https://www.manchestereveningnews.co.uk/whats-on/whats-on-news/big-loss-popular-altrincham-market-35123293",
-      "source": "MEN What's On",
-      "category": "events-manchester",
-      "summary": "'We have poured our hearts into this little corner of the market and done everything we possibly could to make it work'",
-      "published": "2026-12-31T15:12:07+00:00",
-      "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35123643.ece/ALTERNATES/s615/0_amr_men_311226_SC_02.jpg"
-    },
-    {
       "title": "How to make friends in London: 3 community groups",
       "link": "https://secretldn.com/how-to-make-friends-in-london-3-community-groups/",
       "source": "Secret London",
@@ -2217,24 +2596,6 @@
       "summary": "The post How to make friends in London: 3 community groups appeared first on Secret London .",
       "published": "2026-12-31T15:08:53+00:00",
       "image": null
-    },
-    {
-      "title": "I save £780 a year with simple tin method everyone ends up copying",
-      "link": "https://www.manchestereveningnews.co.uk/news/money-saving/save-780-year-simple-tin-35122861",
-      "source": "MEN What's On",
-      "category": "events-manchester",
-      "summary": "It's one of many money saving ideas people are sharing as we head into a new year",
-      "published": "2026-12-31T15:08:25+00:00",
-      "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35122880.ece/ALTERNATES/s615/0_EGR_311226savings_02jpeg.jpg"
-    },
-    {
-      "title": "‘The most important job you’ve never heard of’: the political outsider taking on California’s powerful insurance industry",
-      "link": "https://www.theguardian.com/us-news/2026/dec/31/california-insurance-commissioner-jane-kim",
-      "source": "The Guardian US",
-      "category": "us",
-      "summary": "Jane Kim has a bold plan in a state where natural disasters and rising costs have residents outraged – can she pull it off? When Jane Kim was stumping to become California’s next insurance commissioner, she called it “the most important…",
-      "published": "2026-12-31T15:00:52+00:00",
-      "image": "https://i.guim.co.uk/img/media/1f130ee47eef5bc7818b815810515a27b2643ee0/570_298_4292_3435/master/4292.jpg?width=700&quality=85&auto=format&fit=max&s=6b7be8ebde23094a26317ccaddcb750f"
     },
     {
       "title": "Hawksmoor’s £19 steak deal returns to Seven Dials",
@@ -2309,15 +2670,6 @@
       "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltd066ef06ad2271b4/6b2c2d6b7586536e29af9591/analytics-andreypopov-getty-2264719422.jpg?width=720&quality=80&disable=upscale"
     },
     {
-      "title": "What do the US military’s 2026 advances mean for its arms race with China?",
-      "link": "https://www.scmp.com/news/china/military/article/3379954/what-do-us-militarys-2026-advances-mean-its-arms-race-china",
-      "source": "SCMP China",
-      "category": "east-asia",
-      "summary": "From its first long-range hypersonic missile battery to a live-fire uncrewed combat aircraft test, the US advanced several marquee conventional military programmes in 2026 that could affect the military balance between Washington and…",
-      "published": "2026-12-31T14:30:07+00:00",
-      "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/31/ca9dabc4-bd32-403a-89d0-e5c15c9483c3_b3cb58c9.jpg?itok=6eXJj4nN&v=1798709839"
-    },
-    {
       "title": "Scottish bank holidays for 2027 confirmed as UK Government issues full list",
       "link": "https://www.edinburghlive.co.uk/news/edinburgh-news/scottish-bank-holidays-2027-confirmed-35123307",
       "source": "Edinburgh Live",
@@ -2352,15 +2704,6 @@
       "summary": "There have been plenty of new restaurants to get your forks and knives into.",
       "published": "2026-12-31T14:12:22+00:00",
       "image": "https://i2-prod.glasgowlive.co.uk/incoming/article34566278.ece/ALTERNATES/s615/2_LE-SET-LOBSTER-TOASTjpgs.jpg"
-    },
-    {
-      "title": "In New Year’s speech, Xi focuses China on key Communist Party congress",
-      "link": "https://www.scmp.com/news/china/politics/article/3379986/new-years-speech-xi-focuses-china-key-communist-party-congress",
-      "source": "SCMP China",
-      "category": "east-asia",
-      "summary": "President Xi Jinping applauded China for its economic resilience, pointed ahead to the Communist Party’s national congress and called for all-out efforts to build a “world-class military” in his annual televised New Year’s address on…",
-      "published": "2026-12-31T14:12:02+00:00",
-      "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/31/df9bd8c4-5f79-47d9-a6df-25dc9394582e_0a029837.jpg?itok=UJ0TGYzc&v=1798726315"
     },
     {
       "title": "Father 'shocked' as childminder who left more than 20 children alone eligible for early release",
@@ -2453,15 +2796,6 @@
       "image": null
     },
     {
-      "title": "Nell’anno del caldo record, l’agricoltura resiste alla siccità: bene vino e olio",
-      "link": "https://www.cronachepicene.it/2026/12/31/nellanno-del-caldo-record-lagricoltura-resiste-alla-siccita-bene-vino-e-olio/636785/",
-      "source": "Cronache Picene",
-      "category": "south-marche",
-      "summary": "ANALISI - Resoconto del 2026 realizzato dagli esperti dell’Amap: remperature mai così elevate, deficit di pioggia e grandinate mettono alla prova i campi. Ma il bilancio delle principali colture resta positivo: buona qualità per cereali…",
-      "published": "2026-12-31T13:54:23+00:00",
-      "image": "https://www.cronachepicene.it/wp-content/uploads/2018/01/agricoltura.jpg"
-    },
-    {
       "title": "Police guidance warns parents could face prosecution over babysitting 'grey area'",
       "link": "https://www.glasgowlive.co.uk/news/glasgow-news/police-guidance-warns-parents-could-35122338",
       "source": "Glasgow Live",
@@ -2478,15 +2812,6 @@
       "summary": "Prime minister Péter Magyar returns from holiday after attack by suspect believed to have made racist threats A 56-year-old man suspected of posting racist threats online has been arrested after shooting and killing a nine-year-old Roma…",
       "published": "2026-12-31T13:41:41+00:00",
       "image": "https://i.guim.co.uk/img/media/fbeab89870f2d0211560e019b70df4bf46f16737/1155_34_5717_4573/master/5717.jpg?width=700&quality=85&auto=format&fit=max&s=7ad4ce94d3e09ce6e30120dd2d50b566"
-    },
-    {
-      "title": "New Zealand welcomes 2027 with fireworks over Auckland's Sky Tower",
-      "link": "https://www.euronews.com/video/2026/12/31/new-zealand-welcomes-2027-with-fireworks-over-aucklands-sky-tower",
-      "source": "Euronews",
-      "category": "europe",
-      "summary": "Auckland’s Sky Tower lit up in changing colours and fireworks as New Zealand became one of the first countries to ring in 2027 in style.",
-      "published": "2026-12-31T13:39:32+00:00",
-      "image": "https://images.euronews.com/articles/stories/10/05/40/92/696x392_cmsv2_2576a9a1-8b9d-5cb7-a33f-354bf34c0a87-10054092.jpg"
     },
     {
       "title": "I send HTML email, and you probably should, too",
@@ -2507,24 +2832,6 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/57a7/live/19a611c0-0516-11f2-8c99-63d4bb1b0bbe.jpg"
     },
     {
-      "title": "New Year's Eve travel warning issued for Manchester amid 19-hour weather alert",
-      "link": "https://www.manchestereveningnews.co.uk/whats-on/whats-on-news/new-years-eve-travel-warning-35122739",
-      "source": "MEN What's On",
-      "category": "events-manchester",
-      "summary": "Nearly 22,000 people will be heading into Manchester for the free New Year's Eve celebrations tonight",
-      "published": "2026-12-31T13:22:27+00:00",
-      "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35122924.ece/ALTERNATES/s615/0_Manchester-giant-Ferris-wheel-Albert-Square-_18JPG.jpg"
-    },
-    {
-      "title": "Elezioni, la Corte dei conti promuove le 14 liste: nessuna sanzione",
-      "link": "https://www.cronachepicene.it/2026/12/31/elezioni-la-corte-dei-conti-promuove-le-14-liste-nessuna-sanzione/636830/",
-      "source": "Cronache Picene",
-      "category": "south-marche",
-      "summary": "SAN BENEDETTO - Esaminati i rendiconti delle formazioni in corsa alle amministrative di maggio. Tutte sono rimaste sotto il tetto di spesa di 41.116 euro. Segnalati finanziamenti non documentati per Cambia San Benedetto e Partito…",
-      "published": "2026-12-31T13:01:22+00:00",
-      "image": "https://www.cronachepicene.it/wp-content/uploads/2021/10/san-benedetto-voto-3-e1798721909472.jpeg"
-    },
-    {
       "title": "Around 241,150 Manchester homes in bands A to D due £100 energy payment from January 2027: here’s when and how you’ll receive the money",
       "link": "https://secretmanchester.com/100-household-energy-payment-manchester-january-2027/",
       "source": "Secret Manchester",
@@ -2543,15 +2850,6 @@
       "image": null
     },
     {
-      "title": "Storm Eric to bring snow and strong winds in new year as warnings issued for parts of UK",
-      "link": "https://www.bbc.co.uk/weather/articles/crvgg8jelg1xo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC UK",
-      "category": "uk",
-      "summary": "Some snow, ice and strong winds are in the forecast as people get ready to celebrate the new year.",
-      "published": "2026-12-31T12:34:04+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/acee/live/985efa30-053a-11f2-857b-116d6e26972c.jpg"
-    },
-    {
       "title": "Presidenza della Conferenza dei Sindaci, Eleuteri: «Anche la montagna ha il suo ruolo, ci sono sindaci adeguati»",
       "link": "https://www.cronachefermane.it/2026/12/31/presidenza-della-conferenza-dei-sindaci-eleuteri-anche-la-montagna-ha-il-suo-ruolo-ci-sono-sindaci-adeguati/807959/",
       "source": "Cronache Fermane",
@@ -2568,33 +2866,6 @@
       "summary": "Back in 2016, Glaswegian Dean went viral for his overly enthusiastic facial expressions as Jackie addressed the nation live from the BBC studio.",
       "published": "2026-12-31T12:23:46+00:00",
       "image": "https://i2-prod.glasgowlive.co.uk/incoming/article35122559.ece/ALTERNATES/s615/4_Jackie-Bird-Dean-Aldi.jpg"
-    },
-    {
-      "title": "California storm disrupts New Year's plans. And, missed chances to investigate Epstein",
-      "link": "https://www.npr.org/2026/12/31/g-s1-161838/up-first-newsletter-ukraine-russia-california-storm-jeffrey-epstein-google-hacker",
-      "source": "NPR News",
-      "category": "us",
-      "summary": "A powerful storm is upending New Year's plans across California. And, a new report from New Mexico reveals how Jeffrey Epstein's abuse went unchecked for years.",
-      "published": "2026-12-31T12:23:21+00:00",
-      "image": null
-    },
-    {
-      "title": "Crowd cheers as off-duty officer detains suspect",
-      "link": "https://www.bbc.co.uk/news/articles/cky99v47yz55o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC England",
-      "category": "england",
-      "summary": "Police say the teenager was being chased by a beat officer on a bicycle.",
-      "published": "2026-12-31T12:18:39+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c298/live/ba249fb0-046f-11f2-922a-7dfd0ce134df.png"
-    },
-    {
-      "title": "PLA activity around Taiwan dropped in 2026. Will the trend continue in the new year?",
-      "link": "https://www.scmp.com/news/china/military/article/3379965/pla-activity-around-taiwan-dropped-2026-will-trend-continue-new-year",
-      "source": "SCMP China",
-      "category": "east-asia",
-      "summary": "People’s Liberation Army activities around Taiwan dropped in 2026, reversing the steady escalation seen in recent years. From August 2022 to the end of 2025, fighter jets, warships and coastguard vessels approached the island on almost a…",
-      "published": "2026-12-31T12:08:23+00:00",
-      "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/31/fbb8dff9-34db-4894-810a-5965cad9baac_51c8079a.jpg?itok=HoD3HiGG&v=1798714938"
     },
     {
       "title": "From Gucci to Lululemon: How a boss's blunder can hurt a business",
@@ -2649,24 +2920,6 @@
       "summary": "'Hostile activity' ruled out after HMS Glasgow warship flooded",
       "published": "2026-12-31T11:49:13+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f73f/live/5ea26530-014c-11f2-b31d-41f86b6a9378.jpg"
-    },
-    {
-      "title": "In 1937, a Manchester pub landlord built a stage halfway up the wall above drinkers’ heads; almost 90 years later, Joy Division’s early haunt is hosting an intimate Marvin Gaye…",
-      "link": "https://secretmanchester.com/band-on-the-wall-manchester-pub-joy-division-marvin-gaye/",
-      "source": "Secret Manchester",
-      "category": "events-manchester",
-      "summary": "A tribute to Marvin Gaye in Manchester Read more: Just a 3-minute walk from Manchester Victoria station: This medieval Gothic landmark is transforming its historic 11114-foot-wideave into a concert venue. The post In 1937, a Manchester pub…",
-      "published": "2026-12-31T11:46:57+00:00",
-      "image": null
-    },
-    {
-      "title": "Why unrest in Bangladesh over Hasina’s failed return may hurt its garment sector",
-      "link": "https://www.scmp.com/week-asia/economics/article/3379968/why-unrest-bangladesh-over-hasinas-failed-return-may-hurt-its-garment-sector",
-      "source": "SCMP Asia",
-      "category": "east-asia",
-      "summary": "Political unrest in Bangladesh following ousted leader Sheikh Hasina’s failed bid to re-enter the country could undermine international confidence in its garment industry just as India stands to gain greater access to Western markets…",
-      "published": "2026-12-31T11:30:15+00:00",
-      "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/31/8f30643d-5939-4cba-a5cd-bc4ea1649d11_ee6cc72d.jpg?itok=UYXuEMnd&v=1798716612"
     },
     {
       "title": "Edinburgh A90 collision triggers delays for Hogmanay drivers as road restricted",
@@ -2741,24 +2994,6 @@
       "image": "https://cdn.sanity.io/images/cxgd3urn/production/12fbaddeaf9e82788c767378e8f75272b2210335-1656x1104.jpg?w=460"
     },
     {
-      "title": "Bulgaria sees battle play out over communist-era secret police archives",
-      "link": "https://www.france24.com/en/tv-shows/revisited/20261231-bulgaria-sees-battle-play-out-over-archives-of-communist-secret-police-comdos-radev",
-      "source": "France 24 Europe",
-      "category": "europe",
-      "summary": "Just a few months after its election in April, Bulgaria's government tabled a bill aimed at closing the commission responsible for storing archives and revealing citizens' links to the former communist regime's secret police. For the…",
-      "published": "2026-12-31T10:50:56+00:00",
-      "image": "https://s.france24.com/media/display/9742c0b6-0376-11f2-b2ad-59ec80bf33d0/w:1024/p:16x9/billet-retour-EN-3.png"
-    },
-    {
-      "title": "Edinburgh set for over 55,000 Hogmanay revellers as city prepares for iconic street party",
-      "link": "https://www.edinburghlive.co.uk/news/edinburgh-news/edinburgh-set-over-55000-hogmanay-35121895",
-      "source": "Edinburgh Live",
-      "category": "edinburgh",
-      "summary": "The capital, dubbed the 'Home of Hogmanay', is preparing for one of its biggest New Year parties yet",
-      "published": "2026-12-31T10:43:38+00:00",
-      "image": "https://i2-prod.edinburghlive.co.uk/incoming/article35121906.ece/ALTERNATES/s615/0_JS287182892.jpg"
-    },
-    {
       "title": "Festività e prenotazioni, il ministero del Turismo: «Nelle Marche saturazione al 57,4%»",
       "link": "https://www.cronachefermane.it/2026/12/31/turismo-e-prenotazioni-il-ministero-nelle-marche-saturazione-al-574/807934/",
       "source": "Cronache Fermane",
@@ -2777,15 +3012,6 @@
       "image": "https://dam.mediacorp.sg/image/upload/s--xnYRmuTM--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-12-31T102709Z_1_LYNXMPEMBU0F7_RTROPTP_3_G20-SUMMIT.JPG?itok=mp-oEvak"
     },
     {
-      "title": "Indulgenza plenaria in occasione degli 800 anni della facciata del Duomo",
-      "link": "https://www.cronachefermane.it/2026/12/31/indulgenza-plenaria-in-occasione-degli-800-anni-della-facciata-del-duomo/807932/",
-      "source": "Cronache Fermane",
-      "category": "south-marche",
-      "summary": "FERMO - Domani primo gennaio inizia l’anno giubilare per la Cattedrale di Fermo",
-      "published": "2026-12-31T10:33:20+00:00",
-      "image": null
-    },
-    {
       "title": "AI in 2027: What to Expect, and How We Got Here From 2020",
       "link": "https://www.marktechpost.com/2026/12/31/ai-in-2027/",
       "source": "MarkTechPost",
@@ -2802,15 +3028,6 @@
       "summary": "From fashion royalty to beloved TV faces and singer-songwriters, a look back at the public figures and celebrities who died in Italy in 2026. Italy has said farewell to a long list of celebrities and notable public figures this year, from…",
       "published": "2026-12-31T10:28:54+00:00",
       "image": "https://www.wantedinrome.com/i/preview/storage/uploads/2026/12/The_stars_Italy_said_goodbye_to_in_2026.jpg"
-    },
-    {
-      "title": "Avalanche in Indian Kashmir kills 28, 60 missing",
-      "link": "https://www.scmp.com/news/asia/south-asia/article/3379961/more-60-feared-killed-avalanche-indian-kashmir",
-      "source": "SCMP Asia",
-      "category": "east-asia",
-      "summary": "A massive avalanche buried a village in Indian-administered Kashmir killing 28 people and leaving 60 others missing, the region’s deputy chief minister said on Thursday. The picturesque Himalayan region has been battling its worst winter…",
-      "published": "2026-12-31T10:23:12+00:00",
-      "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/31/956f48f5-c3b5-48b3-aee3-21fa95cdbcdf_5870977f.jpg?itok=GZpPg2_e&v=1798712588"
     },
     {
       "title": "Johor Bahru-Singapore RTS Link completes systems testing, trial runs ahead of planned February 2027 opening",
@@ -2867,15 +3084,6 @@
       "image": "https://cdn.sanity.io/images/cxgd3urn/production/dd96543ab7dc109f76e493cbb86dbdcaa2dc2851-4250x2835.jpg?w=460"
     },
     {
-      "title": "Household energy bills forecast to fall in spring - but by just 1%",
-      "link": "https://www.bbc.co.uk/news/articles/cr1eegddg6ewo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "category": "finance",
-      "summary": "Costs will remain high following a sharp rise in January, energy consultancy Cornwall Insight predicts.",
-      "published": "2026-12-31T09:21:59+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f288/live/4f7732b0-0549-11f2-b462-6bbda1ac84cb.jpg"
-    },
-    {
       "title": "Bizarre crocodiles ruled Australia for 50 million years. What happened to them?",
       "link": "https://www.sciencedaily.com/releases/2026/12/261222065132.htm",
       "source": "ScienceDaily Anthropology",
@@ -2885,33 +3093,6 @@
       "image": null
     },
     {
-      "title": "Can Myanmar persuade rebel armies to join peace talks with China’s backing?",
-      "link": "https://www.scmp.com/week-asia/politics/article/3379945/can-myanmar-persuade-rebel-armies-join-peace-talks-chinas-backing",
-      "source": "SCMP Asia",
-      "category": "east-asia",
-      "summary": "Myanmar President Min Aung Hlaing’s visit to China this week could strengthen his government’s position ahead of February’s peace talks, but analysts say Beijing’s considerable influence over ethnic armed groups may do little to persuade…",
-      "published": "2026-12-31T09:00:29+00:00",
-      "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/31/4d0ad45c-5a89-4d79-9ec8-b28662a69055_76d2a413.jpg?itok=YONT8yxC&v=1798707624"
-    },
-    {
-      "title": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft",
-      "link": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
-      "source": "The Hacker News",
-      "category": "cybersecurity",
-      "summary": "Artificial intelligence (AI) company Anthropic was unsuccessfully targeted by a cyber attack similar to a recent incident disclosed by Google this week. The AI behemoth detected and successfully blocked attempts to breach its systems…",
-      "published": "2026-12-31T08:51:31+00:00",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjzs3XHq0IhYwcT0H6_jH-BB8VhjiBQk84lWMgaCLjsN17LEw2HJq_nsZ7OZO2yjLehV5Ivn3b7lEYb8NenP80p5U8IzGYl1VAfwRU1MiuVgPwAEW4IKYSXwan5cJMaDOyDau2FIZ9fuy8eGE1QJz8QAISWvbK1FCCmN02GC9s9r4ymSR5QrXyFmvbTWD1l/s1600/claude-ai-attack.jpg"
-    },
-    {
-      "title": "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut",
-      "link": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html",
-      "source": "The Hacker News",
-      "category": "cybersecurity",
-      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added eight security flaws impacting Trellix HX Console, Broadcom VMware vCenter, and PaperCut NG and MF to its Known Exploited Vulnerabilities (KEV) catalog…",
-      "published": "2026-12-31T08:48:35+00:00",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgTq-onfBza4MAOVAg05MLtcZU5PkIxwRYlaIul8_TW487RJ5UqR_8aj8bQKoJ-qKRAtMYtcxJBEohflLpI9a3UcUcFZDxbNms5H-a-oalcsQzxZWEm30SRhlDS7h3VND1Lp7EjmxY1WPWmanbwkMc9nHOgPNuEmHByFfewqjx6tBEXD-f5pd85IpHgq7e4/s1600/vm-tre-paper.jpg"
-    },
-    {
       "title": "At least 65 dead in avalanche in Indian Kashmir amid worst snowfall in decades",
       "link": "https://www.channelnewsasia.com/asia/60-people-feared-dead-avalanche-indian-kashmir-6743431",
       "source": "CNA Asia",
@@ -2919,15 +3100,6 @@
       "summary": "The heaviest snowfall in decades has battered the Himalayan region, cutting off villages, leaving thousands stranded and hampering rescue efforts.",
       "published": "2026-12-31T08:42:00+00:00",
       "image": "https://dam.mediacorp.sg/image/upload/s--EYel4fRd--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-12-30T151846Z_1_LYNXMPEMBT0Y8_RTROPTP_3_INDIA-KASHMIR-SNOWFALL.JPG?itok=M-NmlkKf"
-    },
-    {
-      "title": "Google Rolls Out Post-Quantum TLS Protection for Supported Android 12 and Newer Devices",
-      "link": "https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html",
-      "source": "The Hacker News",
-      "category": "cybersecurity",
-      "summary": "Google has announced that it's upgrading Android's network stack to be quantum-resistant to combat the threat posed by the advent of a future quantum computer. To that end, the tech giant said it's rolling out hybrid post-quantum key…",
-      "published": "2026-12-31T08:34:19+00:00",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj4kBDc1L0uVWQcckRU5kBguwkkiYcZHGaSCRpElmkmdkR9wgzD6qlUCFQywVDQEdlSbVqZCtrNrU_56KmizjvaPNDdcYMEyj8mrPWDcGX8FFi3UglUdw-KV67l33U6pnZz3F_YaiQGCoFNyfw_ymU4lA0sAE6_SGGXOofoq64aVHcZlGMUKrs11rDhzcGJ/s1600/android-google.jpg"
     },
     {
       "title": "Alibaba Qwen Releases Qwen-Audio-4 Live, ASR and TTS Voice Models",
@@ -2975,15 +3147,6 @@
       "image": "https://assets.londonist.com/uploads/2026/12/55156954439_529b369e87_o.jpg"
     },
     {
-      "title": "Crans-Montana survivors, loved ones brace for first anniversary of fire tragedy",
-      "link": "https://www.france24.com/en/europe/20261231-crans-montana-survivors-loved-ones-brace-for-first-anniversary-of-fire-tragedy",
-      "source": "France 24 Europe",
-      "category": "europe",
-      "summary": "Survivors and bereaved loved ones of the deadly New Year fire in Switzerland's Crans-Montana, which left 41 people dead and 115 others injured, are bracing themselves for the first anniversary of the tragedy. The fire at Le Constellation…",
-      "published": "2026-12-31T07:26:37+00:00",
-      "image": "https://s.france24.com/media/display/55238e8c-04e7-11f2-8197-dda51d11c6f2/w:1024/p:16x9/AP26358562293173.jpg"
-    },
-    {
       "title": "Trump signs legislation to ban Chinese cars from US market",
       "link": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
       "source": "BBC Business",
@@ -2991,15 +3154,6 @@
       "summary": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
       "published": "2026-12-31T07:20:23+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/99bf/live/746fb2e0-04d1-11f2-955a-b9e0d271b841.jpg"
-    },
-    {
-      "title": "Please Do Not Install Code Generated By LLMs Into GNU Packages",
-      "link": "https://www.gnu.org/philosophy/tentative-no-llm-code.html",
-      "source": "Lobsters",
-      "category": "cs",
-      "summary": "I asked rms what the current stand of GNU project on LLM generated code is, he said he posted a message on gnu-prog mailing list last week and also into gnu.org. I didn't find anything on gnu.org other than the above link (which has a May…",
-      "published": "2026-12-31T07:19:44+00:00",
-      "image": null
     },
     {
       "title": "Trasportato ai confini del mondo quantistico il più grande oggetto di sempre",
@@ -3027,15 +3181,6 @@
       "summary": "This is a weekly round-up of London's rail transport news... Read more ›",
       "published": "2026-12-31T07:00:36+00:00",
       "image": null
-    },
-    {
-      "title": "Cambodia detains North Korean on US$1.2 billion cryptocurrency fraud charges",
-      "link": "https://www.channelnewsasia.com/asia/cambodia-detains-north-korean-us12-billion-cryptocurrency-fraud-charges-6744241",
-      "source": "CNA Asia",
-      "category": "east-asia",
-      "summary": "The case is linked to multiple online scam groups targeting American and Canadian nationals, according to local media reports.",
-      "published": "2026-12-31T06:58:00+00:00",
-      "image": "https://dam.mediacorp.sg/image/upload/s--gYp4rShC--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-12-31T164100Z_2_LYNXMPEMBU053_RTROPTP_3_FINTECH-CRYPTO.JPG?itok=evKIdUWM"
     },
     {
       "title": "Tour bus cliff crash kills 23 tourists in eastern Turkey",
@@ -3074,15 +3219,6 @@
       "image": null
     },
     {
-      "title": "NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries",
-      "link": "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html",
-      "source": "The Hacker News",
-      "category": "cybersecurity",
-      "summary": "The U.S. National Institute of Standards and Technology has deprecated P-256 and Ed25519, two widely used signature and key-exchange algorithms, and will disallow their use for new digital signatures and new key establishment after…",
-      "published": "2026-12-31T02:17:50+00:00",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgQbqt77OhwCGxuGimqJlbPN53vt-v2XsTxhqGXnD-Q8VLt0t56h8IKxSKkxucGI9prjoeYzuQR_8t_Hq4JPpihiyiHw9EYHum6yFeMTxHwKAAT44DcgY_CmY9vz-vlBxgzX1PInzRSIKEivj0yyTtczOT_kR3KenR1cFrxGuj6aC0bjGF8vSXSJ9UO2LE/s1600/nsa-2.jpg"
-    },
-    {
       "title": "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
       "link": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
       "source": "BBC Asia",
@@ -3099,15 +3235,6 @@
       "summary": "This comes even as banks and digital payment providers report service disruptions.",
       "published": "2026-12-31T01:08:51+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3b6a/live/65d7fbd0-04b2-11f2-a93c-af67cc99c650.jpg"
-    },
-    {
-      "title": "Rising costs and fears of blackouts: Inside the battle to keep Britain's lights on",
-      "link": "https://www.bbc.co.uk/news/articles/cwz0kze7zxjmo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "category": "finance",
-      "summary": "Questions are being raised about Britain's energy security and the system's increasing cost.",
-      "published": "2026-12-31T00:07:05+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/41e2/live/2e0bedd0-fdf3-11f1-83aa-1be806eb3ef7.jpg"
     },
     {
       "title": "The Indian Atelier Behind Couture’s Biggest Names Is Becoming an Art-World Power Player",
@@ -3425,15 +3552,6 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/590f/live/9961bcb0-0454-11f2-b858-7d969661e661.jpg"
     },
     {
-      "title": "Glasgow police investigate alleged assault on woman at protest over US attack on Cuba",
-      "link": "https://www.theguardian.com/uk-news/2026/dec/30/glasgow-police-investigate-assault-woman-protest-us-attack-on-cuba",
-      "source": "The Guardian Scotland",
-      "category": "scotland",
-      "summary": "Scuffles broke out in Glasgow between pro-Cuba demonstrators and masked counter-protesters Police are investigating the suspected assault of a woman in Glasgow after disorder during protests over the US’s attack on Cuba. Scuffles broke out…",
-      "published": "2026-12-30T12:45:42+00:00",
-      "image": "https://i.guim.co.uk/img/media/e578b8a947847553c5b78b9d4a7561e56b92b9c5/390_0_4320_3456/master/4320.jpg?width=700&quality=85&auto=format&fit=max&s=90cfddf9c3bf2d3fb06e697dec6d402f"
-    },
-    {
       "title": "Quoting Helen Toner",
       "link": "https://simonwillison.net/2026/Dec/30/helen-toner/",
       "source": "Simon Willison",
@@ -3486,15 +3604,6 @@
       "summary": "After making its debut on the Pixel 10 last year, Google is now scrapping the Camera Coach feature that's designed to help you take better photos. In an email sent to Pixel users, Google says Camera Coach will be automatically removed from…",
       "published": "2026-12-30T11:00:48+00:00",
       "image": null
-    },
-    {
-      "title": "How to Be Curious in 2027",
-      "link": "https://hyperallergic.com/how-to-be-curious-in-2027/",
-      "source": "Hyperallergic",
-      "category": "art",
-      "summary": "Following the trail of a mysterious empty pedestal, daring to be wrong about a controversial art historical couple, and other stories of intrepidness.",
-      "published": "2026-12-30T11:00:00+00:00",
-      "image": "https://storage.ghost.io/c/51/f8/51f871d8-b6be-4a73-b958-0ca4fff0110a/content/images/2026/12/IMG_2948.jpg"
     },
     {
       "title": "Documenta, Skulptur Projekte Münster and Site Santa Fe: our pick of the biennials, triennials and festivals of 2027",
@@ -4181,15 +4290,6 @@
       "image": "https://assets.londonist.com/uploads/2023/12/xmas-tree-recycling-london.jpg"
     },
     {
-      "title": "Ukraine: Zelenskyy warns of large Russian strikes before New Year",
-      "link": "https://www.dw.com/en/ukraine-zelenskyy-warns-of-large-russian-strikes-before-new-year/live-80297150?maca=en-rss-en-eu-2092-rdf",
-      "source": "DW Europe",
-      "category": "europe",
-      "summary": "The Ukrainian president warned that \"massive\" Russian strikes are possible before New Year's Eve. Overnight missile strikes have cut off the heating supply to more than 3,000 apartment buildings in Kyiv.",
-      "published": "2026-12-26T17:10:00+00:00",
-      "image": null
-    },
-    {
       "title": "Everything travellers in Europe need to know about the start of ETIAS in 2027",
       "link": "https://www.thelocal.it/20261226/everything-travellers-in-europe-need-to-know-about-the-start-of-etias-in-2027",
       "source": "The Local Italy",
@@ -4568,15 +4668,6 @@
       "image": "https://images.aeonmedia.co/images/ef1898ec-b0f7-4f4a-9ed4-6f8ef5d80b92/gettyimages-3431874.jpg?width=1200&quality=75&format=auto"
     },
     {
-      "title": "A Gallery of Lions of Mesopotamia: The King's Promise of Safety",
-      "link": "https://www.worldhistory.org/collection/272/a-gallery-of-lions-of-mesopotamia/",
-      "source": "World History Encyclopedia",
-      "category": "history",
-      "summary": "The Asiatic lion in Mesopotamia symbolized the forces of chaos, which the king defeated in his role as a champion of order and civilization. Lions appear in works of art from the Early Dynastic Period in Mesopotamia (circa 2900 to circa…",
-      "published": "2026-12-22T10:00:07+00:00",
-      "image": "https://www.worldhistory.org/img/c/p/1500x1500/2490.jpg"
-    },
-    {
       "title": "MIT engineers use AI to reduce wear and tear in green hydrogen production",
       "link": "https://news.mit.edu/2026/mit-engineers-use-ai-reduce-wear-and-tear-green-hydrogen-production-1222",
       "source": "MIT News AI",
@@ -4649,15 +4740,6 @@
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2292059313-1152x648-1797888418.jpg"
     },
     {
-      "title": "25 Indie Rock Tours We’re Excited For in 2027",
-      "link": "https://brooklynvegan.com/blogs/magazine/25-indie-rock-tours-were-excited-for-in-2027",
-      "source": "BrooklynVegan",
-      "category": "music",
-      "summary": "2027 is already shaping up to be a pretty great year for shows. Early day BrooklynVegan favorites like Beirut, Land of Talk, and Clap Your Hands Say Yeah are active. English shoegaze vets Chapterhouse will celebrate the 35th anniversary of…",
-      "published": "2026-12-21T20:51:16+00:00",
-      "image": null
-    },
-    {
       "title": "La Clique Noël, Palais du Variété Edinburgh, Review",
       "link": "https://edinburghguide.com/reviews/circus/la-clique-noel-palais-du-variete-edinburgh-review-22199",
       "source": "Edinburgh Guide",
@@ -4683,15 +4765,6 @@
       "summary": "",
       "published": "2026-12-21T17:08:49+00:00",
       "image": null
-    },
-    {
-      "title": "An-Ting & Ian Gallagher Head Beneath the Waves for Underwater",
-      "link": "https://thequietus.com/news/an-ting-ian-gallagher-heave-beneath-the-waves-for-underwater/",
-      "source": "The Quietus",
-      "category": "music",
-      "summary": "Tour and album of collaboration inspired by under-sea life coming in 2027 Dr An-Ting Chang, composer, musician, and research fellow at Norwich University of the Arts, is to release an album and perform a UK tour with physicist and…",
-      "published": "2026-12-21T17:00:09+00:00",
-      "image": "https://thequietus.com/app/uploads/2026/12/An-Ting-lo-700x466.jpg"
     },
     {
       "title": "Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling",
@@ -5036,15 +5109,6 @@
       "image": "https://edinburghguide.com/sites/default/files/styles/max_870/public/2026/20231231_EdHogmanay_02-Fireworks-10pm11pm_HR003-ed.jpg?itok=KWTzwpWy"
     },
     {
-      "title": "Yo La Tengo announce 2027 North American tour",
-      "link": "https://brooklynvegan.com/blogs/magazine/yo-la-tengo-announce-2027-north-american-tour",
-      "source": "BrooklynVegan",
-      "category": "music",
-      "summary": "Yo La Tengo have announced a massive North American tour for spring 2027. The 31-date run, titled ‘An Evening With Yo La Tengo,’ will bring the New Jersey trio across the country, kicking off May 7 in Philadelphia and wrapping up June 26…",
-      "published": "2026-12-15T16:54:00+00:00",
-      "image": null
-    },
-    {
       "title": "Cinders! – Scottish Ballet (2026), Festival Theatre Edinburgh, Review",
       "link": "https://edinburghguide.com/reviews/theatre/cinders-scottish-ballet-2026-festival-theatre-edinburgh-review-22196",
       "source": "Edinburgh Guide",
@@ -5061,15 +5125,6 @@
       "summary": "The NemesIIS fallout is still very much in play.",
       "published": "2026-12-14T21:38:06+00:00",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2023/09/code-vulnerability-security-1000x648.jpg"
-    },
-    {
-      "title": "Tour news: Swervedriver, A Perfect Circle, Foo Fighters, Piss, Snail Mail, Movements, and more",
-      "link": "https://brooklynvegan.com/blogs/magazine/tour-news-swervedriver-a-perfect-circle-foo-fighters-piss-snail-mail-movements-and-more",
-      "source": "BrooklynVegan",
-      "category": "music",
-      "summary": "Here’s a roundup of recent tour news — which we’re finally getting going again. Check the Tour Dates category for more. SWERVEDRIVER, RIDE, AND HUM Swervedriver just announced more headline U.S. dates for 2027, including a stop at Saint…",
-      "published": "2026-12-14T18:57:25+00:00",
-      "image": null
     },
     {
       "title": "Aaron M. Logan – Placid Drive",
@@ -5216,24 +5271,6 @@
       "image": null
     },
     {
-      "title": "BV 2026 Holiday Gift Guide for Music Lovers",
-      "link": "https://brooklynvegan.com/blogs/magazine/2026-gift-guide-music-lovers",
-      "source": "BrooklynVegan",
-      "category": "music",
-      "summary": "It’s that time again: the holidays are back, and so are the long gift lists. Whether you’re searching for the perfect music-inspired gifts for friends and family or treating yourself to something special, BV has you covered. With a curated…",
-      "published": "2026-12-08T18:28:50+00:00",
-      "image": null
-    },
-    {
-      "title": "Shudder To Think announce ‘Yes Machine,’ first album in 30 years",
-      "link": "https://brooklynvegan.com/blogs/magazine/shudder-to-think-the-whole-listen",
-      "source": "BrooklynVegan",
-      "category": "music",
-      "summary": "Shudder To Think have announced Yes Machine, their first album in 30 years, out Feb. 26 via Dischord. It follows this year’s great Who Sent You? EP which followed a 7″ on Dischord in 2025 which was their first new music since the ’90s…",
-      "published": "2026-12-08T15:26:04+00:00",
-      "image": null
-    },
-    {
       "title": "DreamScenes – December 2026",
       "link": "https://www.ambientblog.net/dreamscenes-december-2026/",
       "source": "Ambientblog",
@@ -5313,15 +5350,6 @@
       "summary": "Light-hearted but not light-weighted: Andrew Heath's Collected Light Patterns --- published on Ambientblog ---",
       "published": "2026-11-30T18:43:04+00:00",
       "image": "https://www.ambientblog.net/blog/wp-content/uploads/2026/10/Andrew-Heath-CLP-350x350.jpg"
-    },
-    {
-      "title": "Santacon Documentary Takes You Back To ’90s NYC",
-      "link": "https://brooklynvegan.com/blogs/magazine/santacon-documentary-takes-you-back-to-90s-nyc",
-      "source": "BrooklynVegan",
-      "category": "music",
-      "summary": "‘Santacon’ doc director Seth Porges stopped by to tell us about his new documentary. In his own words… “Santacon.” Just the word is enough to make most New Yorkers gag. You know the deal: Fistfights. Projectile vomiting.Thousands of drunk…",
-      "published": "2026-11-27T16:32:14+00:00",
-      "image": null
     },
     {
       "title": "Network Researchers Nail Down Theory of ‘Perfect Resilience’",
@@ -5736,15 +5764,6 @@
       "summary": "By Jocelyn Hitchcock, Contributing Writer, Classical Wisdom The Pompeii Mosaics: The Volcano Erupts For nearly 2000 years Pompeii and its destruction has captivated the minds of historians, archaeologists, and tourists alike. Although lost…",
       "published": "2022-05-16T00:34:09+00:00",
       "image": "https://classicalwisdom.com/wp-content/uploads/2022/05/mosaic-header.jpg"
-    },
-    {
-      "title": "27 of the most recognisable films and TV shows filmed right here in Manchester – from Marvel blockbusters to time-travelling cult classics",
-      "link": "https://secretmanchester.com/best-films-and-tv-shows-filmed-in-manchester/",
-      "source": "Secret Manchester",
-      "category": "events-manchester",
-      "summary": "Fancy something on the spooky side? Check out The Most Unnerving Horror Films And Television Series Set In And Around Greater Manchester The post 27 of the most recognisable films and TV shows filmed right here in Manchester – from Marvel…",
-      "published": "2022-01-07T13:03:14+00:00",
-      "image": null
     },
     {
       "title": "8 of the most wonderful woodland walks in and around Manchester – from one of the UK’s largest winter gardens to hidden fairytale spots",
