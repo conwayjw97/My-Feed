@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-31T20:21:23.828760+00:00",
-  "totalItems": 556,
+  "updatedAt": "2027-01-01T01:46:04.348941+00:00",
+  "totalItems": 567,
   "sources": [
     {
       "source": "BBC Business",
@@ -125,9 +125,8 @@
       "source": "BrooklynVegan",
       "category": "music",
       "url": "https://www.brooklynvegan.com/feed/",
-      "ok": false,
-      "error": "HTTP Error 403: Forbidden",
-      "count": 0
+      "ok": true,
+      "count": 6
     },
     {
       "source": "Stereogum",
@@ -226,7 +225,7 @@
       "category": "cs",
       "url": "https://hnrss.org/frontpage?points=100",
       "ok": true,
-      "count": 6
+      "count": 5
     },
     {
       "source": "IEEE Spectrum",
@@ -401,7 +400,7 @@
       "category": "scotland",
       "url": "https://feeds.bbci.co.uk/news/scotland/rss.xml",
       "ok": true,
-      "count": 3
+      "count": 2
     },
     {
       "source": "The Guardian Scotland",
@@ -422,14 +421,14 @@
       "category": "uk",
       "url": "https://feeds.bbci.co.uk/news/uk/rss.xml",
       "ok": true,
-      "count": 3
+      "count": 5
     },
     {
       "source": "The Guardian UK",
       "category": "uk",
       "url": "https://www.theguardian.com/uk-news/rss",
       "ok": true,
-      "count": 2
+      "count": 4
     },
     {
       "source": "BBC Europe",
@@ -485,7 +484,7 @@
       "category": "us",
       "url": "https://feeds.npr.org/1001/rss.xml",
       "ok": true,
-      "count": 5
+      "count": 4
     },
     {
       "source": "PBS NewsHour",
@@ -513,7 +512,7 @@
       "category": "east-asia",
       "url": "https://feeds.bbci.co.uk/news/world/asia/rss.xml",
       "ok": true,
-      "count": 6
+      "count": 5
     },
     {
       "source": "The Guardian Asia",
@@ -660,34 +659,934 @@
       "category": "on-this-day",
       "url": "https://en.wikipedia.org/api/rest_v1/feed/onthisday/selected/",
       "ok": true,
-      "count": 17
+      "count": 30
     },
     {
       "source": "Wikipedia Featured & Trivia",
       "category": "dyk",
       "url": "https://en.wikipedia.org/api/rest_v1/feed/featured/",
       "ok": true,
-      "count": 19
+      "count": 11
     }
   ],
   "items": [
     {
-      "title": "Child killer Mary Bell has died, BBC understands",
+      "title": "Quoting Ben Collins",
+      "link": "https://simonwillison.net/2027/Jan/1/ben-collins/",
+      "source": "Simon Willison",
+      "category": "ai",
+      "summary": "The best New Years Resolution I ever had was the year when I vowed if an article, song, joke, painting, TV show, movie, or anything moved me in some new or real way, I'd make a real effort to reach out to that person and let them know it…",
+      "published": "2027-01-01T01:39:12+00:00",
+      "image": null
+    },
+    {
+      "title": "Potentially catastrophic new year storm bears down on California",
+      "link": "https://www.theguardian.com/us-news/2026/dec/31/southern-california-storm-new-year",
+      "source": "The Guardian US",
+      "category": "us",
+      "summary": "Evacuation orders issued as forecasters warn of ‘life-threatening’ floods, heavy snow rain and even tornadoes Southern California is ringing in the new year while facing a potentially catastrophic rainstorm, with forecasters warning of…",
+      "published": "2027-01-01T01:10:05+00:00",
+      "image": "https://i.guim.co.uk/img/media/96ebfc93135187c09831d41447470593efac5840/598_0_2403_1923/master/2403.jpg?width=700&quality=85&auto=format&fit=max&s=8fc2fa263bd9a9443b44273b406da3d8"
+    },
+    {
+      "title": "Capodanno boom: grande festa di Gazzè, grande flop dell’anti-botti",
+      "link": "https://www.cronachepicene.it/2027/01/01/capodanno-boom-grande-festa-di-gazze-grande-flop-dellanti-botti/636840/",
+      "source": "Cronache Picene",
+      "category": "south-marche",
+      "summary": "SAN BENEDETTO - Oltre 4mila persone per il concertone di San Silvestro. Il cantautore romano trascina il pubblico fino all’una, tra musica popolare e grandi successi. Ma il divieto di fuochi d’artificio resta lettera morta: esplosioni…",
+      "published": "2027-01-01T01:02:37+00:00",
+      "image": "https://www.cronachepicene.it/wp-content/uploads/2027/01/mg.jpg"
+    },
+    {
+      "title": "Trump seeks use of 1950s anti-communist law to target supporters of Cuban government",
+      "link": "https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-communist-law",
+      "source": "The Guardian US",
+      "category": "us",
+      "summary": "Critics say application of Communist Control Act to pursue pro-Cuba groups or individuals ‘unconstitutional on its face’ Donald Trump has directed his administration to identify people or organizations whose support for the Cuban…",
+      "published": "2027-01-01T01:02:27+00:00",
+      "image": "https://i.guim.co.uk/img/media/526d305e364475ded650fe42cce689e502eee896/337_0_4424_3539/master/4424.jpg?width=700&quality=85&auto=format&fit=max&s=2387f5b0e1d0db380b9f4949575cfd34"
+    },
+    {
+      "title": "Russia and Ukraine mark the New Year after trading accusations of breaking truce",
+      "link": "https://www.japantimes.co.jp/news/2027/01/01/world/russia-ukraine-new-year-truce/",
+      "source": "Japan Times",
+      "category": "east-asia",
+      "summary": "Both sides completed a large prisoner-of-war exchange, but many Ukrainians were celebrating amid widespread power cuts linked to Russian strikes.",
+      "published": "2027-01-01T01:01:00+00:00",
+      "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2027/01/01/thumbs/400x400/582032.jpg"
+    },
+    {
+      "title": "The world’s richest got richer for a fourth straight year in 2026",
+      "link": "https://www.japantimes.co.jp/business/2027/01/01/economy/world-richest-got-richer-2026/",
+      "source": "Japan Times",
+      "category": "east-asia",
+      "summary": "The 500 wealthiest people added $617 billion to their collective fortunes in 2026, according to the Bloomberg Billionaires Index.",
+      "published": "2027-01-01T01:00:00+00:00",
+      "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/31/thumbs/400x400/582001.jpg"
+    },
+    {
+      "title": "New Year's Eve LIVE as a very rainy Manchester rings in 2027 ahead of huge firework show",
+      "link": "https://www.manchestereveningnews.co.uk/whats-on/whats-on-news/new-years-eve-live-manchester-35121844",
+      "source": "MEN What's On",
+      "category": "events-manchester",
+      "summary": "It's time to say goodbye to 2026",
+      "published": "2027-01-01T00:44:59+00:00",
+      "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35124695.ece/ALTERNATES/s615/1_1000060626.jpg"
+    },
+    {
+      "title": "Stop young people being 'left behind', archbishop to say in new year speech",
+      "link": "https://www.bbc.co.uk/news/articles/c6lyywgkd0jjo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC UK",
+      "category": "uk",
+      "summary": "Archbishop of Canterbury Dame Sarah Mullally will use her new year message to highlight problems facing young people, including loneliness and unemployment.",
+      "published": "2027-01-01T00:23:20+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5cc5/live/c3f183d0-0534-11f2-99bc-6bc8f8b395ce.jpg"
+    },
+    {
+      "title": "Energy bills rise for millions as new price cap kicks in",
+      "link": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC UK",
+      "category": "uk",
+      "summary": "Costs are going up by 26% but more than 20 million households will receive a one-off £100 payment.",
+      "published": "2027-01-01T00:03:35+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/26a8/live/2dec95f0-0449-11f2-b2f2-99ab563de293.jpg"
+    },
+    {
+      "title": "Lifelong smoking ban for under-18s starts in UK",
+      "link": "https://www.bbc.co.uk/news/articles/cvy0ee88rwpxo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC UK",
+      "category": "uk",
+      "summary": "Anyone who turns 18 from Friday onwards will never be sold cigarettes or tobacco legally as the government aims to create a generation of non-smokers.",
+      "published": "2027-01-01T00:03:29+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e723/live/6b5bc150-03c6-11f2-857b-116d6e26972c.jpg"
+    },
+    {
+      "title": "Beyond phishing: what the Maybank Singapore cyberattack reveals about banking risks",
+      "link": "https://www.scmp.com/week-asia/economics/article/3379948/beyond-phishing-what-maybank-singapore-cyberattack-reveals-about-banking-risks",
+      "source": "SCMP Asia",
+      "category": "east-asia",
+      "summary": "A cyberattack on Maybank Singapore in which security checks were bypassed to transfer money out of customers’ accounts has raised fresh concerns about the evolving nature of bank breaches as cybercriminals gain access to increasingly…",
+      "published": "2027-01-01T00:00:16+00:00",
+      "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/31/b859f043-0c77-469e-9844-edf5f788088d_bbe71b79.jpg?itok=wjOUPdYJ&v=1798708853"
+    },
+    {
+      "title": "China’s Xi calls for peaceful Taiwan ties as Trump remarks stir concern",
+      "link": "https://www.japantimes.co.jp/news/2027/01/01/asia-pacific/politics/xi-jinping-china-taiwan-new-year/",
+      "source": "Japan Times",
+      "category": "east-asia",
+      "summary": "Xi's emphasis on peaceful engagement was a shift from recent speeches in which he said that China's \"reunification\" with Taiwan could not be stopped.",
+      "published": "2027-01-01T00:00:00+00:00",
+      "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/31/thumbs/400x400/582000.jpg"
+    },
+    {
+      "title": "2019 — NASA",
+      "link": "https://en.wikipedia.org/wiki/NASA",
+      "source": "Wikipedia",
+      "category": "on-this-day",
+      "summary": "The NASA space probe New Horizons flew by the trans-Neptunian object Arrokoth, making it the farthest object visited by a spacecraft.",
+      "published": "2027-01-01T00:00:00+00:00",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/NASA_seal.svg/330px-NASA_seal.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "title": "2017 — Istanbul nightclub shooting",
+      "link": "https://en.wikipedia.org/wiki/Istanbul_nightclub_shooting",
+      "source": "Wikipedia",
+      "category": "on-this-day",
+      "summary": "An attack on a nightclub in Istanbul, Turkey, during New Year's celebrations, killed 39 people and injured 79 others.",
+      "published": "2027-01-01T00:00:00+00:00",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Reina_restaurant_Istanbul.JPG/330px-Reina_restaurant_Istanbul.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "title": "2011 — 2011 Alexandria bombing",
+      "link": "https://en.wikipedia.org/wiki/2011_Alexandria_bombing",
+      "source": "Wikipedia",
+      "category": "on-this-day",
+      "summary": "A suicide bombing took place outside a Coptic Orthodox Church in Alexandria, Egypt, following a New Year service, killing 23 people.",
+      "published": "2027-01-01T00:00:00+00:00",
+      "image": null
+    },
+    {
+      "title": "2010 — 2010 Lakki Marwat suicide bombing",
+      "link": "https://en.wikipedia.org/wiki/2010_Lakki_Marwat_suicide_bombing",
+      "source": "Wikipedia",
+      "category": "on-this-day",
+      "summary": "A suicide bomber killed 105 spectators at a volleyball game in the Lakki Marwat District of Pakistan.",
+      "published": "2027-01-01T00:00:00+00:00",
+      "image": null
+    },
+    {
+      "title": "2005 — Jeanna Giese",
+      "link": "https://en.wikipedia.org/wiki/Jeanna_Giese",
+      "source": "Wikipedia",
+      "category": "on-this-day",
+      "summary": "Jeanna Giese, the first known rabies survivor who did not receive the vaccine, was discharged from Children's Wisconsin.",
+      "published": "2027-01-01T00:00:00+00:00",
+      "image": null
+    },
+    {
+      "title": "1998 — Juan Maldacena",
+      "link": "https://en.wikipedia.org/wiki/Juan_Maldacena",
+      "source": "Wikipedia",
+      "category": "on-this-day",
+      "summary": "Argentinian physicist Juan Maldacena published a landmark paper initiating the study of AdS/CFT correspondence, which links string theory and quantum gravity.",
+      "published": "2027-01-01T00:00:00+00:00",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/bc/JuanMaldacena.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+    },
+    {
+      "title": "1995 — World Trade Organization",
+      "link": "https://en.wikipedia.org/wiki/World_Trade_Organization",
+      "source": "Wikipedia",
+      "category": "on-this-day",
+      "summary": "The World Trade Organization, the international organization designed to supervise and liberalize international trade, came into being, replacing the General Agreement on Tariffs and Trade.",
+      "published": "2027-01-01T00:00:00+00:00",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/WTO_members_and_observers.svg/330px-WTO_members_and_observers.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "title": "1994 — Far-left politics",
+      "link": "https://en.wikipedia.org/wiki/Far-left_politics",
+      "source": "Wikipedia",
+      "category": "on-this-day",
+      "summary": "The revolutionary leftist Zapatista Army of National Liberation initiated twelve days of armed conflict in the Mexican state of Chiapas.",
+      "published": "2027-01-01T00:00:00+00:00",
+      "image": null
+    },
+    {
+      "title": "1978 — Air India Flight 855",
+      "link": "https://en.wikipedia.org/wiki/Air_India_Flight_855",
+      "source": "Wikipedia",
+      "category": "on-this-day",
+      "summary": "Air India Flight 855 (aircraft pictured) crashed into the Arabian Sea seconds after take-off, killing all 213 people.",
+      "published": "2027-01-01T00:00:00+00:00",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/VT-EBD_Heathrow_27-2-1977.jpg/330px-VT-EBD_Heathrow_27-2-1977.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "title": "1965 — People's Democratic Party of Afghanistan",
+      "link": "https://en.wikipedia.org/wiki/People's_Democratic_Party_of_Afghanistan",
+      "source": "Wikipedia",
+      "category": "on-this-day",
+      "summary": "The People's Democratic Party of Afghanistan, which later helped the country become a republic, was founded.",
+      "published": "2027-01-01T00:00:00+00:00",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Emblem_of_the_People%27s_Democratic_Party_of_Afghanistan.svg/330px-Emblem_of_the_People%27s_Democratic_Party_of_Afghanistan.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "title": "1960 — East House mass shooting",
+      "link": "https://en.wikipedia.org/wiki/East_House_mass_shooting",
+      "source": "Wikipedia",
+      "category": "on-this-day",
+      "summary": "Three men were killed and two wounded in a mass shooting at a public house in Sheffield, England.",
+      "published": "2027-01-01T00:00:00+00:00",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Spital_Hill_-_%22The_East_House%22_public_house_-_geograph.org.uk_-_2147295_%28cropped%29.jpg/330px-Spital_Hill_-_%22The_East_House%22_public_house_-_geograph.org.uk_-_2147295_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "title": "1957 — Lèse-majesté in Thailand",
+      "link": "https://en.wikipedia.org/wiki/L%C3%A8se-majest%C3%A9_in_Thailand",
+      "source": "Wikipedia",
+      "category": "on-this-day",
+      "summary": "The revised Thai criminal code came into force, strengthening the law on lèse-majesté in Thailand to include insult and treating it as a crime against national security.",
+      "published": "2027-01-01T00:00:00+00:00",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/%E0%B8%84%E0%B8%B3%E0%B8%AA%E0%B8%B1%E0%B9%88%E0%B8%87%E0%B8%82%E0%B8%AD%E0%B8%87%E0%B8%99%E0%B8%B2%E0%B8%A2%E0%B8%81%E0%B8%A3%E0%B8%B1%E0%B8%90%E0%B8%A1%E0%B8%99%E0%B8%95%E0%B8%A3%E0%B8%B5_%28%E0%B9%92%E0%B9%95%E0%B9%90%E0%B9%94-%E0%B9%90%E0%B9%95-%E0%B9%93%E0%B9%90%29.pdf/page1-330px-%E0%B8%84%E0%B8%B3%E0%B8%AA%E0%B8%B1%E0%B9%88%E0%B8%87%E0%B8%82%E0%B8%AD%E0%B8%87%E0%B8%99%E0%B8%B2%E0%B8%A2%E0%B8%81%E0%B8%A3%E0%B8%B1%E0%B8%90%E0%B8%A1%E0%B8%99%E0%B8%95%E0%B8%A3%E0%B8%B5_%28%E0%B9%92%E0%B9%95%E0%B9%90%E0%B9%94-%E0%B9%90%E0%B9%95-%E0%B9%93%E0%B9%90%29.pdf.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "title": "1948 — British Rail",
+      "link": "https://en.wikipedia.org/wiki/British_Rail",
+      "source": "Wikipedia",
+      "category": "on-this-day",
+      "summary": "British Railways came into existence when the \"Big Four\" railway companies were nationalised.",
+      "published": "2027-01-01T00:00:00+00:00",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/70013_Oliver_Cromwell_Carlisle_Kingmoor.jpg/330px-70013_Oliver_Cromwell_Carlisle_Kingmoor.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "title": "1945 — World War II",
+      "link": "https://en.wikipedia.org/wiki/World_War_II",
+      "source": "Wikipedia",
+      "category": "on-this-day",
+      "summary": "World War II: In retaliation for the massacre of captured Americans by Waffen SS soldiers, U.S. Army personnel killed an estimated 80 Wehrmacht prisoners near Chenogne, Belgium.",
+      "published": "2027-01-01T00:00:00+00:00",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Bundesarchiv_Bild_101I-646-5188-17%2C_Flugzeuge_Junkers_Ju_87.jpg/330px-Bundesarchiv_Bild_101I-646-5188-17%2C_Flugzeuge_Junkers_Ju_87.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "title": "1928 — Joseph Stalin",
+      "link": "https://en.wikipedia.org/wiki/Joseph_Stalin",
+      "source": "Wikipedia",
+      "category": "on-this-day",
+      "summary": "Joseph Stalin's personal secretary, Boris Bazhanov, crossed the Iranian border and defected from the Soviet Union.",
+      "published": "2027-01-01T00:00:00+00:00",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/StalinCropped1943.jpg/330px-StalinCropped1943.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "title": "1926 — 2RN",
+      "link": "https://en.wikipedia.org/wiki/2RN",
+      "source": "Wikipedia",
+      "category": "on-this-day",
+      "summary": "Ireland's first broadcaster, 2RN, began broadcasting.",
+      "published": "2027-01-01T00:00:00+00:00",
+      "image": null
+    },
+    {
+      "title": "1915 — Sayfo",
+      "link": "https://en.wikipedia.org/wiki/Sayfo",
+      "source": "Wikipedia",
+      "category": "on-this-day",
+      "summary": "Russia withdraws from its occupation of northwestern Iran, enabling a subsequent Ottoman invasion and massacres of Assyrians and Armenians.",
+      "published": "2027-01-01T00:00:00+00:00",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Jilu_Assyrians_coming_over_the_Asadabad_Pass.jpg/330px-Jilu_Assyrians_coming_over_the_Asadabad_Pass.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "title": "1914 — St. Petersburg–Tampa Airboat Line",
+      "link": "https://en.wikipedia.org/wiki/St._Petersburg%E2%80%93Tampa_Airboat_Line",
+      "source": "Wikipedia",
+      "category": "on-this-day",
+      "summary": "The St. Petersburg–Tampa Airboat Line in the U.S. state of Florida became the first scheduled airline using a winged aircraft.",
+      "published": "2027-01-01T00:00:00+00:00",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Airboat4.JPG/330px-Airboat4.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "title": "1892 — Ellis Island",
+      "link": "https://en.wikipedia.org/wiki/Ellis_Island",
+      "source": "Wikipedia",
+      "category": "on-this-day",
+      "summary": "The immigration station on Ellis Island in New York Harbor opened, and would process almost 12 million immigrants to the United States over the course of its existence.",
+      "published": "2027-01-01T00:00:00+00:00",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Aerial_view_of_Ellis_Island%2C_Jersey_City%2C_New_Jersey_LCCN2011635626_-_cropped_balance.jpg/330px-Aerial_view_of_Ellis_Island%2C_Jersey_City%2C_New_Jersey_LCCN2011635626_-_cropped_balance.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "title": "1818 — Frankenstein",
+      "link": "https://en.wikipedia.org/wiki/Frankenstein",
+      "source": "Wikipedia",
+      "category": "on-this-day",
+      "summary": "Frankenstein; or, The Modern Prometheus, a novel by the British author Mary Shelley (pictured), was first published anonymously in London.",
+      "published": "2027-01-01T00:00:00+00:00",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Christie%27s_auction_scan_of_Frankenstein_1818.jpg/330px-Christie%27s_auction_scan_of_Frankenstein_1818.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "title": "1810 — Lachlan Macquarie",
+      "link": "https://en.wikipedia.org/wiki/Lachlan_Macquarie",
+      "source": "Wikipedia",
+      "category": "on-this-day",
+      "summary": "Lachlan Macquarie (pictured) became Governor of New South Wales, eventually playing a major role in the social, economic and architectural development of the colony in Australia.",
+      "published": "2027-01-01T00:00:00+00:00",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Ln-Governor-Lachlan_macquarie.jpg/330px-Ln-Governor-Lachlan_macquarie.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "title": "1808 — Abolitionism",
+      "link": "https://en.wikipedia.org/wiki/Abolitionism",
+      "source": "Wikipedia",
+      "category": "on-this-day",
+      "summary": "As a result of the lobbying efforts by the abolitionist movement (emblem pictured), the importation of slaves into the United States was officially banned, although slavery itself remained permitted.",
+      "published": "2027-01-01T00:00:00+00:00",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Slavezanzibar2.JPG/330px-Slavezanzibar2.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "title": "1801 — Giuseppe Piazzi",
+      "link": "https://en.wikipedia.org/wiki/Giuseppe_Piazzi",
+      "source": "Wikipedia",
+      "category": "on-this-day",
+      "summary": "Italian astronomer Giuseppe Piazzi discovered the dwarf planet Ceres, naming it after the Roman goddess of agriculture and of motherly love.",
+      "published": "2027-01-01T00:00:00+00:00",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Costanzo_Angelini%2C_L%27astronomo_Piazzi_1825_ca.jpg/330px-Costanzo_Angelini%2C_L%27astronomo_Piazzi_1825_ca.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "title": "1800 — Quasi-War",
+      "link": "https://en.wikipedia.org/wiki/Quasi-War",
+      "source": "Wikipedia",
+      "category": "on-this-day",
+      "summary": "Quasi-War: An American convoy of four merchant vessels escorted by a schooner was attacked by a squadron of armed barges manned by Haitians.",
+      "published": "2027-01-01T00:00:00+00:00",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/USSConstellationVsInsurgente.jpg/330px-USSConstellationVsInsurgente.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "title": "1785 — The Times",
+      "link": "https://en.wikipedia.org/wiki/The_Times",
+      "source": "Wikipedia",
+      "category": "on-this-day",
+      "summary": "The Times began publication in London as The Daily Universal Register.",
+      "published": "2027-01-01T00:00:00+00:00",
+      "image": "https://upload.wikimedia.org/wikipedia/en/e/e1/Thetimespapercover.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+    },
+    {
+      "title": "1776 — American Revolutionary War",
+      "link": "https://en.wikipedia.org/wiki/American_Revolutionary_War",
+      "source": "Wikipedia",
+      "category": "on-this-day",
+      "summary": "American Revolutionary War: The town of Norfolk, Virginia, was burned and destroyed by the combined actions of British and Whig forces.",
+      "published": "2027-01-01T00:00:00+00:00",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Surrender_of_Lord_Cornwallis.jpg/330px-Surrender_of_Lord_Cornwallis.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "title": "1773 — Hymn",
+      "link": "https://en.wikipedia.org/wiki/Hymn",
+      "source": "Wikipedia",
+      "category": "on-this-day",
+      "summary": "The hymn \"Amazing Grace\" was probably first used in a prayer meeting in Olney, England, without the music familiar to modern listeners.",
+      "published": "2027-01-01T00:00:00+00:00",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Arvid_Liljelund_-_Man_Singing_Hymn_-_A_I_187_-_Finnish_National_Gallery.jpg/330px-Arvid_Liljelund_-_Man_Singing_Hymn_-_A_I_187_-_Finnish_National_Gallery.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "title": "1739 — Bouvet Island",
+      "link": "https://en.wikipedia.org/wiki/Bouvet_Island",
+      "source": "Wikipedia",
+      "category": "on-this-day",
+      "summary": "Bouvet Island in the South Atlantic Ocean, the most remote island in the world, was discovered by French explorer Jean-Baptiste Charles Bouvet de Lozier.",
+      "published": "2027-01-01T00:00:00+00:00",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Bouvet_Island_on_the_globe_%28Antarctica_centered%29.svg/330px-Bouvet_Island_on_the_globe_%28Antarctica_centered%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "title": "1726 — Johann Sebastian Bach",
+      "link": "https://en.wikipedia.org/wiki/Johann_Sebastian_Bach",
+      "source": "Wikipedia",
+      "category": "on-this-day",
+      "summary": "J. S. Bach led the first performance of Herr Gott, dich loben wir, BWV 16, his church cantata for New Year's Day to a libretto by Georg Christian Lehms (pictured).",
+      "published": "2027-01-01T00:00:00+00:00",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Johann_Sebastian_Bach.jpg/330px-Johann_Sebastian_Bach.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "title": "1068 — Eudokia Makrembolitissa",
+      "link": "https://en.wikipedia.org/wiki/Eudokia_Makrembolitissa",
+      "source": "Wikipedia",
+      "category": "on-this-day",
+      "summary": "Having been pardoned by Eudokia Makrembolitissa, the regent of the Byzantine Empire, for attempting to usurp the throne, Romanos IV Diogenes married her to become Byzantine emperor.",
+      "published": "2027-01-01T00:00:00+00:00",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Eudokia_Makrembolitissa_portrait_%282%29.jpg/330px-Eudokia_Makrembolitissa_portrait_%282%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "title": "Did you know? — Guaranty Building (Buffalo, New York)",
+      "link": "https://en.wikipedia.org/wiki/Guaranty_Building_(Buffalo,_New_York)",
+      "source": "Wikipedia DYK",
+      "category": "dyk",
+      "summary": "That the Guaranty Building, once praised for its \"wealth of ornamentation\", later had its lobby compared to the set of a horror movie?",
+      "published": "2027-01-01T00:00:00+00:00",
+      "image": null
+    },
+    {
+      "title": "Did you know? — Greek Constitution of 1952",
+      "link": "https://en.wikipedia.org/wiki/Greek_Constitution_of_1952",
+      "source": "Wikipedia DYK",
+      "category": "dyk",
+      "summary": "That the Greek Constitution of 1952 included provisions giving women the right to vote and hold office?",
+      "published": "2027-01-01T00:00:00+00:00",
+      "image": null
+    },
+    {
+      "title": "Did you know? — Brett Ratcliffe",
+      "link": "https://en.wikipedia.org/wiki/Brett_Ratcliffe",
+      "source": "Wikipedia DYK",
+      "category": "dyk",
+      "summary": "That Brett Ratcliffe named three beetle species after the dragons of Daenerys Targaryen?",
+      "published": "2027-01-01T00:00:00+00:00",
+      "image": null
+    },
+    {
+      "title": "Did you know? — The Private Diary of Pope Francis",
+      "link": "https://en.wikipedia.org/wiki/The_Private_Diary_of_Pope_Francis",
+      "source": "Wikipedia DYK",
+      "category": "dyk",
+      "summary": "That according to The Private Diary of Pope Francis, the pope saw the Devil after defending a bishop accused of covering up sexual abuse?",
+      "published": "2027-01-01T00:00:00+00:00",
+      "image": null
+    },
+    {
+      "title": "Did you know? — Elizaveta Levkovich",
+      "link": "https://en.wikipedia.org/wiki/Elizaveta_Levkovich",
+      "source": "Wikipedia DYK",
+      "category": "dyk",
+      "summary": "That Elizaveta Levkovich's research into tick-borne encephalitis virus lost researchers not just to the disease, but also to the Gulag?",
+      "published": "2027-01-01T00:00:00+00:00",
+      "image": null
+    },
+    {
+      "title": "Did you know? — Ilo Ilo",
+      "link": "https://en.wikipedia.org/wiki/Ilo_Ilo",
+      "source": "Wikipedia DYK",
+      "category": "dyk",
+      "summary": "That the first Singaporean film to win an award at the Cannes Film Festival led to its director's reunion with his nanny after 16 years?",
+      "published": "2027-01-01T00:00:00+00:00",
+      "image": null
+    },
+    {
+      "title": "Did you know? — Wernher von Braun",
+      "link": "https://en.wikipedia.org/wiki/Wernher_von_Braun",
+      "source": "Wikipedia DYK",
+      "category": "dyk",
+      "summary": "That Wernher von Braun introduced his secretary Bonnie Holmes to visitors as \"my real boss\"?",
+      "published": "2027-01-01T00:00:00+00:00",
+      "image": null
+    },
+    {
+      "title": "Did you know? — Bumi Tarung",
+      "link": "https://en.wikipedia.org/wiki/Bumi_Tarung",
+      "source": "Wikipedia DYK",
+      "category": "dyk",
+      "summary": "That an Indonesian artist collective held its second exhibition 46 years after its first?",
+      "published": "2027-01-01T00:00:00+00:00",
+      "image": null
+    },
+    {
+      "title": "Did you know? — Betty Ford",
+      "link": "https://en.wikipedia.org/wiki/Betty_Ford",
+      "source": "Wikipedia DYK",
+      "category": "dyk",
+      "summary": "That Betty Ford said she would have told journalists how often she and President Gerald Ford had sex had they asked?",
+      "published": "2027-01-01T00:00:00+00:00",
+      "image": null
+    },
+    {
+      "title": "York Park",
+      "link": "https://en.wikipedia.org/wiki/York_Park",
+      "source": "Wikipedia Featured",
+      "category": "tfa",
+      "summary": "York Park is an oval-shaped stadium located in the Inveresk and York Park Precinct in Launceston, Tasmania, Australia. The stadium is primarily used as an Australian rules football ground and hosts regular matches in the Australian…",
+      "published": "2027-01-01T00:00:00+00:00",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/York_Park_2018.jpg/960px-York_Park_2018.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "title": "Porto Covo January 2014-10a",
+      "link": "https://commons.wikimedia.org/wiki/File:Porto_Covo_January_2014-10a.jpg",
+      "source": "Wikimedia Commons",
+      "category": "potd",
+      "summary": "Surf and foam in a stormy sea at Porto Covo, Portugal",
+      "published": "2027-01-01T00:00:00+00:00",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Porto_Covo_January_2014-10a.jpg/960px-Porto_Covo_January_2014-10a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "title": "NSA issues rare public warning on AI's threat to digital security",
+      "link": "https://www.pbs.org/newshour/show/ai-warningsnsa-issues-rare-public-warning-on-ais-threat-to-digital-security",
+      "source": "PBS NewsHour",
+      "category": "us",
+      "summary": "The National Security Agency warns that advances in artificial intelligence could threaten the digital security that locks down services like online banking, messaging and web browsing. It has only added to the concern that the rapid…",
+      "published": "2026-12-31T23:55:39+00:00",
+      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/ai-1-1024x683.jpg"
+    },
+    {
+      "title": "News Wrap: Torrential rains cause flooding in California",
+      "link": "https://www.pbs.org/newshour/show/news-wrap-torrential-rains-cause-flooding-in-california",
+      "source": "PBS NewsHour",
+      "category": "us",
+      "summary": "In our news wrap Thursday, torrential rains and floodwaters turned some roads in California into waterways, President Trump signed a bill that bans Chinese vehicles from the U.S. for at least 15 years and Russia and Ukraine are accusing…",
+      "published": "2026-12-31T23:50:47+00:00",
+      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/newswrap-9-1024x675.jpg"
+    },
+    {
+      "title": "unkernel",
+      "link": "https://simonwillison.net/2026/Dec/31/unkernel/",
+      "source": "Simon Willison",
+      "category": "ai",
+      "summary": "unkernel unkernel describes itself as \"a real Linux kernel, compiled to WebAssembly\". It's a new project from Pooya Parsa , who has serious open source credentials as maintainer/creator of Nitro , H3 , and UnJS . I've previously…",
+      "published": "2026-12-31T23:47:39+00:00",
+      "image": null
+    },
+    {
+      "title": "Federal funding changes threaten groups fighting housing discrimination",
+      "link": "https://www.pbs.org/newshour/show/federal-funding-cuts-threaten-groups-fighting-housing-discrimination",
+      "source": "PBS NewsHour",
+      "category": "us",
+      "summary": "It's been nearly six decades since Congress passed the Fair Housing Act, outlawing housing discrimination on the basis of race, color, religion or national origin. Today, some of the community-based organizations charged with enforcing and…",
+      "published": "2026-12-31T23:45:29+00:00",
+      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/House2-1024x683.jpg"
+    },
+    {
+      "title": "What Do People Do All Day?",
+      "link": "https://bcantrill.dtrace.org/2026/12/31/what-do-people-do-all-day/",
+      "source": "Hacker News",
+      "category": "cs",
+      "summary": "Article URL: https://bcantrill.dtrace.org/2026/12/31/what-do-people-do-all-day/ Comments URL: https://news.ycombinator.com/item?id=51140369 Points: 136 # Comments: 85",
+      "published": "2026-12-31T23:45:18+00:00",
+      "image": null
+    },
+    {
+      "title": "U.S. raises tariff on Canadian autos, intensifying trade war",
+      "link": "https://www.japantimes.co.jp/business/2027/01/01/economy/us-raises-tariff-canadian-cars/",
+      "source": "Japan Times",
+      "category": "east-asia",
+      "summary": "U.S. leader Donald Trump has raised tariffs on Canadian passenger vehicles and automotive parts to 35% from 25%, reigniting a trade war with Ottawa.",
+      "published": "2026-12-31T23:43:00+00:00",
+      "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2027/01/01/thumbs/400x400/582029.jpg"
+    },
+    {
+      "title": "Over 12,000 still in temporary housing three years after Noto quake",
+      "link": "https://www.japantimes.co.jp/news/2027/01/01/japan/temporary-housing-noto-quake/",
+      "source": "Japan Times",
+      "category": "east-asia",
+      "summary": "A total of about 3,200 disaster public housing units are planned. But construction began for only about 800 of the total as of the end of November.",
+      "published": "2026-12-31T23:41:00+00:00",
+      "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2027/01/01/thumbs/400x400/582030.jpg"
+    },
+    {
+      "title": "The growing problem of fabricated scientific research",
+      "link": "https://www.pbs.org/newshour/show/the-growing-problem-of-fabricated-scientific-research",
+      "source": "PBS NewsHour",
+      "category": "us",
+      "summary": "In 2026, thousands of scientific papers were pulled after investigations found fabricated data. A report from the National Academies of Sciences noted that, according to one analysis, approximately 6% of publications are likely fake, and…",
+      "published": "2026-12-31T23:40:11+00:00",
+      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/study-1024x683.jpg"
+    },
+    {
+      "title": "Grok 5 and River-1-Base",
+      "link": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
+      "source": "Simon Willison",
+      "category": "ai",
+      "summary": "It's the last day of 2026 and two separate labs are rushing out one last model. SpaceX Super Intelligence (they embraced the \"SI\" embarrassment by renaming from SpaceXSI earlier this year - the name switched in their Terms of Service on…",
+      "published": "2026-12-31T23:33:36+00:00",
+      "image": null
+    },
+    {
+      "title": "In New Year’s message, Takaichi vows to tangible economic results in 2027",
+      "link": "https://www.japantimes.co.jp/business/2027/01/01/economy/takaichi-2027-japan-new-year/",
+      "source": "Japan Times",
+      "category": "east-asia",
+      "summary": "The prime minister said her administration took a \"powerful step forward in 2026,\" and that the Japanese economy is \"now starting to roar ahead.\"",
+      "published": "2026-12-31T23:32:00+00:00",
+      "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2027/01/01/thumbs/400x400/582028.jpg"
+    },
+    {
+      "title": "Tony Plohetski and Geoff Bennett discuss making peace with parents on 'Settle In'",
+      "link": "https://www.pbs.org/newshour/show/tony-plohetski-and-geoff-bennett-discuss-making-peace-with-parents-on-settle-in",
+      "source": "PBS NewsHour",
+      "category": "us",
+      "summary": "Award-winning investigative journalist Tony Plohetski spent years estranged from his father after coming out as gay while in college. But rather than cut his father off, Plohetski spent the last year of his father's life interviewing him…",
+      "published": "2026-12-31T23:30:18+00:00",
+      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/settlein-2-1024x581.jpg"
+    },
+    {
+      "title": "Tackling cost of living crisis at heart of plans for 2027, says Burnham",
+      "link": "https://www.theguardian.com/politics/2026/dec/31/cost-of-living-plans-2027-andy-burnham-new-year-message",
+      "source": "The Guardian UK",
+      "category": "uk",
+      "summary": "PM says in new year message that now is the time to get UK ‘back on the right track’ – but makes no mention of energy price cap rise Andy Burnham has said his government has “done the talking” as he put tackling the cost of living crisis…",
+      "published": "2026-12-31T23:30:03+00:00",
+      "image": "https://i.guim.co.uk/img/media/94c2c64f8450bdd4d19bd704f1864a165b279cc4/401_0_4007_3205/master/4007.jpg?width=700&quality=85&auto=format&fit=max&s=623c67f614e21b86621652396f8b86b9"
+    },
+    {
+      "title": "The iconic images of 2026 – and the photojournalists who captured them",
+      "link": "https://www.pbs.org/newshour/show/the-iconic-images-of-2026-and-the-photojournalists-who-captured-them",
+      "source": "PBS NewsHour",
+      "category": "us",
+      "summary": "As we close out 2026, we're looking back at some of the year's biggest stories through the lenses of photojournalists who helped capture them. From protests in Minneapolis to the war in Iran, the midterm elections and many major events in…",
+      "published": "2026-12-31T23:25:19+00:00",
+      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/photo-1024x576.jpg"
+    },
+    {
+      "title": "Trump hikes Canada auto tariffs to 35%",
+      "link": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html",
+      "source": "CNBC",
+      "category": "finance",
+      "summary": "The White House said Trump's latest tariff action against Canada was taken in response to Canadian actions that undermine U.S. national security.",
+      "published": "2026-12-31T23:22:08+00:00",
+      "image": null
+    },
+    {
+      "title": "Federal planning panel approves Trump's D.C. golf course plans, but legal hurdles remain",
+      "link": "https://www.npr.org/2026/12/31/nx-s1-6097400/trump-dc-golf-course-planning-commission-approval",
+      "source": "NPR News",
+      "category": "us",
+      "summary": "A Trump-friendly planning commission approved his D.C. golf course plans in a 7 to 4 New Year's Eve vote. But the controversial project is still blocked by a federal judge.",
+      "published": "2026-12-31T23:16:36+00:00",
+      "image": null
+    },
+    {
+      "title": "Hogmanay can be a let down - we start every new year with a freezing plunge",
+      "link": "https://www.bbc.co.uk/news/articles/cj200xly0v01o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Edinburgh",
+      "category": "edinburgh",
+      "summary": "The couple, who live in Falkirk, have donned tartan outfits at the dook - a Scots word meaning dip or plunge - at South Queensferry since 2014.",
+      "published": "2026-12-31T23:04:18+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ed64/live/c7ae0bf0-f333-11f1-bdf3-0bcad70d3196.jpg"
+    },
+    {
+      "title": "Ian Charleson: Who was the man who inspired acclaimed new film Elsinore?",
+      "link": "https://www.bbc.co.uk/news/articles/cmrly355k56ko?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Edinburgh",
+      "category": "edinburgh",
+      "summary": "Andrew Scott is gaining Oscar-buzz for his performance as the Edinburgh-born actor who died from a complication of Aids in 1990.",
+      "published": "2026-12-31T23:01:49+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7a0c/live/89193430-c301-11f1-9955-5d2e13ff2bea.jpg"
+    },
+    {
+      "title": "Liminal State – December 2026 overview",
+      "link": "https://www.ambientblog.net/liminal-state-2/",
+      "source": "Ambientblog",
+      "category": "music",
+      "summary": "Liminal State broadcasts overview December 2026 --- published on Ambientblog ---",
+      "published": "2026-12-31T22:59:00+00:00",
+      "image": "https://www.ambientblog.net/blog/wp-content/uploads/2026/07/Liminal-State-logo-2-1-350x175.png"
+    },
+    {
+      "title": "A federal planning panel holds a New Year's Eve vote on Trump's D.C. projects",
+      "link": "https://www.npr.org/2026/12/31/nx-s1-6097409/a-federal-planning-panel-holds-a-new-years-eve-vote-on-trumps-d-c-projects",
+      "source": "NPR News",
+      "category": "us",
+      "summary": "The National Capital Planning Commission is holding an unusual gathering on the last day of the year to vote on some of President Trump's D.C. construction projects.",
+      "published": "2026-12-31T22:52:55+00:00",
+      "image": null
+    },
+    {
+      "title": "The U.S. raises tariffs on vehicles and auto parts from Canada to 35%",
+      "link": "https://www.npr.org/2026/12/31/nx-s1-6069851/us-canada-auto-tariffs-35-percent",
+      "source": "NPR Business",
+      "category": "finance",
+      "summary": "What the latest tariffs on Canadian imports will mean for the American car industry.",
+      "published": "2026-12-31T22:50:49+00:00",
+      "image": null
+    },
+    {
+      "title": "2026’s biggest power play",
+      "link": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+      "source": "The Verge AI",
+      "category": "ai",
+      "summary": "At the start of the year, Meta's new AI data center in rural Louisiana was expected to consume triple the amount of electricity annually that the City of New Orleans uses. Local utility Entergy intended to build three new gas plants to…",
+      "published": "2026-12-31T22:50:12+00:00",
+      "image": null
+    },
+    {
+      "title": "Trump names EPA chief Lee Zeldin as acting US ambassador to UN",
+      "link": "https://www.theguardian.com/us-news/2026/dec/31/trump-lee-zeldin-united-nations",
+      "source": "The Guardian US",
+      "category": "us",
+      "summary": "Republican ally to replace Mike Waltz, who is leaving UN envoy role to become White House press secretary Donald Trump has announced that Lee Zeldin, the administrator of the Environmental Protection Agency (EPA), will also serve as acting…",
+      "published": "2026-12-31T22:48:10+00:00",
+      "image": "https://i.guim.co.uk/img/media/d4710e4953cf6e52e0279ba7f67cc04961243182/378_0_3333_2668/master/3333.jpg?width=700&quality=85&auto=format&fit=max&s=17e4c1537b1105b832859f7fbf4ef304"
+    },
+    {
+      "title": "Ukrainians to enter new year with power outages and threat of attacks as ceasefire ends",
+      "link": "https://www.theguardian.com/world/2026/dec/31/ukraine-new-year-power-outages-threat-attacks-ceasefire-ends",
+      "source": "The Guardian Europe",
+      "category": "europe",
+      "summary": "With conflict nearing fifth anniversary there is little evidence that the end is in sight despite Trump’s claims Ukrainians prepared to mark a fifth New Year’s Day in the midst of conflict with widespread power outages and the prospect of…",
+      "published": "2026-12-31T22:45:18+00:00",
+      "image": "https://i.guim.co.uk/img/media/2f32c2d168b9e7a2a73eb0c26e885630771acad6/684_0_6843_5474/master/6843.jpg?width=700&quality=85&auto=format&fit=max&s=e75215c5fe2a49e0d8c990ffa3f2376f"
+    },
+    {
+      "title": "The Mac I Want is Linux",
+      "link": "https://ignorethecode.net/blog/2026/12/30/the_mac_i_want_is_linux/",
+      "source": "Lobsters",
+      "category": "cs",
+      "summary": "Comments",
+      "published": "2026-12-31T22:35:04+00:00",
+      "image": null
+    },
+    {
+      "title": "Tattle HN: Opus 5.5 is aggressivly checking licenses",
+      "link": "https://news.ycombinator.com/item?id=51139671",
+      "source": "Hacker News",
+      "category": "cs",
+      "summary": "Suddenly Opus 5.5 is aggressively checking licenses and refuses to violate any licenses. For example it refuses to touch minimax h3 since its license states its not allowed in the USA. I removed any potential steering that might be causing…",
+      "published": "2026-12-31T22:33:02+00:00",
+      "image": null
+    },
+    {
+      "title": "Mary Bell, who killed two boys in 1968 when she was 11, dies",
+      "link": "https://www.theguardian.com/uk-news/2026/dec/31/mary-bell-manslaughter-martin-brown-brian-howe-dies",
+      "source": "The Guardian UK",
+      "category": "uk",
+      "summary": "Killer – found guilty of manslaughter of Martin Brown, four, and Brian Howe, three, in Newcastle – was given new identity Mary Bell, who was convicted of killing two small children in the 1960s, has died aged 69. Bell, Britain’s youngest…",
+      "published": "2026-12-31T22:14:26+00:00",
+      "image": "https://i.guim.co.uk/img/media/475bbfc5a309a8402c9c215a1f7e97430ce07d42/95_13_3384_2705/master/3384.jpg?width=700&quality=85&auto=format&fit=max&s=47cd10b4107cc156ca0cf102f8e3f898"
+    },
+    {
+      "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
+      "link": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
+      "source": "Hacker News",
+      "category": "cs",
+      "summary": "Article URL: https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions Comments URL: https://news.ycombinator.com/item?id=51139415 Points: 123 # Comments: 90",
+      "published": "2026-12-31T22:05:10+00:00",
+      "image": null
+    },
+    {
+      "title": "The future of AI is in China, says computational psychologist Michal Kosinski",
+      "link": "https://www.scmp.com/news/china/science/article/3379912/future-ai-china-says-computational-psychologist-michal-kosinski",
+      "source": "SCMP China",
+      "category": "east-asia",
+      "summary": "After over a decade in the US, computational social scientist Michal Kosinski has moved to Hong Kong to look under the bonnet of artificial intelligence – a tool he warns could be less controllable than nuclear weapons. Kosinski, who…",
+      "published": "2026-12-31T22:00:18+00:00",
+      "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/31/019c8880-9045-489b-b975-65224db07dbb_3e2d2c1f.jpg?itok=YpV1V0QR&v=1798698290"
+    },
+    {
+      "title": "Swimming 3km in crocodile-inhabited waters: The Indonesian women risking their lives to make a living",
+      "link": "https://www.channelnewsasia.com/asia/indonesia-women-water-gatherers-passauq-wai-sulawesi-6738436",
+      "source": "CNA Asia",
+      "category": "east-asia",
+      "summary": "For generations, women in Indonesia’s West Sulawesi have made a living collecting and selling river water. But the physically demanding tradition could soon disappear.",
+      "published": "2026-12-31T22:00:00+00:00",
+      "image": "https://dam.mediacorp.sg/image/upload/s--27Zzo-xr--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2021-08:cna,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/mediacorp/cna/image/2026/12/23/indonesia_majene_water-gatherer_passauq-wai-27.jpg?itok=4AHpJh4h"
+    },
+    {
+      "title": "Man who retired at 35, Singapore’s hidden youth and more: 10 CNA stories from 2026",
+      "link": "https://www.channelnewsasia.com/cna-insider/insider/10-stories-2026-retired-35-singapore-hidden-youth-trauma-6741426",
+      "source": "CNA Asia",
+      "category": "east-asia",
+      "summary": "From the safety of children’s toys to the habits leaving young adults exhausted, CNA explored everyday concerns, extraordinary personal journeys and the challenges facing communities across Asia and beyond.",
+      "published": "2026-12-31T22:00:00+00:00",
+      "image": "https://dam.mediacorp.sg/image/upload/s--pH6aqL3P--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2021-08:cna,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/mediacorp/cna/image/2026/09/23/otrd_textless_finding_ep4.00_17_10_14.still005.jpg?itok=MGMhgtuV"
+    },
+    {
+      "title": "Child killer Mary Bell has died",
       "link": "https://www.bbc.co.uk/news/articles/c5wyy0elmz9yo?at_medium=RSS&at_campaign=rss",
       "source": "BBC England",
       "category": "england",
-      "summary": "Bell killed two toddlers, Martin Brown, four, and Brian Howe, three, in Newcastle upon Tyne in 1968.",
-      "published": "2026-12-31T20:19:33+00:00",
+      "summary": "Bell killed Martin Brown, four, and Brian Howe, three, in Newcastle upon Tyne in 1968.",
+      "published": "2026-12-31T21:54:34+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5176/live/cf7977f0-0555-11f2-83aa-1be806eb3ef7.jpg"
     },
     {
-      "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way",
+      "title": "Russia and Ukraine swap hundreds more prisoners on first day of New Year ceasefire",
+      "link": "https://www.france24.com/en/europe/20261231-russia-and-ukraine-swap-hundreds-more-prisoners-on-first-day-of-new-year-ceasefire",
+      "source": "France 24 Europe",
+      "category": "europe",
+      "summary": "Russia and Ukraine swapped 350 prisoners of war each on Thursday, completing the latest stage of the largest exchange since the start of the war, even as they accused each other of violating a 48-hour New Year ceasefire that appeared to be…",
+      "published": "2026-12-31T21:51:20+00:00",
+      "image": "https://s.france24.com/media/display/73856086-052c-11f2-a16b-b345180e84f4/w:1024/p:16x9/FOTO-PORTADA-UCRANIA-INTERCAMBIO-31-DIC.jpg"
+    },
+    {
+      "title": "Trump says US working to get stranded Americans out of Cuba",
+      "link": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC US & Canada",
+      "category": "us",
+      "summary": "The US president said he had been briefed on Israeli intelligence that Cuba could target his Florida estate - though Israel's former prime minister has denied knowledge of this.",
+      "published": "2026-12-31T21:46:27+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ad9a/live/dbf4e3e0-0562-11f2-a92c-210c80b6c0cc.jpg"
+    },
+    {
+      "title": "New year celebrations around the world – in pictures",
+      "link": "https://www.theguardian.com/uk-news/gallery/2026/dec/31/new-year-celebrations-around-the-world-in-pictures",
+      "source": "The Guardian Europe",
+      "category": "europe",
+      "summary": "Revellers across the globe welcome the arrival of 2027 with spectacular fireworks and festivities Continue reading...",
+      "published": "2026-12-31T21:44:20+00:00",
+      "image": "https://i.guim.co.uk/img/media/21fb42b4bdc87a190f7ba29c3bd1e6d45acd7c90/334_0_3332_2666/master/3332.jpg?width=700&quality=85&auto=format&fit=max&s=54d9e6141f2eef85114ebd98c3fa1f11"
+    },
+    {
+      "title": "India is happy to manufacture for the West – but it won’t cut China out",
+      "link": "https://www.scmp.com/opinion/asia-opinion/article/3379860/india-happy-manufacture-west-it-wont-cut-china-out",
+      "source": "SCMP Asia",
+      "category": "east-asia",
+      "summary": "Over five days in December, India concluded a major trade deal with Canada, announced an interim deal with the United States and finalised a free-trade agreement with the European Union – the largest FTA for either side. And the West…",
+      "published": "2026-12-31T21:30:08+00:00",
+      "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/31/2f514efa-6f81-441a-9c9d-fadc47343c62_88d36c8f.jpg?itok=Dn6WAunu&v=1798646992"
+    },
+    {
+      "title": "A Pennsylvania butcher shop gets creative to deal with high costs",
+      "link": "https://www.npr.org/2026/12/31/nx-s1-6092694/a-pennsylvania-butcher-shop-gets-creative-to-deal-with-high-costs",
+      "source": "NPR Business",
+      "category": "finance",
+      "summary": "NPR makes a visit to Urbaniak Brothers Meats in Erie, Penn., to talk about the costs of feeding a family in 2026.",
+      "published": "2026-12-31T21:22:56+00:00",
+      "image": null
+    },
+    {
+      "title": "FAA strikes deal for potential stake in AI firm Air Space Intelligence",
+      "link": "https://www.cnbc.com/2026/12/31/faa-air-space-intelligence-deal-equity-stake.html",
+      "source": "CNBC",
+      "category": "finance",
+      "summary": "The FAA announced on Thursday that it's struck a deal with an aviation AI firm to improve air travel and modernize current infrastructure.",
+      "published": "2026-12-31T21:18:13+00:00",
+      "image": null
+    },
+    {
+      "title": "Trump's latest plans to reshape Washington face dramatic New Year's Eve vote",
+      "link": "https://www.bbc.co.uk/news/articles/c9p88knenvzeo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC US & Canada",
+      "category": "us",
+      "summary": "Some Washingtonians have opposed overhauling the golf course and had sued to stop the meeting.",
+      "published": "2026-12-31T21:13:59+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5f45/live/2e40d500-048c-11f2-8bbd-1fb17f04c9ed.jpg"
+    },
+    {
+      "title": "Opus 5.6 refuses to engage in jokes about Anthropic or Dario",
+      "link": "https://twitter.com/thdxr/status/2138493207973376212",
+      "source": "Hacker News",
+      "category": "cs",
+      "summary": "Article URL: https://twitter.com/thdxr/status/2138493207973376212 Comments URL: https://news.ycombinator.com/item?id=51138850 Points: 334 # Comments: 129",
+      "published": "2026-12-31T21:12:35+00:00",
+      "image": null
+    },
+    {
+      "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
+      "link": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC US & Canada",
+      "category": "us",
+      "summary": "Following the US airstrikes on Cuba, people on the island worry about what may lie in store.",
+      "published": "2026-12-31T21:12:28+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a0da/live/427797e0-0516-11f2-83aa-1be806eb3ef7.jpg"
+    },
+    {
+      "title": "Murder arrest as Battersea stab victim named",
+      "link": "https://www.bbc.co.uk/news/articles/cq8jje2vvj7xo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC UK",
+      "category": "uk",
+      "summary": "The victim has been named as Jason Ellington. He was found with stab wounds in Battersea.",
+      "published": "2026-12-31T21:08:31+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/31d7/live/c43f45a0-0437-11f2-867a-3f6d23f2a099.jpg"
+    },
+    {
+      "title": "The UK will officially get a three-day working week in 2027 due to ‘substitute’ bank holidays – here’s when",
+      "link": "https://secretmanchester.com/bank-holidays-uk-three-day-working-week-2027/",
+      "source": "Secret Manchester",
+      "category": "events-manchester",
+      "summary": "As we bring 2026 to a close, enjoying those well-earned days off over the festive period is a given. However, what if I told you that 2027 is looking even better when it comes to those ‘substitute’ Bank Holidays, extending our time off?…",
+      "published": "2026-12-31T21:00:00+00:00",
+      "image": null
+    },
+    {
+      "title": "Virginia declares state of emergency over escalating AI cyberattacks",
+      "link": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/",
+      "source": "BleepingComputer",
+      "category": "cybersecurity",
+      "summary": "Virginia Governor Abigail Spanberger declared a state of emergency on Thursday in response to escalating cyber threats and ongoing cyberattacks targeting state agencies, fueled by artificial intelligence. [...]",
+      "published": "2026-12-31T20:56:54+00:00",
+      "image": null
+    },
+    {
+      "title": "Panel approves Trump’s Washington DC park renovation despite widespread local opposition",
+      "link": "https://www.theguardian.com/us-news/2026/dec/31/trump-golf-course-washington-dc-park-hearing",
+      "source": "The Guardian US",
+      "category": "us",
+      "summary": "The National Capital Planning Commission held vote days before it loses Republican members in the new year A key federal panel in Washington DC has approved a controversial plan pushed by Donald Trump to convert a historic public park and…",
+      "published": "2026-12-31T20:53:04+00:00",
+      "image": "https://i.guim.co.uk/img/media/354e1073ccf4994a0cd952b39963f013fa978d64/262_0_4338_3470/master/4338.jpg?width=700&quality=85&auto=format&fit=max&s=278912f61f43b128a612256b8b4d9ceb"
+    },
+    {
+      "title": "Grok 5",
+      "link": "https://spacexsi.com/news/grok-5",
+      "source": "Hacker News",
+      "category": "cs",
+      "summary": "Article URL: https://spacexsi.com/news/grok-5 Comments URL: https://news.ycombinator.com/item?id=51138528 Points: 682 # Comments: 484",
+      "published": "2026-12-31T20:43:39+00:00",
+      "image": null
+    },
+    {
+      "title": "Trump signs car ban, Nasa space bill targeting China, as Beijing condemns move",
+      "link": "https://www.scmp.com/news/us/economy-trade-business/article/3380000/trump-signs-two-key-bills-targeting-china-beijing-condemns-move",
+      "source": "SCMP China",
+      "category": "east-asia",
+      "summary": "In a flurry of year-end moves this week, US President Donald Trump signed two key bills targeting China and imposed a fresh tariff on refined copper imports, as he seeks to protect America’s domestic industries. Marking one of the biggest…",
+      "published": "2026-12-31T20:39:45+00:00",
+      "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2027/01/01/b096ff9a-c568-4d4d-8f2f-86653c2f7717_82582f22.jpg?itok=K4EP_7Wi&v=1798749577"
+    },
+    {
+      "title": "Trump says US working to get stranded Americans out of Cuba",
+      "link": "https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-americans-stranded",
+      "source": "The Guardian US",
+      "category": "us",
+      "summary": "Commercial flights disrupted after US attack as state department says ‘no higher priority’ than Americans’ safety Donald Trump has said his administration is working to get Americans stranded in Cuba out of the country, after commercial…",
+      "published": "2026-12-31T20:27:00+00:00",
+      "image": "https://i.guim.co.uk/img/media/5b9cb8f878d0cba7931958ccc5a581141fe8136d/539_0_6357_5086/master/6357.jpg?width=700&quality=85&auto=format&fit=max&s=bc1f1dd6f6b6f913503dcdc6b572618e"
+    },
+    {
+      "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
       "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
       "source": "BBC Europe",
       "category": "europe",
-      "summary": "A teenager was killed by a Russian drone in the Ukrainian city of Kharkiv on the first day of the 48-hour truce, the mayor said.",
+      "summary": "The 48-hour truce appears to be largely holding despite claims of violations from both sides, as Ukraine says three people were killed in the first day.",
       "published": "2026-12-31T20:15:31+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d66c/live/0050c140-046f-11f2-bf77-69cfcc2b6d8b.jpg"
+    },
+    {
+      "title": "Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes",
+      "link": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
+      "source": "CNBC",
+      "category": "finance",
+      "summary": "Brent and WTI crude futures rose after The New York Times reported that President Donald Trump was considering major new strikes on Iran.",
+      "published": "2026-12-31T20:07:56+00:00",
+      "image": null
     },
     {
       "title": "5 years on, Chinese graduate’s killing in Chicago still unresolved: ‘I often dream of him’",
@@ -708,24 +1607,6 @@
       "image": "https://images.euronews.com/articles/stories/10/05/40/36/696x392_cmsv2_9e996d2f-e2c6-502f-a5ce-512ffa2d7841-10054036.jpg"
     },
     {
-      "title": "New Year's Eve LIVE as Manchester rings in 2027 with big celebration amid weather warnings",
-      "link": "https://www.manchestereveningnews.co.uk/whats-on/whats-on-news/new-years-eve-live-manchester-35121844",
-      "source": "MEN What's On",
-      "category": "events-manchester",
-      "summary": "It's time to say goodbye to 2026",
-      "published": "2026-12-31T19:56:31+00:00",
-      "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article33149915.ece/ALTERNATES/s615/1_The-New-Years-Eve-Fireworks-2026-Peter-Street-Manchester.jpg"
-    },
-    {
-      "title": "Potentially catastrophic New Year’s storm threatens southern California",
-      "link": "https://www.theguardian.com/us-news/2026/dec/31/southern-california-storm-new-year",
-      "source": "The Guardian US",
-      "category": "us",
-      "summary": "Evacuation orders issued as forecasters expect ‘extreme and rare’ weather event to bring heavy rain and floods Forecasters are warning of a potentially catastrophic storm across southern California over the next 36 hours, with new year…",
-      "published": "2026-12-31T19:56:16+00:00",
-      "image": "https://i.guim.co.uk/img/media/96ebfc93135187c09831d41447470593efac5840/598_0_2403_1923/master/2403.jpg?width=700&quality=85&auto=format&fit=max&s=8fc2fa263bd9a9443b44273b406da3d8"
-    },
-    {
       "title": "Gwangju Biennale Foundation Ousts President Over Taiwan Controversy",
       "link": "https://hyperallergic.com/gwangju-biennale-foundation-ousts-president-over-taiwan-controversy/",
       "source": "Hyperallergic",
@@ -744,30 +1625,12 @@
       "image": "https://lede-admin.stereogum.com/wp-content/uploads/sites/64/2026/12/pocket-loops-4444444.png?w=564"
     },
     {
-      "title": "Forget the hustle, 2027 is for the sheep",
-      "link": "https://www.japantimes.co.jp/life/2027/01/01/lifestyle/sheep-2027-astrology-zodiac/",
-      "source": "Japan Times",
-      "category": "east-asia",
-      "summary": "As the Year of the Sheep arrives, astrologers predict a gentler 2027 focused on harmony, creativity, collaboration and slowing down.",
-      "published": "2026-12-31T19:40:00+00:00",
-      "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2027/01/01/thumbs/400x400/581026.jpg"
-    },
-    {
       "title": "AI is coming up with math that even experts find strange",
       "link": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
       "source": "TechCrunch AI",
       "category": "ai",
       "summary": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
       "published": "2026-12-31T19:27:58+00:00",
-      "image": null
-    },
-    {
-      "title": "Copper prices jump the most since July 2025 after Trump’s 15% tariff",
-      "link": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
-      "source": "CNBC",
-      "category": "finance",
-      "summary": "Copper futures rallied after Trump imposed a 15% U.S. tariff on refined copper imports from Jan. 1. The duty rises to 30% in 2028.",
-      "published": "2026-12-31T19:21:31+00:00",
       "image": null
     },
     {
@@ -789,15 +1652,6 @@
       "image": null
     },
     {
-      "title": "Every new Democrat in the House has campaign money from people at Anthropic",
-      "link": "https://github.com/kevinnbass/anthropic-political-money-and-network/tree/main/figures/every_new_house_democrat_and_anthropic",
-      "source": "Hacker News",
-      "category": "cs",
-      "summary": "Article URL: https://github.com/kevinnbass/anthropic-political-money-and-network/tree/main/figures/every_new_house_democrat_and_anthropic Comments URL: https://news.ycombinator.com/item?id=51137223 Points: 219 # Comments: 133",
-      "published": "2026-12-31T19:00:34+00:00",
-      "image": null
-    },
-    {
       "title": "Engineer Turns Basic Computer Science Into a Family Board Game",
       "link": "https://spectrum.ieee.org/computer-science-board-game",
       "source": "IEEE Spectrum",
@@ -814,15 +1668,6 @@
       "summary": "ALEXANDRIA, EGYPT—Egyptian archaeologists unearthed a new burial complex dating to the Ptolemaic and Roman periods […] The post Burial Complex Uncovered in Alexandria appeared first on Archaeology Magazine .",
       "published": "2026-12-31T19:00:00+00:00",
       "image": null
-    },
-    {
-      "title": "Cinema’s arrival in Japan 130 years ago",
-      "link": "https://www.japantimes.co.jp/culture/2027/01/01/film/japanese-cinema-130th-anniversary/",
-      "source": "Japan Times",
-      "category": "east-asia",
-      "summary": "Japan's cinematic story began with a Lumiere brothers screening in Osaka and grew into a rich cultural tradition.",
-      "published": "2026-12-31T18:45:00+00:00",
-      "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2027/01/01/thumbs/400x400/582020.jpg"
     },
     {
       "title": "Lana Del Rey Details New Albums Stove & You’ve Got A Friend",
@@ -897,15 +1742,6 @@
       "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35097507.ece/ALTERNATES/s615/0_98898608.jpg"
     },
     {
-      "title": "Massive winter storm drenches Southern California while blizzard conditions hit the mountains",
-      "link": "https://www.pbs.org/newshour/nation/massive-winter-storm-drenches-southern-california-while-blizzard-conditions-hit-the-mountains",
-      "source": "PBS NewsHour",
-      "category": "us",
-      "summary": "The storms promise to disrupt New Year's plans across the nation's most populous state, with several more days of soaking rains and powerful winds.",
-      "published": "2026-12-31T18:16:15+00:00",
-      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-31T084017Z_773199274_RC2LIPA0494B_RTRMADP_3_USA-WEATHER-CALIFORNIA-1024x683.jpg"
-    },
-    {
       "title": "2026, un anno che più pazzo non si può: ora la Samb sogna la normalizzazione Colantuono-Polcino",
       "link": "https://www.cronachepicene.it/2026/12/31/2026-un-anno-che-piu-pazzo-non-si-puo-ora-la-samb-sogna-la-normalizzazione-colantuono-polcino/636835/",
       "source": "Cronache Picene",
@@ -913,15 +1749,6 @@
       "summary": "SERIE C - Dodici mesi nel dettaglio per rivivere le emozioni, i dolori (tanti) e le gioie (poche ma intense) di un anno che racchiude il senso della storia, recente e non solo, della squadra: alti e bassi senza sosta, vertici e abissi…",
       "published": "2026-12-31T18:15:39+00:00",
       "image": "https://www.cronachepicene.it/wp-content/uploads/2026/04/Lonardo-scocca-il-tiro-che-vale-la-salvezza-della-Samb-fotogramma-US-Sambenedettese.png"
-    },
-    {
-      "title": "Wallace & Gromit's Nick Park, Strictly's Shirley Ballas and F1 star Lando Norris lead New Year Honours list",
-      "link": "https://www.bbc.co.uk/news/articles/cqx22g7npx1go?at_medium=RSS&at_campaign=rss",
-      "source": "BBC UK",
-      "category": "uk",
-      "summary": "Also being recognised are Winter Olympians, comedian Sarah Millican, musician Goldie and footballer Fara Williams.",
-      "published": "2026-12-31T18:12:13+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6ba4/live/51cc2870-0447-11f2-83aa-1be806eb3ef7.png"
     },
     {
       "title": "End of the payphone? BT to scrap charges at all 10,000 UK phone boxes",
@@ -939,7 +1766,7 @@
       "category": "music",
       "summary": "The post Adéla Launches Substack, Shares New Single “Nasty Dirty Gross” appeared first on Stereogum .",
       "published": "2026-12-31T18:06:54+00:00",
-      "image": "https://lede-admin.stereogum.com/wp-content/uploads/sites/64/2026/12/adela.jpeg?w=564"
+      "image": "https://lede-admin.stereogum.com/wp-content/uploads/sites/64/2026/12/adela-nasty-dirty-gross.jpg?w=564"
     },
     {
       "title": "Roman Camp and Celtic Settlement Found in Germany",
@@ -969,15 +1796,6 @@
       "image": "https://www.youtube.com/embed/Kzend4JQKIk"
     },
     {
-      "title": "Trump signs aviation safety bill based on lessons from 2025 midair collision",
-      "link": "https://www.pbs.org/newshour/politics/trump-signs-aviation-safety-bill-based-on-lessons-from-2025-midair-collision",
-      "source": "PBS NewsHour",
-      "category": "us",
-      "summary": "The Rotorcraft Operations Transparency and Oversight Reform Act will require all civilian and military aircraft flying in crowded airspace around airports to be equipped with systems that help pilots locate nearby aircraft, with one…",
-      "published": "2026-12-31T17:55:31+00:00",
-      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-15T211008Z_1023151706_RC2I8PAF9PVL_RTRMADP_3_USA-CRASH-WASHINGTONDC-1024x665.jpg"
-    },
-    {
       "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
       "link": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
       "source": "BBC Asia",
@@ -987,21 +1805,21 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c169/live/6f723c30-0540-11f2-857b-116d6e26972c.jpg"
     },
     {
-      "title": "Trump signs bill banning Chinese autos from U.S. for at least 15 years, handing a win to U.S. automakers",
-      "link": "https://www.pbs.org/newshour/politics/trump-signs-bill-banning-chinese-autos-from-u-s-for-at-least-15-years-handing-a-win-to-u-s-automakers",
-      "source": "PBS NewsHour",
-      "category": "us",
-      "summary": "Known as the Connected Vehicle Security Act, the bill was passed with bipartisan support in December.",
-      "published": "2026-12-31T17:46:35+00:00",
-      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-29T202533Z_1264052689_RC22HPAQU4S6_RTRMADP_3_CUBA-CRISIS-DONROE-DOCTRINE-1024x683.jpg"
+      "title": "Building a tiny proof checker",
+      "link": "https://bernsteinbear.com/blog/tiny-proof/",
+      "source": "Lobsters",
+      "category": "cs",
+      "summary": "Comments",
+      "published": "2026-12-31T17:51:55+00:00",
+      "image": null
     },
     {
-      "title": "Hassett says cyber risks have dropped even as NSA urges faster security upgrades",
-      "link": "https://www.cnbc.com/2026/12/31/-us-ai-post-quantum-cryptography-upgrade-guidance.html",
+      "title": "Houthis deploy mines at oil chokepoint in southern Red Sea, Saudi military says",
+      "link": "https://www.cnbc.com/2026/12/31/houthi-mine-red-sea-saudi-arabia-iran-war.html",
       "source": "CNBC",
       "category": "finance",
-      "summary": "Following a warning from the NSA on the need for companies to upgrade their security systems, NEC Director said risks of come down of late.",
-      "published": "2026-12-31T17:37:44+00:00",
+      "summary": "The Saudi-led coalition fighting the Houthis has discovered and removed 26 naval mines so far, said a spokesman for the coalition in a statement.",
+      "published": "2026-12-31T17:45:33+00:00",
       "image": null
     },
     {
@@ -1023,13 +1841,13 @@
       "image": null
     },
     {
-      "title": "Fireworks in Australia and New Zealand, as the world welcomes 2027",
+      "title": "World welcomes 2027 with fireworks and fanfare",
       "link": "https://www.scmp.com/news/world/article/3379995/fireworks-australia-and-new-zealand-world-welcomes-2027",
       "source": "SCMP Asia",
       "category": "east-asia",
       "summary": "Auckland in New Zealand and Sydney in Australia welcomed 2027 with spectacular fireworks on Thursday, kicking off New Year’s celebrations around the globe amid heightened security and hopes for a more peaceful year. Auckland rang in the…",
       "published": "2026-12-31T17:29:24+00:00",
-      "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2027/01/01/67b1aac1-87b9-4996-b04a-5dacb34bbc37_8dafe278.jpg?itok=UWYzC4IU&v=1798738162"
+      "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2027/01/01/8a3c49ad-9d5b-4ea1-9ea7-2d60c1a04042_d62d4a30.jpg?itok=xE41Ubqc&v=1798763506"
     },
     {
       "title": "In Greece, efforts grow to revive the craft of traditional wooden boat-building",
@@ -1057,24 +1875,6 @@
       "summary": "Rotor Act establishes office to coordinate FAA and defense department, and requires use of aircraft location systems Donald Trump has signed aviation safety legislation that addresses safety concerns and recommendations made by…",
       "published": "2026-12-31T17:24:38+00:00",
       "image": "https://i.guim.co.uk/img/media/1b3c664a01c8c5d19d39dccef8f224543103949a/406_0_3710_2968/master/3710.jpg?width=700&quality=85&auto=format&fit=max&s=9e2d045536c200348a82a1de8a22ff0d"
-    },
-    {
-      "title": "Most frontier labs are tracking you, and you cannot stop them",
-      "link": "https://awfulaitools.com/blog",
-      "source": "Hacker News",
-      "category": "cs",
-      "summary": "Article URL: https://awfulaitools.com/blog Comments URL: https://news.ycombinator.com/item?id=51135759 Points: 355 # Comments: 159",
-      "published": "2026-12-31T17:22:05+00:00",
-      "image": null
-    },
-    {
-      "title": "Trump's latest plans to reshape Washington face dramatic New Year's Eve vote",
-      "link": "https://www.bbc.co.uk/news/articles/c9p88knenvzeo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC US & Canada",
-      "category": "us",
-      "summary": "Washingtonians have opposed overhauling the golf course and a lawsuit sought to stop the meeting",
-      "published": "2026-12-31T17:09:55+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5f45/live/2e40d500-048c-11f2-8bbd-1fb17f04c9ed.jpg"
     },
     {
       "title": "Oil price jumps after Trump said to be weighing up fresh strikes on Iran",
@@ -1140,6 +1940,15 @@
       "image": "https://www.cronachepicene.it/wp-content/uploads/2026/12/PaoloCalcinaro.jpg"
     },
     {
+      "title": "NetBSD with hardware 3d acceleration is working on the Wii U",
+      "link": "https://mstdn.ca/@jmcneill/117878391142282560",
+      "source": "Lobsters",
+      "category": "cs",
+      "summary": "Jared McNeill has been hacking on the NetBSD port of the Wii U hardware and has been making tons of progress. Here he demo's hardware 3d acceleration and the ability to play ioquake3. Comments",
+      "published": "2026-12-31T16:48:41+00:00",
+      "image": null
+    },
+    {
       "title": "Councillor's knuckle duster a mistake, says party",
       "link": "https://www.bbc.co.uk/news/articles/cmx227pyzv4qo?at_medium=RSS&at_campaign=rss",
       "source": "BBC England",
@@ -1183,24 +1992,6 @@
       "summary": "Jach, 19, was reportedly last seen on the evening of 17 December in Salford.",
       "published": "2026-12-31T16:22:31+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6c35/live/487e8680-052f-11f2-99bc-6bc8f8b395ce.png"
-    },
-    {
-      "title": "Claude Sift Beacon Evidence",
-      "link": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
-      "source": "Hacker News",
-      "category": "cs",
-      "summary": "https://x.com/DavidRBellamy/status/2138458339247833340 Claude Desktop sent plaintext chat titles to third-party tracker Sift through a cloaked subdomain : https://www.tomshardware.com/tech-industry/cyber-security/cl... Comments URL…",
-      "published": "2026-12-31T16:22:24+00:00",
-      "image": null
-    },
-    {
-      "title": "New Medicaid work requirements are about to go into effect. Many states are not ready",
-      "link": "https://www.cnbc.com/2026/12/31/medicaid-work-requirements-eligibility.html",
-      "source": "CNBC",
-      "category": "finance",
-      "summary": "New Medicaid work requirements begin Jan. 1, and states are facing administrative challenges that could put eligible Americans' health coverage at risk.",
-      "published": "2026-12-31T16:20:58+00:00",
-      "image": null
     },
     {
       "title": "Anthropic confirms failed cyberattacks amid Google AI breach",
@@ -1255,24 +2046,6 @@
       "summary": "MIT researchers developed a way to simulate the effect of microstructural defects in the superconducting magnets that enable smaller fusion reactors.",
       "published": "2026-12-31T16:00:00+00:00",
       "image": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202612/MIT-Fusion-Magnets-01.jpg?itok=2fNklFlC"
-    },
-    {
-      "title": "When are Japan’s public holidays, long weekends and festivals in 2027?",
-      "link": "https://www.japantimes.co.jp/life/2027/01/01/lifestyle/japan-public-holidays-2027/",
-      "source": "Japan Times",
-      "category": "east-asia",
-      "summary": "From Golden Week getaways to iconic festivals, here's what to look forward to across the country in the coming year.",
-      "published": "2026-12-31T16:00:00+00:00",
-      "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2027/01/01/thumbs/400x400/582007.jpg"
-    },
-    {
-      "title": "Ukrainians to enter new year with power outages and threat of attacks as ceasefire ends",
-      "link": "https://www.theguardian.com/world/2026/dec/31/ukraine-new-year-power-outages-threat-attacks-ceasefire-ends",
-      "source": "The Guardian Europe",
-      "category": "europe",
-      "summary": "With conflict nearing fifth anniversary there is little evidence that the end is in sight despite Trump’s claims Ukrainians prepared to mark a fifth New Year’s Day in the midst of conflict with widespread power outages and the prospect of…",
-      "published": "2026-12-31T15:55:50+00:00",
-      "image": "https://i.guim.co.uk/img/media/2f32c2d168b9e7a2a73eb0c26e885630771acad6/684_0_6843_5474/master/6843.jpg?width=700&quality=85&auto=format&fit=max&s=e75215c5fe2a49e0d8c990ffa3f2376f"
     },
     {
       "title": "Burnham’s ‘growth in every postcode’ goal will fail unless less is spent in London, says thinktank",
@@ -1437,15 +2210,6 @@
       "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35123643.ece/ALTERNATES/s615/0_amr_men_311226_SC_02.jpg"
     },
     {
-      "title": "OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History",
-      "link": "https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/",
-      "source": "Hacker News",
-      "category": "cs",
-      "summary": "Article URL: https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/ Comments URL: https://news.ycombinator.com/item?id=51133791 Points: 217 #…",
-      "published": "2026-12-31T15:09:24+00:00",
-      "image": null
-    },
-    {
       "title": "How to make friends in London: 3 community groups",
       "link": "https://secretldn.com/how-to-make-friends-in-london-3-community-groups/",
       "source": "Secret London",
@@ -1462,15 +2226,6 @@
       "summary": "It's one of many money saving ideas people are sharing as we head into a new year",
       "published": "2026-12-31T15:08:25+00:00",
       "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35122880.ece/ALTERNATES/s615/0_EGR_311226savings_02jpeg.jpg"
-    },
-    {
-      "title": "ChatGPT Desktop uploads local code with training and analytics off",
-      "link": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
-      "source": "Hacker News",
-      "category": "cs",
-      "summary": "https://github.com/openai/codex/issues/71902 https://x.com/thsottiaux/status/2138705110570336332 Comments URL: https://news.ycombinator.com/item?id=51133672 Points: 1069 # Comments: 382",
-      "published": "2026-12-31T15:01:25+00:00",
-      "image": null
     },
     {
       "title": "‘The most important job you’ve never heard of’: the political outsider taking on California’s powerful insurance industry",
@@ -1500,15 +2255,6 @@
       "image": "https://storage.ghost.io/c/51/f8/51f871d8-b6be-4a73-b958-0ca4fff0110a/content/images/2026/12/WMAA188182_COUMBA_web-1.jpg"
     },
     {
-      "title": "Niri 26.12 Released",
-      "link": "https://lwn.net/Articles/1117144/",
-      "source": "Hacker News",
-      "category": "cs",
-      "summary": "Article URL: https://lwn.net/Articles/1117144/ Comments URL: https://news.ycombinator.com/item?id=51133629 Points: 131 # Comments: 69",
-      "published": "2026-12-31T14:58:42+00:00",
-      "image": null
-    },
-    {
       "title": "Glasgow Hogmanay celebrations of years gone by remembered in nostalgic pictures",
       "link": "https://www.glasgowlive.co.uk/news/glasgow-news/gallery/glasgow-hogmanay-celebrations-years-gone-35122828",
       "source": "Glasgow Live",
@@ -1518,15 +2264,6 @@
       "image": "https://i2-prod.glasgowlive.co.uk/incoming/article25864574.ece/ALTERNATES/s615/0_GL144006jpgeep.jpg"
     },
     {
-      "title": "WATCH LIVE: Federal planning commission votes on Trump's embattled D.C. construction projects",
-      "link": "https://www.pbs.org/newshour/politics/watch-live-federal-planning-commission-votes-on-trumps-embattled-d-c-construction-projects",
-      "source": "PBS NewsHour",
-      "category": "us",
-      "summary": "A key federal panel is preparing to push through approval for several of President Donald Trump's projects in the nation's capital after a federal judge on Wednesday allowed Thursday's meeting to proceed.",
-      "published": "2026-12-31T14:56:47+00:00",
-      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-07-09T191015Z_1318488662_RC2IAMATHLFB_RTRMADP_3_USA-TRUMP-ARCH-1024x683.jpg"
-    },
-    {
       "title": "Un anno di Ascoli: la promozione, la nuova Curva Sud e la B a testa alta, il 2026 in undici tappe",
       "link": "https://www.cronachepicene.it/2026/12/31/un-anno-di-ascoli-la-promozione-la-nuova-curva-sud-e-la-b-a-testa-alta-il-2026-in-undici-tappe/636622/",
       "source": "Cronache Picene",
@@ -1534,15 +2271,6 @@
       "summary": "SERIE B - Dal gol di Corazza a San Benedetto al 3-0 sul Brescia che vale la promozione, fino al pienone con il Palermo e alla coreografia col Modena. Tomei da panchina d'oro, Gori miglior marcatore, record di 10.043 abbonati. Passeri…",
       "published": "2026-12-31T14:55:58+00:00",
       "image": "https://www.cronachepicene.it/wp-content/uploads/2026/03/PLG5537-Calcio-derby-Samb-Ascoli-A7R4-Giorgi-1.jpg"
-    },
-    {
-      "title": "Edinburgh's Hogmanay fireworks set to blast Scotland into 2027",
-      "link": "https://www.bbc.co.uk/news/articles/cqkgg8exx9p4o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Edinburgh",
-      "category": "edinburgh",
-      "summary": "About 5,000 fireworks will be launched from Edinburgh Castle to celebrate the new year.",
-      "published": "2026-12-31T14:53:37+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bd95/live/d368ff60-0399-11f2-961e-b970dd85c568.jpg"
     },
     {
       "title": "Woman paralysed by abusive Glasgow ex after refusing New Year's kiss finds love again",
@@ -1572,15 +2300,6 @@
       "image": null
     },
     {
-      "title": "Conservationists optimistic Florida flamingos can flourish after long absence",
-      "link": "https://www.theguardian.com/us-news/2026/dec/31/flamingos-florida-breeding",
-      "source": "The Guardian US",
-      "category": "us",
-      "summary": "Wildlife groups hopeful that return of birds almost hunted to extinction will be followed by evidence of breeding Wildlife groups in Florida are increasingly hopeful that the return of a stable population of flamingos in the state – after…",
-      "published": "2026-12-31T14:43:00+00:00",
-      "image": "https://i.guim.co.uk/img/media/01c7aeb7156ba4cc90266874ce6bd4fe309eade5/377_348_2065_1651/master/2065.jpg?width=700&quality=85&auto=format&fit=max&s=6dee98e0a963ed55be1519ae204ed0d7"
-    },
-    {
       "title": "Your Quote-to-Cash System Is the Worst Place to Learn Agentic AI Security",
       "link": "https://www.darkreading.com/cybersecurity-operations/quote-to-cash-system-worst-place-learn-agentic-ai-security",
       "source": "Dark Reading",
@@ -1597,15 +2316,6 @@
       "summary": "From its first long-range hypersonic missile battery to a live-fire uncrewed combat aircraft test, the US advanced several marquee conventional military programmes in 2026 that could affect the military balance between Washington and…",
       "published": "2026-12-31T14:30:07+00:00",
       "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/31/ca9dabc4-bd32-403a-89d0-e5c15c9483c3_b3cb58c9.jpg?itok=6eXJj4nN&v=1798709839"
-    },
-    {
-      "title": "Maybe We're All A Bit Liable?",
-      "link": "https://leejo.github.io/2026/12/31/liability/",
-      "source": "Lobsters",
-      "category": "cs",
-      "summary": "Comments",
-      "published": "2026-12-31T14:24:59+00:00",
-      "image": null
     },
     {
       "title": "Scottish bank holidays for 2027 confirmed as UK Government issues full list",
@@ -1678,15 +2388,6 @@
       "summary": "Reduction set to be 'swallowed up' by the escalating costs of operating and modernising the energy grid",
       "published": "2026-12-31T14:00:59+00:00",
       "image": "https://i2-prod.glasgowlive.co.uk/news/article35123208.ece/ALTERNATES/s615/0_Thermostat-Control.jpg"
-    },
-    {
-      "title": "Black bears are everywhere in California. Can we all live together?",
-      "link": "https://www.theguardian.com/us-news/2026/dec/31/black-bear-california",
-      "source": "The Guardian US",
-      "category": "us",
-      "summary": "There’s a surprising history behind how the bears arrived in southern California. Now human encounters are on the rise The bear delicately lifted the heavy cover and plunged his face into a Los Angeles-area hot tub almost as if he knew…",
-      "published": "2026-12-31T14:00:52+00:00",
-      "image": "https://i.guim.co.uk/img/media/75103e90b75b24a4dc43bfef5835212ff5c9f07f/159_383_1481_1185/master/1481.jpg?width=700&quality=85&auto=format&fit=max&s=676d4bf980c35c4899ea4af0d2d12b2a"
     },
     {
       "title": "Swipe through centuries of London’s history with a new maps website",
@@ -1815,15 +2516,6 @@
       "image": "https://i2-prod.manchestereveningnews.co.uk/incoming/article35122924.ece/ALTERNATES/s615/0_Manchester-giant-Ferris-wheel-Albert-Square-_18JPG.jpg"
     },
     {
-      "title": "Nick Minchin casts doubt on 9/11 attacks, saying there is ‘some dispute’ about Pentagon crash",
-      "link": "https://www.theguardian.com/us-news/2027/jan/01/nick-minchin-911-attacks-pentagon-crash-comments-ntwnfb",
-      "source": "The Guardian US",
-      "category": "us",
-      "summary": "Former Liberal minister says he is not a conspiracy theorist, but promotes false claim no wreckage was found and says suggestion it was an inside job is an ‘interesting question’ Cabinet papers: Australian military was authorised to shoot…",
-      "published": "2026-12-31T13:05:51+00:00",
-      "image": "https://i.guim.co.uk/img/media/50b5f19461c131ce73c9608d039d440597ec413c/0_770_2848_2275/master/2848.jpg?width=700&quality=85&auto=format&fit=max&s=4770c3bb9fbd8bd6ced0d7f5de79e616"
-    },
-    {
       "title": "Elezioni, la Corte dei conti promuove le 14 liste: nessuna sanzione",
       "link": "https://www.cronachepicene.it/2026/12/31/elezioni-la-corte-dei-conti-promuove-le-14-liste-nessuna-sanzione/636830/",
       "source": "Cronache Picene",
@@ -1896,15 +2588,6 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c298/live/ba249fb0-046f-11f2-922a-7dfd0ce134df.png"
     },
     {
-      "title": "Sicurezza nel Piceno, il bilancio della Polizia di Stato: 43 arresti e oltre 11 chili di droga sequestrati",
-      "link": "https://www.cronachepicene.it/2026/12/31/sicurezza-nel-piceno-il-bilancio-della-polizia-di-stato-43-arresti-e-oltre-11-chili-di-droga-sequestrati/636798/",
-      "source": "Cronache Picene",
-      "category": "south-marche",
-      "summary": "ASCOLI – Quasi 40mila persone identificate, 43 arresti, 215 denunce e 6.160 passaporti rilasciati. Il resoconto delle attività svolte nel 2026 dalla Questura e dalle specialità della Polizia di Stato sul territorio provinciale",
-      "published": "2026-12-31T12:17:03+00:00",
-      "image": "https://www.cronachepicene.it/wp-content/uploads/2017/12/Questura-Ascoli-AVp_02.jpg"
-    },
-    {
       "title": "PLA activity around Taiwan dropped in 2026. Will the trend continue in the new year?",
       "link": "https://www.scmp.com/news/china/military/article/3379965/pla-activity-around-taiwan-dropped-2026-will-trend-continue-new-year",
       "source": "SCMP China",
@@ -1939,15 +2622,6 @@
       "summary": "Another year done and dusted… so what have I been up to with all those words? Read more ›",
       "published": "2026-12-31T12:01:58+00:00",
       "image": null
-    },
-    {
-      "title": "Cuban president vows never to ‘kneel before the empire’ | First Thing",
-      "link": "https://www.theguardian.com/us-news/2026/dec/31/first-thing-cuban-president-vows-never-to-kneel-before-the-empire",
-      "source": "The Guardian US",
-      "category": "us",
-      "summary": "US embassy in Cuba advises Americans to consider leaving amid ongoing tensions after strike on Havana. Plus: The dumb AI moments of 2026 Don’t already get First Thing in your inbox? Sign up here Good morning and happy last day of 2026. The…",
-      "published": "2026-12-31T11:56:18+00:00",
-      "image": "https://i.guim.co.uk/img/media/1371d278284f3e82dd5fee4823754380f4834513/730_0_6006_4807/master/6006.jpg?width=700&quality=85&auto=format&fit=max&s=879c2068094c1ea91e4073e78d34e1a7"
     },
     {
       "title": "GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions",
@@ -1986,15 +2660,6 @@
       "image": null
     },
     {
-      "title": "Trump’s repeated Taiwan assertions stoke island’s concerns over US defence: analysts",
-      "link": "https://www.scmp.com/news/china/military/article/3379969/trumps-repeated-taiwan-assertions-stoke-islands-concerns-over-us-defence-analysts",
-      "source": "SCMP China",
-      "category": "east-asia",
-      "summary": "US President Donald Trump’s repeated assertions that Taiwan is part of China have stoked concerns on the island over Washington’s willingness to defend it amid an escalating US-China chip war, analysts said. They said Trump’s efforts to…",
-      "published": "2026-12-31T11:31:53+00:00",
-      "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/31/4533bdc0-06a3-484a-8841-12e8d718ae63_702eead7.jpg?itok=bGwwWuwj&v=1798716709"
-    },
-    {
       "title": "Why unrest in Bangladesh over Hasina’s failed return may hurt its garment sector",
       "link": "https://www.scmp.com/week-asia/economics/article/3379968/why-unrest-bangladesh-over-hasinas-failed-return-may-hurt-its-garment-sector",
       "source": "SCMP Asia",
@@ -2031,15 +2696,6 @@
       "image": null
     },
     {
-      "title": "India minister says at least 65 people have been killed in an avalanche in Himalayan Kashmir",
-      "link": "https://www.npr.org/2026/12/31/nx-s1-6097252/india-65-people-killed-avalanche-himalayan-kashmir",
-      "source": "NPR News",
-      "category": "us",
-      "summary": "At least 65 people were killed after an avalanche buried a remote village in Indian-controlled Kashmir, an Indian minister said Thursday.",
-      "published": "2026-12-31T11:13:35+00:00",
-      "image": null
-    },
-    {
       "title": "Tour bus crashes in Turkey, killing 23 and injuring 25",
       "link": "https://www.bbc.co.uk/news/articles/cxg55q0zp831o?at_medium=RSS&at_campaign=rss",
       "source": "BBC Europe",
@@ -2056,15 +2712,6 @@
       "summary": "The Commonwealth athlete was diagnosed with inoperable brain tumours at the age of 22 and recently made a powerful plea for more research funding.",
       "published": "2026-12-31T11:04:17+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9de0/live/2be5d330-047a-11f2-922a-7dfd0ce134df.jpg"
-    },
-    {
-      "title": "2026 – China’s year of intensive, strategic major-power diplomacy",
-      "link": "https://www.scmp.com/news/china/diplomacy/article/3379966/2026-chinas-year-intensive-strategic-major-power-diplomacy",
-      "source": "SCMP China",
-      "category": "east-asia",
-      "summary": "China spent 2026 on an intense schedule of high-level diplomacy to stabilise ties with major powers as changes in US foreign policy generated upheaval around the world. Despite a series of diplomatic advances, Beijing faced persistent…",
-      "published": "2026-12-31T11:03:21+00:00",
-      "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/31/f23881bf-ae74-4fc5-8553-b4a1ba840d75_78f99937.jpg?itok=klFhLvOz&v=1798714999"
     },
     {
       "title": "Edinburgh mum with rare condition transforms life with pilates after years of anguish",
@@ -2166,33 +2813,6 @@
       "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/31/956f48f5-c3b5-48b3-aee3-21fa95cdbcdf_5870977f.jpg?itok=GZpPg2_e&v=1798712588"
     },
     {
-      "title": "Trump hits refined copper imports with 15% import tariff",
-      "link": "https://www.japantimes.co.jp/business/2026/12/31/trump-refined-copper-imports-tariff/",
-      "source": "Japan Times",
-      "category": "east-asia",
-      "summary": "Trump has used tariffs as a pillar of his foreign and trade policies despite judicial setbacks and concerns over their inflationary impact.",
-      "published": "2026-12-31T10:13:00+00:00",
-      "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/31/thumbs/400x400/581989.jpg"
-    },
-    {
-      "title": "UK woman trafficked to Epstein ranch, New Mexico investigation alleges",
-      "link": "https://www.bbc.co.uk/news/articles/c39ww88kpjpro?at_medium=RSS&at_campaign=rss",
-      "source": "BBC UK",
-      "category": "uk",
-      "summary": "The commission is the first state-level legislative inquiry of its kind, and was scathing of past failures by law enforcement related to Epstein.",
-      "published": "2026-12-31T10:11:44+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4f63/live/00411a80-0517-11f2-b462-6bbda1ac84cb.jpg"
-    },
-    {
-      "title": "Lobsters Interview with Doug Moen",
-      "link": "https://alexalejandre.com/interviews/doug-moen/",
-      "source": "Lobsters",
-      "category": "cs",
-      "summary": "@doug-moen created Curv to make and 3D print mathematical art. As a teenager, Doug learnt APL which influenced Curv along with Haskell and Scheme. In multiple 3-4 hour calls, we discussed: how computers could serve their users, like Alan…",
-      "published": "2026-12-31T10:02:48+00:00",
-      "image": null
-    },
-    {
       "title": "Johor Bahru-Singapore RTS Link completes systems testing, trial runs ahead of planned February 2027 opening",
       "link": "https://www.channelnewsasia.com/singapore/rts-link-rtso-singapore-johor-bahru-rail-service-6744626",
       "source": "CNA Asia",
@@ -2207,24 +2827,6 @@
       "source": "MIT Tech Review",
       "category": "cs",
       "summary": "Denmark ranks among the top five countries in the Climate Change Performance Index, which tracks nations’ efforts to mitigate warming. But international transport—including shipping—is one of the Scandinavian nation’s largest industries…",
-      "published": "2026-12-31T10:00:00+00:00",
-      "image": null
-    },
-    {
-      "title": "4 tiny tweaks to help you get back into an old hobby",
-      "link": "https://www.npr.org/2026/12/31/nx-s1-6095447/4-tiny-tweaks-to-help-you-get-back-into-an-old-hobby",
-      "source": "NPR News",
-      "category": "us",
-      "summary": "Flirting with the idea of restarting an old hobby this year? Try these small-but-mighty, science-backed tips. They can help you finally hit that target you've been aiming for.",
-      "published": "2026-12-31T10:00:00+00:00",
-      "image": null
-    },
-    {
-      "title": "Jazz historian Kevin Whitehead remembers a few musicians who died in 2026",
-      "link": "https://www.npr.org/2026/12/31/nx-s1-6088781/fa-kevin-whitehead-jazz-remembrance-2026",
-      "source": "NPR News",
-      "category": "us",
-      "summary": "We already covered the passing of Sonny Rollins, Abdullah Ibrahim and Cassandra Wilson. Now Whitehead remembers nine more, including three guitarists and the saxophone voice of The Pink Panther.",
       "published": "2026-12-31T10:00:00+00:00",
       "image": null
     },
@@ -2265,15 +2867,6 @@
       "image": "https://cdn.sanity.io/images/cxgd3urn/production/dd96543ab7dc109f76e493cbb86dbdcaa2dc2851-4250x2835.jpg?w=460"
     },
     {
-      "title": "Toho tops tech stocks with a little help from anime hits and Godzilla",
-      "link": "https://www.japantimes.co.jp/business/2026/12/31/companies/yearender-toho-stock/",
-      "source": "Japan Times",
-      "category": "east-asia",
-      "summary": "An appreciation for the monster-movie maker grows as investors become increasingly skeptical about artificial intelligence.",
-      "published": "2026-12-31T09:32:00+00:00",
-      "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/31/thumbs/400x400/580995.jpg"
-    },
-    {
       "title": "Household energy bills forecast to fall in spring - but by just 1%",
       "link": "https://www.bbc.co.uk/news/articles/cr1eegddg6ewo?at_medium=RSS&at_campaign=rss",
       "source": "BBC Business",
@@ -2281,15 +2874,6 @@
       "summary": "Costs will remain high following a sharp rise in January, energy consultancy Cornwall Insight predicts.",
       "published": "2026-12-31T09:21:59+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f288/live/4f7732b0-0549-11f2-b462-6bbda1ac84cb.jpg"
-    },
-    {
-      "title": "Municipalities prepare ahead of system to draw external participants to local events",
-      "link": "https://www.japantimes.co.jp/news/2026/12/31/japan/society/japan-local-govts-outsider-registration/",
-      "source": "Japan Times",
-      "category": "east-asia",
-      "summary": "From March 2027, the central government will begin registering people hoping to stay involved in communities outside their places of residence.",
-      "published": "2026-12-31T09:18:00+00:00",
-      "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/31/thumbs/400x400/581980.jpg"
     },
     {
       "title": "Bizarre crocodiles ruled Australia for 50 million years. What happened to them?",
@@ -2335,15 +2919,6 @@
       "summary": "The heaviest snowfall in decades has battered the Himalayan region, cutting off villages, leaving thousands stranded and hampering rescue efforts.",
       "published": "2026-12-31T08:42:00+00:00",
       "image": "https://dam.mediacorp.sg/image/upload/s--EYel4fRd--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-12-30T151846Z_1_LYNXMPEMBT0Y8_RTROPTP_3_INDIA-KASHMIR-SNOWFALL.JPG?itok=M-NmlkKf"
-    },
-    {
-      "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
-      "link": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC US & Canada",
-      "category": "us",
-      "summary": "Following the US airstrikes on Cuba, people on the island worry about what may lie in store.",
-      "published": "2026-12-31T08:35:33+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a0da/live/427797e0-0516-11f2-83aa-1be806eb3ef7.jpg"
     },
     {
       "title": "Google Rolls Out Post-Quantum TLS Protection for Supported Android 12 and Newer Devices",
@@ -2400,24 +2975,6 @@
       "image": "https://assets.londonist.com/uploads/2026/12/55156954439_529b369e87_o.jpg"
     },
     {
-      "title": "Mahathir still mourns wife, hopes Malaysia gets courageous leaders in 2027",
-      "link": "https://www.scmp.com/news/asia/southeast-asia/article/3379930/mahathir-still-mourns-wife-hopes-malaysia-gets-courageous-leaders-2027",
-      "source": "SCMP Asia",
-      "category": "east-asia",
-      "summary": "Former Malaysian prime minister Mahathir Mohamad on Thursday said he was still coming to terms with the loss of his wife, Siti Hasmah Mohamad Ali, as he looked ahead to the new year. Mahathir said 2026 had left a profound personal impact…",
-      "published": "2026-12-31T07:53:53+00:00",
-      "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/31/88988d04-d0ef-40b0-a738-cee5556b20ef_e2a9bc13.jpg?itok=gF11wZau&v=1798703633"
-    },
-    {
-      "title": "Shen Yi on how Japan-Philippines cooperation challenges China",
-      "link": "https://www.scmp.com/plus/news/china/diplomacy/article/3379922/shen-yi-how-japan-philippines-cooperation-challenges-china",
-      "source": "SCMP Asia",
-      "category": "east-asia",
-      "summary": "Shen Yi is a professor in the Department of International Politics at Fudan University in Shanghai and executive director of its Centre for National Security Studies. Shen is known for his outspoken public commentary and has more than 2.9…",
-      "published": "2026-12-31T07:31:05+00:00",
-      "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/31/45b1a8c1-eec6-453e-9a7d-508b1d6a6cff_533be630.jpg?itok=r1cnH91Z&v=1798701218"
-    },
-    {
       "title": "Crans-Montana survivors, loved ones brace for first anniversary of fire tragedy",
       "link": "https://www.france24.com/en/europe/20261231-crans-montana-survivors-loved-ones-brace-for-first-anniversary-of-fire-tragedy",
       "source": "France 24 Europe",
@@ -2451,6 +3008,15 @@
       "category": "italy",
       "summary": "E’ un cubetto spesso come un capello, può aiutare a capire gli effetti della gravità",
       "published": "2026-12-31T07:10:17+00:00",
+      "image": null
+    },
+    {
+      "title": "20 U.S. Museum Shows We Can’t Wait to See in 2027",
+      "link": "https://news.artnet.com/art-world/museum-shows-to-see-usa-2027-2835023",
+      "source": "Artnet News",
+      "category": "art",
+      "summary": "From a blockbuster Caravaggio retrospective to a KAWS extravaganza in the park. The post 20 U.S. Museum Shows We Can’t Wait to See in 2027 appeared first on Artnet News .",
+      "published": "2026-12-31T07:00:40+00:00",
       "image": null
     },
     {
@@ -2490,51 +3056,6 @@
       "image": "https://i.guim.co.uk/img/media/db2baf6a38ccaccc44c1d1ce73624d79d3a9e455/0_0_5000_4000/master/5000.jpg?width=700&quality=85&auto=format&fit=max&s=4d590e2d142e544662d02fb8e8698ef7"
     },
     {
-      "title": "Live: Ukraine says Russia struck Kharkiv during New Year ceasefire, killing child",
-      "link": "https://www.france24.com/en/europe/20261231-live-new-year-s-ceasefire-between-ukraine-and-russia-begins-as-us-monitors",
-      "source": "France 24 Europe",
-      "category": "europe",
-      "summary": "Russian drones on Thursday struck Ukraine's second-largest city Kharkiv twice, killing a child despite a 48-hour New Year ceasefire, Mayor Igor Terekhov said. The two sides earlier swapped 350 prisoners of war each, completing the latest…",
-      "published": "2026-12-31T06:31:38+00:00",
-      "image": "https://s.france24.com/media/display/b193f3a4-0524-11f2-8c06-59ec80bf33d0/w:1024/p:16x9/2026-12-21T075217Z-728997184-RC2ZAPAQGDOD-RTRMADP-3-UKRAINE-CRISIS-KHARKIV-DRONES.jpg"
-    },
-    {
-      "title": "The Slosh: How a 70s one-hit wonder became a dancefloor filler",
-      "link": "https://www.bbc.co.uk/news/articles/cqm251em2zlko?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Scotland",
-      "category": "scotland",
-      "summary": "It's a staple of weddings and parties in the west of Scotland - but where did it come from?",
-      "published": "2026-12-31T06:05:56+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b540/live/f3b51290-fd4f-11f1-846a-eb263a05727a.png"
-    },
-    {
-      "title": "Susan Boyle: 'There's more to come - I want to sing the James Bond theme'",
-      "link": "https://www.bbc.co.uk/news/articles/c8933pzyr930o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Edinburgh",
-      "category": "edinburgh",
-      "summary": "The Scottish singer's remarkable recovery from a stroke has given her a new lease of life and big ambitions.",
-      "published": "2026-12-31T06:03:37+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8375/live/de621a60-0451-11f2-b858-7d969661e661.jpg"
-    },
-    {
-      "title": "Greek cabinet ministers barred from testifying in Predator spyware trial",
-      "link": "https://www.theguardian.com/world/2026/dec/31/greece-cabinet-ministers-barred-trial-predator-spyware-surveillance",
-      "source": "The Guardian Europe",
-      "category": "europe",
-      "summary": "Government says ban is necessary to safeguard national security as appeal by surveillance firm founder is heard Greece’s government has banned cabinet ministers from testifying at a landmark trial centred on an Israeli-made spyware scandal…",
-      "published": "2026-12-31T06:00:43+00:00",
-      "image": "https://i.guim.co.uk/img/media/08811976d751965d867860adadbe0e04e1787078/461_0_3768_3016/master/3768.jpg?width=700&quality=85&auto=format&fit=max&s=233493093c84846fd6a3d3ff67248211"
-    },
-    {
-      "title": "China’s consumer subsidy boom fades, leaving demand problem unsolved",
-      "link": "https://www.channelnewsasia.com/east-asia/china-consumer-subsidy-demand-problem-6744186",
-      "source": "CNA Asia",
-      "category": "east-asia",
-      "summary": "China's consumer goods trade-in programme helped generate more than 2.6 trillion yuan in sales in 2025, according to official figures.",
-      "published": "2026-12-31T05:42:00+00:00",
-      "image": "https://dam.mediacorp.sg/image/upload/s--aCWCfMjP--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-12-31T033827Z_2_LYNXMPEMBU03X_RTROPTP_3_CHINA-ECONOMY-CONSUMERS.JPG?itok=6XYEskTE"
-    },
-    {
       "title": "Chinese engines are powering new wave of Russian drones, experts say",
       "link": "https://www.theguardian.com/world/2026/dec/31/russia-drones-engines-made-china-ukraine",
       "source": "The Guardian Asia",
@@ -2544,13 +3065,13 @@
       "image": "https://i.guim.co.uk/img/media/3a3ca0a6e8e047c963d9ec4f00441a38d8a4029b/330_0_5000_4000/master/5000.jpg?width=700&quality=85&auto=format&fit=max&s=4bdbf7045d919870453f84c2cd73967a"
     },
     {
-      "title": "Magnitude 6.0 earthquake strikes off Indonesia's Java island",
-      "link": "https://www.channelnewsasia.com/asia/magnitude-6-earthquake-indonesia-java-island-6744206",
-      "source": "CNA Asia",
-      "category": "east-asia",
-      "summary": "The magnitude 6.0 earthquake damaged several government buildings in East Java and was felt in Bali and Lombok.",
-      "published": "2026-12-31T04:31:09+00:00",
-      "image": "https://dam.mediacorp.sg/image/upload/s--VYSXOIeP--/c_crop,h_727,w_1294,x_32,y_1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/mediacorp/cna/image/2026/12/31/java-quake.png?itok=mVk8s71s"
+      "title": "When Jeff Koons Met Salvador Dalí",
+      "link": "https://news.artnet.com/art-world/art-bites-jeff-koons-salvador-dali-2803405",
+      "source": "Artnet News",
+      "category": "art",
+      "summary": "In his teenage years, the American artist rang up Dalí at New York's St. Regis Hotel, asking to hang out. To his surprise, Dalí agreed. The post When Jeff Koons Met Salvador Dalí appeared first on Artnet News .",
+      "published": "2026-12-31T05:00:39+00:00",
+      "image": null
     },
     {
       "title": "NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries",
@@ -2580,33 +3101,6 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3b6a/live/65d7fbd0-04b2-11f2-a93c-af67cc99c650.jpg"
     },
     {
-      "title": "Powerful California storm forces unprecedented delay of New Year's Day Rose Parade",
-      "link": "https://www.pbs.org/newshour/nation/powerful-california-storm-forces-unprecedented-delay-of-new-years-day-rose-parade",
-      "source": "PBS NewsHour",
-      "category": "us",
-      "summary": "The Pasadena Tournament of Roses, the organizing body, said its goal is to have the parade Saturday, Jan. 2, but is not yet able to confirm the date.",
-      "published": "2026-12-31T00:31:26+00:00",
-      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2025-01-02T203954Z_1411464025_RC2C1CA4I35A_RTRMADP_3_USA-ROSE-PARADE-FLOATS-1024x731.jpg"
-    },
-    {
-      "title": "Staff at Epstein's New Mexico ranch saw young women but no red flags, state report says",
-      "link": "https://www.pbs.org/newshour/nation/staff-at-epsteins-new-mexico-ranch-saw-young-women-but-no-red-flags-state-report-says",
-      "source": "PBS NewsHour",
-      "category": "us",
-      "summary": "Interviews with workers at Jeffrey Epstein's sprawling ranch in New Mexico reveal they saw young women coming and going but didn't believe they were underage or in trouble, according to a nearly yearlong study by state lawmakers released…",
-      "published": "2026-12-31T00:13:01+00:00",
-      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-30T214515Z_196727228_RC2LIPA9R282_RTRMADP_3_USA-EPSTEIN-NEW-MEXICO-1024x676.jpg"
-    },
-    {
-      "title": "I just stole $960 from the lemmy.1095.me spambots",
-      "link": "https://fedia.io/m/fediverse@lemmy.world/t/4716636",
-      "source": "Lobsters",
-      "category": "cs",
-      "summary": "Comments",
-      "published": "2026-12-31T00:07:36+00:00",
-      "image": null
-    },
-    {
       "title": "Rising costs and fears of blackouts: Inside the battle to keep Britain's lights on",
       "link": "https://www.bbc.co.uk/news/articles/cwz0kze7zxjmo?at_medium=RSS&at_campaign=rss",
       "source": "BBC Business",
@@ -2616,345 +3110,12 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/41e2/live/2e0bedd0-fdf3-11f1-83aa-1be806eb3ef7.jpg"
     },
     {
-      "title": "2006 — War in Somalia (2006–2009)",
-      "link": "https://en.wikipedia.org/wiki/War_in_Somalia_(2006%E2%80%932009)",
-      "source": "Wikipedia",
-      "category": "on-this-day",
-      "summary": "War in Somalia: Transitional Federal Government forces attacked the last stronghold of the Islamic Courts Union in the town of Jilib.",
-      "published": "2026-12-31T00:00:00+00:00",
-      "image": "https://thumb.wikimedia.org/wikipedia/en/thumb/4/41/Ethiopian_tank_somalia.jpg/330px-Ethiopian_tank_somalia.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
-    },
-    {
-      "title": "1999 — Vladimir Putin",
-      "link": "https://en.wikipedia.org/wiki/Vladimir_Putin",
-      "source": "Wikipedia",
-      "category": "on-this-day",
-      "summary": "Russian prime minister Vladimir Putin became acting president upon President Boris Yeltsin's unexpected resignation.",
-      "published": "2026-12-31T00:00:00+00:00",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Vladimir_Putin_%282026_02_23%29_%283x4_cropped%3B_Rule_of_thirds%29.jpg/330px-Vladimir_Putin_%282026_02_23%29_%283x4_cropped%3B_Rule_of_thirds%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
-    },
-    {
-      "title": "1998 — European Exchange Rate Mechanism",
-      "link": "https://en.wikipedia.org/wiki/European_Exchange_Rate_Mechanism",
-      "source": "Wikipedia",
-      "category": "on-this-day",
-      "summary": "The European Exchange Rate Mechanism froze the exchange rates of the legacy currencies in the eurozone, establishing the value of the euro.",
-      "published": "2026-12-31T00:00:00+00:00",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Eurozone_map_2026.svg/330px-Eurozone_map_2026.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
-    },
-    {
-      "title": "1993 — Brandon Teena",
-      "link": "https://en.wikipedia.org/wiki/Brandon_Teena",
-      "source": "Wikipedia",
-      "category": "on-this-day",
-      "summary": "Brandon Teena, an American trans man, was raped and murdered in Humboldt, Nebraska; his death led to increased lobbying for hate crime laws in the United States.",
-      "published": "2026-12-31T00:00:00+00:00",
-      "image": "https://upload.wikimedia.org/wikipedia/en/8/88/BrandonTeena.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
-    },
-    {
-      "title": "1986 — Dupont Plaza Hotel arson",
-      "link": "https://en.wikipedia.org/wiki/Dupont_Plaza_Hotel_arson",
-      "source": "Wikipedia",
-      "category": "on-this-day",
-      "summary": "Disgruntled employees set fire to the Dupont Plaza Hotel in San Juan, Puerto Rico, killing more than 90 people and injuring 140 others.",
-      "published": "2026-12-31T00:00:00+00:00",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Dupont_Plaza_Fire_USCG.jpg/330px-Dupont_Plaza_Fire_USCG.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
-    },
-    {
-      "title": "1983 — Wells and Wellington affair",
-      "link": "https://en.wikipedia.org/wiki/Wells_and_Wellington_affair",
-      "source": "Wikipedia",
-      "category": "on-this-day",
-      "summary": "Two Australian biologists published an article titled \"A Synopsis of the Class Reptilia in Australia\", initiating the Wells and Wellington affair.",
-      "published": "2026-12-31T00:00:00+00:00",
-      "image": null
-    },
-    {
-      "title": "1981 — Hilla Limann",
-      "link": "https://en.wikipedia.org/wiki/Hilla_Limann",
-      "source": "Wikipedia",
-      "category": "on-this-day",
-      "summary": "Ghanaian president Hilla Limann and his government were overthrown and replaced by a military junta led by Flight lieutenant Jerry Rawlings.",
-      "published": "2026-12-31T00:00:00+00:00",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Hilla_Limann.jpg/330px-Hilla_Limann.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
-    },
-    {
-      "title": "1972 — Roberto Clemente",
-      "link": "https://en.wikipedia.org/wiki/Roberto_Clemente",
-      "source": "Wikipedia",
-      "category": "on-this-day",
-      "summary": "Puerto Rican baseball player Roberto Clemente (pictured) died in a plane crash en route to deliver aid to victims of that year's Nicaragua earthquake.",
-      "published": "2026-12-31T00:00:00+00:00",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Roberto_Clemente.jpg/330px-Roberto_Clemente.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
-    },
-    {
-      "title": "1965 — Jean-Bédel Bokassa",
-      "link": "https://en.wikipedia.org/wiki/Jean-B%C3%A9del_Bokassa",
-      "source": "Wikipedia",
-      "category": "on-this-day",
-      "summary": "Central African military officers led by Jean-Bédel Bokassa began a coup d'état against the government of President David Dacko.",
-      "published": "2026-12-31T00:00:00+00:00",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Bokassa_with_Ceausescu_%28cropped%29.jpg/330px-Bokassa_with_Ceausescu_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
-    },
-    {
-      "title": "1960 — History of the British farthing",
-      "link": "https://en.wikipedia.org/wiki/History_of_the_British_farthing",
-      "source": "Wikipedia",
-      "category": "on-this-day",
-      "summary": "The farthing (example pictured), a British coin first minted in England in the 13th century, ceased to be legal tender.",
-      "published": "2026-12-31T00:00:00+00:00",
-      "image": null
-    },
-    {
-      "title": "1950 — Korean War",
-      "link": "https://en.wikipedia.org/wiki/Korean_War",
-      "source": "Wikipedia",
-      "category": "on-this-day",
-      "summary": "Korean War: North Korean troops attacked United Nations forces in the first of two battles at Wonju.",
-      "published": "2026-12-31T00:00:00+00:00",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Chosin.jpg/330px-Chosin.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
-    },
-    {
-      "title": "1909 — Manhattan Bridge",
-      "link": "https://en.wikipedia.org/wiki/Manhattan_Bridge",
-      "source": "Wikipedia",
-      "category": "on-this-day",
-      "summary": "The Manhattan Bridge, connecting Lower Manhattan to Downtown Brooklyn and considered to be the forerunner of modern suspension bridges, opened to traffic.",
-      "published": "2026-12-31T00:00:00+00:00",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Manhattan_Bridge%2C_New_York_City%2C_20231001_1051_0959.jpg/330px-Manhattan_Bridge%2C_New_York_City%2C_20231001_1051_0959.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
-    },
-    {
-      "title": "1907 — Times Square Ball",
-      "link": "https://en.wikipedia.org/wiki/Times_Square_Ball",
-      "source": "Wikipedia",
-      "category": "on-this-day",
-      "summary": "New York City held its first annual ball drop event in Times Square as part of New Year's Eve celebrations.",
-      "published": "2026-12-31T00:00:00+00:00",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/TSBALL_logo.gif/330px-TSBALL_logo.gif?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
-    },
-    {
-      "title": "1862 — Battle of Stones River",
-      "link": "https://en.wikipedia.org/wiki/Battle_of_Stones_River",
-      "source": "Wikipedia",
-      "category": "on-this-day",
-      "summary": "The Battle of Stones River in Murfreesboro, Tennessee, began with an engagement in which both sides would suffer their highest casualty rates in the American Civil War.",
-      "published": "2026-12-31T00:00:00+00:00",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/The_battle_of_Stone_River_or_Murfreesboro%27_LCCN2003664895.tif/lossy-page1-330px-The_battle_of_Stone_River_or_Murfreesboro%27_LCCN2003664895.tif.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
-    },
-    {
-      "title": "1857 — Queen Victoria",
-      "link": "https://en.wikipedia.org/wiki/Queen_Victoria",
-      "source": "Wikipedia",
-      "category": "on-this-day",
-      "summary": "Queen Victoria announced the choice of Ottawa , then a small logging town, to be the capital of the British colony of Canada.",
-      "published": "2026-12-31T00:00:00+00:00",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Queen_Victoria_by_Bassano.jpg/330px-Queen_Victoria_by_Bassano.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
-    },
-    {
-      "title": "1775 — American Revolutionary War",
-      "link": "https://en.wikipedia.org/wiki/American_Revolutionary_War",
-      "source": "Wikipedia",
-      "category": "on-this-day",
-      "summary": "American Revolutionary War: At the Battle of Quebec, British forces repulsed an attempt by the Continental Army to capture Quebec City and enlist French Canadian support.",
-      "published": "2026-12-31T00:00:00+00:00",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Surrender_of_Lord_Cornwallis.jpg/330px-Surrender_of_Lord_Cornwallis.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
-    },
-    {
-      "title": "1759 — Arthur Guinness",
-      "link": "https://en.wikipedia.org/wiki/Arthur_Guinness",
-      "source": "Wikipedia",
-      "category": "on-this-day",
-      "summary": "Arthur Guinness signed a 9,000-year lease at £45 per annum to the St. James's Gate Brewery in Dublin to begin brewing a stout, Guinness.",
-      "published": "2026-12-31T00:00:00+00:00",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Arthur_Guinness.jpg/330px-Arthur_Guinness.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
-    },
-    {
-      "title": "Did you know? — Sinking of U-352",
-      "link": "https://en.wikipedia.org/wiki/Sinking_of_U-352",
-      "source": "Wikipedia DYK",
-      "category": "dyk",
-      "summary": "That the sinking of U-352 resulted in the first foreign prisoners of war being taken onto American soil since the War of 1812?",
-      "published": "2026-12-31T00:00:00+00:00",
-      "image": null
-    },
-    {
-      "title": "Did you know? — Bipradas Mukhopadhyay",
-      "link": "https://en.wikipedia.org/wiki/Bipradas_Mukhopadhyay",
-      "source": "Wikipedia DYK",
-      "category": "dyk",
-      "summary": "That a 19th-century cookbook by Bipradas Mukhopadhyay included two versions of cheesecake, neither containing cheese?",
-      "published": "2026-12-31T00:00:00+00:00",
-      "image": null
-    },
-    {
-      "title": "Did you know? — Fire Emblem: Fortune",
-      "link": "https://en.wikipedia.org/wiki/Fire_Emblem:_Fortune",
-      "source": "Wikipedia DYK",
-      "category": "dyk",
-      "summary": "That a run on bananas at the retail chain Walmart was believed to have been caused by a promotional deal involving Fire Emblem: Fortune's Weave?",
-      "published": "2026-12-31T00:00:00+00:00",
-      "image": null
-    },
-    {
-      "title": "Did you know? — Mike Cobb",
-      "link": "https://en.wikipedia.org/wiki/Mike_Cobb",
-      "source": "Wikipedia DYK",
-      "category": "dyk",
-      "summary": "That Mike Cobb continued to play in the NFL despite his lung being removed?",
-      "published": "2026-12-31T00:00:00+00:00",
-      "image": null
-    },
-    {
-      "title": "Did you know? — Mewahang language",
-      "link": "https://en.wikipedia.org/wiki/Mewahang_language",
-      "source": "Wikipedia DYK",
-      "category": "dyk",
-      "summary": "That the endangered Mewahang language is viewed positively by some speakers, but by others as a \"men-eater language\"?",
-      "published": "2026-12-31T00:00:00+00:00",
-      "image": null
-    },
-    {
-      "title": "Did you know? — Elaine Brown (conductor)",
-      "link": "https://en.wikipedia.org/wiki/Elaine_Brown_(conductor)",
-      "source": "Wikipedia DYK",
-      "category": "dyk",
-      "summary": "That conductor Elaine Brown founded one of the earliest multiracial choirs in the United States before the civil rights movement?",
-      "published": "2026-12-31T00:00:00+00:00",
-      "image": null
-    },
-    {
-      "title": "Did you know? — Western Breakaway Movement",
-      "link": "https://en.wikipedia.org/wiki/Western_Breakaway_Movement",
-      "source": "Wikipedia DYK",
-      "category": "dyk",
-      "summary": "That the government council behind the Western Breakaway Movement boycotted independence celebrations?",
-      "published": "2026-12-31T00:00:00+00:00",
-      "image": null
-    },
-    {
-      "title": "Did you know? — Lương Văn Can",
-      "link": "https://en.wikipedia.org/wiki/Lương_Văn_Can",
-      "source": "Wikipedia DYK",
-      "category": "dyk",
-      "summary": "That scholar Lương Văn Can declined positions offered by both the Nguyễn dynasty and the French colonial administration, choosing instead to teach at home?",
-      "published": "2026-12-31T00:00:00+00:00",
-      "image": null
-    },
-    {
-      "title": "Did you know? — Jensen Huang",
-      "link": "https://en.wikipedia.org/wiki/Jensen_Huang",
-      "source": "Wikipedia DYK",
-      "category": "dyk",
-      "summary": "That Jensen Huang has said that he has 30 to 40 leather jackets?",
-      "published": "2026-12-31T00:00:00+00:00",
-      "image": null
-    },
-    {
-      "title": "U.S. Route 31 in Michigan",
-      "link": "https://en.wikipedia.org/wiki/U.S._Route_31_in_Michigan",
-      "source": "Wikipedia Featured",
-      "category": "tfa",
-      "summary": "US Highway 31 (US 31) is a part of the United States Numbered Highway System that runs from Alabama to the northern tip of the Lower Peninsula of the US state of Michigan. In Michigan, it is a state trunkline highway that runs along the…",
-      "published": "2026-12-31T00:00:00+00:00",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/US_31.svg/960px-US_31.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
-    },
-    {
-      "title": "Snowflake (lumehelves)",
-      "link": "https://commons.wikimedia.org/wiki/File:Snowflake_(lumehelves).jpg",
-      "source": "Wikimedia Commons",
-      "category": "potd",
-      "summary": "Photo of a snowflake. The imaging uses microscope and focus stacking.",
-      "published": "2026-12-31T00:00:00+00:00",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Snowflake_%28lumehelves%29.jpg/960px-Snowflake_%28lumehelves%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-    },
-    {
-      "title": "Avengers: Doomsday",
-      "link": "https://en.wikipedia.org/wiki/Avengers%3A_Doomsday",
-      "source": "Wikipedia Most Read",
-      "category": "mostread",
-      "summary": "314,008 views today — 2026 Marvel Studios film",
-      "published": "2026-12-31T00:00:00+00:00",
-      "image": "https://upload.wikimedia.org/wikipedia/en/e/ee/Avengers_Doomsday_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
-    },
-    {
-      "title": "King (2026 film)",
-      "link": "https://en.wikipedia.org/wiki/King_(2026_film)",
-      "source": "Wikipedia Most Read",
-      "category": "mostread",
-      "summary": "270,276 views today — Indian film by Siddharth Anand",
-      "published": "2026-12-31T00:00:00+00:00",
-      "image": "https://upload.wikimedia.org/wikipedia/en/f/fd/King_%28Hindi_film%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
-    },
-    {
-      "title": "National Payments Corporation of India",
-      "link": "https://en.wikipedia.org/wiki/National_Payments_Corporation_of_India",
-      "source": "Wikipedia Most Read",
-      "category": "mostread",
-      "summary": "236,507 views today — Indian public sector company",
-      "published": "2026-12-31T00:00:00+00:00",
-      "image": null
-    },
-    {
-      "title": "Werwulf",
-      "link": "https://en.wikipedia.org/wiki/Werwulf",
-      "source": "Wikipedia Most Read",
-      "category": "mostread",
-      "summary": "208,736 views today — 2026 film by Robert Eggers",
-      "published": "2026-12-31T00:00:00+00:00",
-      "image": "https://upload.wikimedia.org/wikipedia/en/7/73/Werwulf_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
-    },
-    {
-      "title": "Diógenes (footballer, born 2001)",
-      "link": "https://en.wikipedia.org/wiki/Di%C3%B3genes_(footballer%2C_born_2001)",
-      "source": "Wikipedia Most Read",
-      "category": "mostread",
-      "summary": "156,615 views today — Brazilian footballer (2001–2026)",
-      "published": "2026-12-31T00:00:00+00:00",
-      "image": "https://upload.wikimedia.org/wikipedia/commons/1/14/Diogenes_Santos_2023_-_4.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
-    },
-    {
-      "title": "Harry Potter (TV series)",
-      "link": "https://en.wikipedia.org/wiki/Harry_Potter_(TV_series)",
-      "source": "Wikipedia Most Read",
-      "category": "mostread",
-      "summary": "155,740 views today — HBO fantasy television series",
-      "published": "2026-12-31T00:00:00+00:00",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Harry_Potter_TV_series_logo.png/330px-Harry_Potter_TV_series_logo.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
-    },
-    {
-      "title": "Irandu Vaanam",
-      "link": "https://en.wikipedia.org/wiki/Irandu_Vaanam",
-      "source": "Wikipedia Most Read",
-      "category": "mostread",
-      "summary": "146,739 views today — 2026 Indian film",
-      "published": "2026-12-31T00:00:00+00:00",
-      "image": "https://upload.wikimedia.org/wikipedia/en/d/d1/Irandu_Vaanam.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
-    },
-    {
-      "title": "Deaths in 2026",
-      "link": "https://en.wikipedia.org/wiki/Deaths_in_2026",
-      "source": "Wikipedia Most Read",
-      "category": "mostread",
-      "summary": "144,943 views today — The following notable deaths occurred in 2026. Names are reported under the date of death, in alphabetical order. A typical entry reports information in the following sequence:Name, age, country of…",
-      "published": "2026-12-31T00:00:00+00:00",
-      "image": null
-    },
-    {
       "title": "The Indian Atelier Behind Couture’s Biggest Names Is Becoming an Art-World Power Player",
       "link": "https://news.artnet.com/art-world/chanakya-atelier-school-craft-art-2852728",
       "source": "Artnet News",
       "category": "art",
       "summary": "Chanakya's work was once known only to fashion insiders. Karishma Swali is bringing it to the world. The post The Indian Atelier Behind Couture’s Biggest Names Is Becoming an Art-World Power Player appeared first on Artnet News .",
       "published": "2026-12-30T23:24:53+00:00",
-      "image": null
-    },
-    {
-      "title": "This tiny Asian country is set to be the first to fly tourists in air taxis",
-      "link": "https://www.cnbc.com/2026/12/31/sri-lanka-tourism-air-taxis-ehang-china.html",
-      "source": "CNBC",
-      "category": "finance",
-      "summary": "Chinese air taxi company Ehang on Wednesday received an air operator certificate from Sri Lanka, the first outside of China.",
-      "published": "2026-12-30T23:13:14+00:00",
       "image": null
     },
     {
@@ -3001,15 +3162,6 @@
       "summary": "Roberta Smith is the exemplar of popular art criticism. For almost four decades, Smith was a familiar voice on the arts pages of the New York Times, serving for many of those years as co-lead art critic. Both feared and revered, she is…",
       "published": "2026-12-30T20:03:10+00:00",
       "image": null
-    },
-    {
-      "title": "Watch: On the ground in Cuba after US strikes",
-      "link": "https://www.bbc.co.uk/news/videos/c83vv9ry3v1ro?at_medium=RSS&at_campaign=rss",
-      "source": "BBC US & Canada",
-      "category": "us",
-      "summary": "The BBC's Will Grant has landed on the island just days after the US attacked a warehouse in the Port of Havana, claiming it was an \"attack drone\" facility.",
-      "published": "2026-12-30T19:59:03+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ba17/live/619ddbc0-048a-11f2-83aa-1be806eb3ef7.jpg"
     },
     {
       "title": "Guitars of 2026: Pat Metheny, Sebastian Noelle, Brandon Seabrook Paint Landscapes with New Lineups",
@@ -3099,15 +3251,6 @@
       "category": "italy",
       "summary": "Iss: 'Attenzione ai fumi dei fuochi d'artificio'. Cardiologi: 'Con feste cuore sotto stress'",
       "published": "2026-12-30T17:19:44+00:00",
-      "image": null
-    },
-    {
-      "title": "Princess Cruises phishing emails use real customer booking data",
-      "link": "https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/",
-      "source": "BleepingComputer",
-      "category": "cybersecurity",
-      "summary": "Princess Cruises customers are being targeted in a phishing campaign that uses legitimate reservation information and company emails to trick recipients into sharing their credit card information. [...]",
-      "published": "2026-12-30T16:31:42+00:00",
       "image": null
     },
     {
@@ -3498,24 +3641,6 @@
       "image": "https://assets.londonist.com/uploads/2026/11/thm515m_london_transport_dms1515_supercar_leyland_fleetline_dms_with_metro-cammell-weymann_bodywork.jpg"
     },
     {
-      "title": "AI allegations against award-winning Australian writer prompt magazine to remove stories",
-      "link": "https://www.bbc.co.uk/news/articles/cjy55nv46xzpo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Asia",
-      "category": "east-asia",
-      "summary": "The journal says it pulled stories by Kailum Graves due to \"troubling\" claims they were AI-generated.",
-      "published": "2026-12-30T07:09:20+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a6de/live/e8ffb220-03fc-11f2-925e-c78da7ff20aa.png"
-    },
-    {
-      "title": "10 Unmissable Museum Shows Coming to Europe in 2027",
-      "link": "https://news.artnet.com/art-world/museum-shows-to-see-europe-2027-2834074",
-      "source": "Artnet News",
-      "category": "art",
-      "summary": "New work by Adrian Piper, an overdue Nalini Malani retrospective, and a trove of medieval treasures are among the treats in store. The post 10 Unmissable Museum Shows Coming to Europe in 2027 appeared first on Artnet News .",
-      "published": "2026-12-30T07:00:51+00:00",
-      "image": null
-    },
-    {
       "title": "Dune: Part Three gets China release despite row over Dalai Lama remarks",
       "link": "https://www.theguardian.com/world/2026/dec/30/dune-part-three-shows-china-despite-row-dalai-lama-remarks",
       "source": "The Guardian Asia",
@@ -3622,15 +3747,6 @@
       "summary": "Yemeni coffee shops are spreading fast around the country. Behind the trend is the story of how niche business knowledge transfers through generations and through diaspora connections.",
       "published": "2026-12-29T21:44:59+00:00",
       "image": null
-    },
-    {
-      "title": "Datasette video advent calendar retrospective",
-      "link": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/",
-      "source": "Simon Willison",
-      "category": "ai",
-      "summary": "From December 1st to 25th I published a short daily video illustrating one of the features that we added to the Datasette ecosystem of tools over the course of 2026. I recorded 22 of these videos and Alex Garcia made the other 3. Here's a…",
-      "published": "2026-12-29T20:24:35+00:00",
-      "image": "https://static.simonwillison.net/static/2026/datasette-advent-grid.webp"
     },
     {
       "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
@@ -3831,15 +3947,6 @@
       "image": null
     },
     {
-      "title": "Why well-timed Polymarket trades on Cuban strikes raise suspicion of insider trading",
-      "link": "https://www.npr.org/2026/12/29/nx-s1-6094138/why-well-timed-polymarket-trades-on-cuban-strikes-raise-suspicion-of-insider-trading",
-      "source": "NPR Business",
-      "category": "finance",
-      "summary": "New Polymarket accounts bet on U.S. attack on Cuba hours before the missiles hit, and then withdraw profits \"into the wind,\" analyst says",
-      "published": "2026-12-29T10:00:00+00:00",
-      "image": null
-    },
-    {
       "title": "How will we know when we’ve found life beyond Earth?",
       "link": "https://www.technologyreview.com/2026/12/29/1152476/biosignatures-how-will-we-know-life-beyond-earth/",
       "source": "MIT Tech Review",
@@ -3873,15 +3980,6 @@
       "category": "cs",
       "summary": "Physicists have discovered that tiny magnetic whirlwinds can expose hidden imperfections inside quantum devices without taking them apart. The unexpected discovery could lead to better computer memory and more powerful sensors at a…",
       "published": "2026-12-29T07:06:19+00:00",
-      "image": null
-    },
-    {
-      "title": "How Leonard Lauder Coined the Term ‘Lipstick Effect’",
-      "link": "https://news.artnet.com/art-world/art-bites-lauder-lipstick-effect-2802859",
-      "source": "Artnet News",
-      "category": "art",
-      "summary": "When the economy shrinks and times get tough, people seek out small, affordable luxury items like lipstick, the collector found. The post How Leonard Lauder Coined the Term ‘Lipstick Effect’ appeared first on Artnet News .",
-      "published": "2026-12-29T07:00:57+00:00",
       "image": null
     },
     {
@@ -3927,15 +4025,6 @@
       "category": "music",
       "summary": "Francis Gri’s music seems to emanate from a room where someone has just stopped speaking. What remains are certain frequencies, an almost imperceptible change in the air, the weight of things left untouched. On Soffuso, Gri explores this…",
       "published": "2026-12-28T17:39:32+00:00",
-      "image": null
-    },
-    {
-      "title": "2026’s biggest power play",
-      "link": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
-      "source": "The Verge AI",
-      "category": "ai",
-      "summary": "At the start of the year, Meta's new AI data center in rural Louisiana was expected to consume triple the amount of electricity annually that the City of New Orleans uses. Local utility Entergy intended to build three new gas plants to…",
-      "published": "2026-12-28T15:41:27+00:00",
       "image": null
     },
     {
@@ -4074,24 +4163,6 @@
       "image": "https://i2-prod.glasgowlive.co.uk/incoming/article35109473.ece/ALTERNATES/s615/0_gettyimages-1366697837-594x594.jpg"
     },
     {
-      "title": "Publishing Git repos with a static site generator",
-      "link": "https://simonwillison.net/2026/Dec/27/git-repos-static/",
-      "source": "Simon Willison",
-      "category": "ai",
-      "summary": "Publishing Git repos with a static site generator Lovely piece of work by Alex Chan, who migrated their public projects from GitHub to their own static hosting by taking advantage of Git's \" dumb protocol \", which supports serving a…",
-      "published": "2026-12-27T12:25:25+00:00",
-      "image": null
-    },
-    {
-      "title": "Endings and Beginnings",
-      "link": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/",
-      "source": "Simon Willison",
-      "category": "ai",
-      "summary": "Endings and Beginnings Armin Ronacher's end-of-year review of the current state of agentic engineering and what needs to come next. There's a lot to think about in this one. I share Armin's concern that the people who have opted out of…",
-      "published": "2026-12-27T11:54:04+00:00",
-      "image": null
-    },
-    {
       "title": "Hawksmoor’s much-loved £19 steak & side deal returns this January",
       "link": "https://manchesterwire.co.uk/hawksmoors-much-loved-19-steak-side-deal-returns-this-january/",
       "source": "Manchester Wire",
@@ -4134,15 +4205,6 @@
       "category": "anthropology",
       "summary": "A tiny flower that bloomed during the age of the dinosaurs has been discovered hiding inside a museum rock specimen collected more than 130 years ago. Using advanced X-ray scanning technology, scientists accidentally uncovered the…",
       "published": "2026-12-26T04:28:36+00:00",
-      "image": null
-    },
-    {
-      "title": "Crashes on a Louisiana road have grown by 3,000% since Meta data center construction",
-      "link": "https://www.npr.org/2026/12/25/nx-s1-6080333/crashes-on-a-louisiana-road-have-grown-by-3-000-since-meta-data-center-construction",
-      "source": "NPR Business",
-      "category": "finance",
-      "summary": "Since tech company Meta started building its $50 billion dollar data center in north Louisiana two years ago, the area has seen a surge in crashes on the surrounding roads.",
-      "published": "2026-12-26T00:01:13+00:00",
       "image": null
     },
     {
@@ -4587,6 +4649,15 @@
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2292059313-1152x648-1797888418.jpg"
     },
     {
+      "title": "25 Indie Rock Tours We’re Excited For in 2027",
+      "link": "https://brooklynvegan.com/blogs/magazine/25-indie-rock-tours-were-excited-for-in-2027",
+      "source": "BrooklynVegan",
+      "category": "music",
+      "summary": "2027 is already shaping up to be a pretty great year for shows. Early day BrooklynVegan favorites like Beirut, Land of Talk, and Clap Your Hands Say Yeah are active. English shoegaze vets Chapterhouse will celebrate the 35th anniversary of…",
+      "published": "2026-12-21T20:51:16+00:00",
+      "image": null
+    },
+    {
       "title": "La Clique Noël, Palais du Variété Edinburgh, Review",
       "link": "https://edinburghguide.com/reviews/circus/la-clique-noel-palais-du-variete-edinburgh-review-22199",
       "source": "Edinburgh Guide",
@@ -4965,12 +5036,12 @@
       "image": "https://edinburghguide.com/sites/default/files/styles/max_870/public/2026/20231231_EdHogmanay_02-Fireworks-10pm11pm_HR003-ed.jpg?itok=KWTzwpWy"
     },
     {
-      "title": "From the city’s first-ever NBA regular-season game to a candlelit Peaky Blinders concert and up to 50% off meals, 14 of the best things to do this January in Manchester",
-      "link": "https://secretmanchester.com/best-things-to-do-january-manchester/",
-      "source": "Secret Manchester",
-      "category": "events-manchester",
-      "summary": "The post From the city’s first-ever NBA regular-season game to a candlelit Peaky Blinders concert and up to 50% off meals, 14 of the best things to do this January in Manchester appeared first on Secret Manchester .",
-      "published": "2026-12-15T18:55:00+00:00",
+      "title": "Yo La Tengo announce 2027 North American tour",
+      "link": "https://brooklynvegan.com/blogs/magazine/yo-la-tengo-announce-2027-north-american-tour",
+      "source": "BrooklynVegan",
+      "category": "music",
+      "summary": "Yo La Tengo have announced a massive North American tour for spring 2027. The 31-date run, titled ‘An Evening With Yo La Tengo,’ will bring the New Jersey trio across the country, kicking off May 7 in Philadelphia and wrapping up June 26…",
+      "published": "2026-12-15T16:54:00+00:00",
       "image": null
     },
     {
@@ -4990,6 +5061,15 @@
       "summary": "The NemesIIS fallout is still very much in play.",
       "published": "2026-12-14T21:38:06+00:00",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2023/09/code-vulnerability-security-1000x648.jpg"
+    },
+    {
+      "title": "Tour news: Swervedriver, A Perfect Circle, Foo Fighters, Piss, Snail Mail, Movements, and more",
+      "link": "https://brooklynvegan.com/blogs/magazine/tour-news-swervedriver-a-perfect-circle-foo-fighters-piss-snail-mail-movements-and-more",
+      "source": "BrooklynVegan",
+      "category": "music",
+      "summary": "Here’s a roundup of recent tour news — which we’re finally getting going again. Check the Tour Dates category for more. SWERVEDRIVER, RIDE, AND HUM Swervedriver just announced more headline U.S. dates for 2027, including a stop at Saint…",
+      "published": "2026-12-14T18:57:25+00:00",
+      "image": null
     },
     {
       "title": "Aaron M. Logan – Placid Drive",
@@ -5136,6 +5216,24 @@
       "image": null
     },
     {
+      "title": "BV 2026 Holiday Gift Guide for Music Lovers",
+      "link": "https://brooklynvegan.com/blogs/magazine/2026-gift-guide-music-lovers",
+      "source": "BrooklynVegan",
+      "category": "music",
+      "summary": "It’s that time again: the holidays are back, and so are the long gift lists. Whether you’re searching for the perfect music-inspired gifts for friends and family or treating yourself to something special, BV has you covered. With a curated…",
+      "published": "2026-12-08T18:28:50+00:00",
+      "image": null
+    },
+    {
+      "title": "Shudder To Think announce ‘Yes Machine,’ first album in 30 years",
+      "link": "https://brooklynvegan.com/blogs/magazine/shudder-to-think-the-whole-listen",
+      "source": "BrooklynVegan",
+      "category": "music",
+      "summary": "Shudder To Think have announced Yes Machine, their first album in 30 years, out Feb. 26 via Dischord. It follows this year’s great Who Sent You? EP which followed a 7″ on Dischord in 2025 which was their first new music since the ’90s…",
+      "published": "2026-12-08T15:26:04+00:00",
+      "image": null
+    },
+    {
       "title": "DreamScenes – December 2026",
       "link": "https://www.ambientblog.net/dreamscenes-december-2026/",
       "source": "Ambientblog",
@@ -5217,13 +5315,13 @@
       "image": "https://www.ambientblog.net/blog/wp-content/uploads/2026/10/Andrew-Heath-CLP-350x350.jpg"
     },
     {
-      "title": "Matteo Sedda – Rooms",
-      "link": "https://www.ambientblog.net/sedda-rooms/",
-      "source": "Ambientblog",
+      "title": "Santacon Documentary Takes You Back To ’90s NYC",
+      "link": "https://brooklynvegan.com/blogs/magazine/santacon-documentary-takes-you-back-to-90s-nyc",
+      "source": "BrooklynVegan",
       "category": "music",
-      "summary": "Ambient Jazz for trumpet and live electronics, by Italian artist Matteo Sedda . --- published on Ambientblog ---",
-      "published": "2026-11-24T18:02:25+00:00",
-      "image": "https://www.ambientblog.net/blog/wp-content/uploads/2026/11/MatteoSedda-Rooms-350x350.jpg"
+      "summary": "‘Santacon’ doc director Seth Porges stopped by to tell us about his new documentary. In his own words… “Santacon.” Just the word is enough to make most New Yorkers gag. You know the deal: Fistfights. Projectile vomiting.Thousands of drunk…",
+      "published": "2026-11-27T16:32:14+00:00",
+      "image": null
     },
     {
       "title": "Network Researchers Nail Down Theory of ‘Perfect Resilience’",
