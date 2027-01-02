@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2027-01-01T23:03:07.554766+00:00",
-  "totalItems": 568,
+  "updatedAt": "2027-01-02T04:11:55.690868+00:00",
+  "totalItems": 561,
   "sources": [
     {
       "source": "BBC Business",
@@ -224,9 +224,8 @@
       "source": "Hacker News",
       "category": "cs",
       "url": "https://hnrss.org/frontpage?points=100",
-      "ok": false,
-      "error": "<urlopen error timed out>",
-      "count": 0
+      "ok": true,
+      "count": 6
     },
     {
       "source": "IEEE Spectrum",
@@ -514,7 +513,7 @@
       "category": "east-asia",
       "url": "https://feeds.bbci.co.uk/news/world/asia/rss.xml",
       "ok": true,
-      "count": 5
+      "count": 6
     },
     {
       "source": "The Guardian Asia",
@@ -661,7 +660,7 @@
       "category": "on-this-day",
       "url": "https://en.wikipedia.org/api/rest_v1/feed/onthisday/selected/",
       "ok": true,
-      "count": 30
+      "count": 16
     },
     {
       "source": "Wikipedia Featured & Trivia",
@@ -673,13 +672,580 @@
   ],
   "items": [
     {
-      "title": "A sea of opportunity: How MEXT scholarships connect global talent with Japan",
-      "link": "https://www.japantimes.co.jp/environment/2027/01/02/wildlife/british-researcher-mie-dolphins/",
+      "title": "As India’s military modernisation quickens in 2027, is self-reliance in sight?",
+      "link": "https://www.scmp.com/week-asia/politics/article/3380094/indias-military-modernisation-quickens-2027-self-reliance-sight",
+      "source": "SCMP Asia",
+      "category": "east-asia",
+      "summary": "India is entering 2027 with plans to accelerate military modernisation, but observers warn that advances in domestic defence production may not be enough to overcome its dependence on foreign technology and narrow the capability gap with…",
+      "published": "2027-01-02T04:00:27+00:00",
+      "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2027/01/01/2e8ea83c-2467-4313-aac8-8bf668edf3e9_3eec6ff0.jpg?itok=OUvNAWj3&v=1798815832"
+    },
+    {
+      "title": "China’s Teachers Law overhaul vows to cut workloads, but will schools see real change?",
+      "link": "https://www.scmp.com/news/china/politics/article/3380033/chinas-teachers-law-overhaul-vows-cut-workloads-will-schools-see-real-change",
+      "source": "SCMP China",
+      "category": "east-asia",
+      "summary": "Weighed down by non-teaching duties and the demands of parents, China’s overstretched teachers have been promised relief under a proposed overhaul of the country’s Teachers Law, but scepticism runs deep over whether much will change in…",
+      "published": "2027-01-02T04:00:19+00:00",
+      "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2027/01/01/6e642c86-31a5-48ce-8f58-732bfa1beab7_f3a3a66b.jpg?itok=_k1KhS0N&v=1798784102"
+    },
+    {
+      "title": "Cuba shows strike damage as U.S. intelligence offers cautious assessment",
+      "link": "https://www.npr.org/sections/the-picture-show/2027/01/01/nx-s1-6098709/cuba-drones-strikes-havana",
+      "source": "NPR News",
+      "category": "us",
+      "summary": "As Havana shows journalists damage from U.S. strikes, U.S. intelligence says Cuba could rapidly expand its drone capabilities if threatened, while acknowledging limited insight into the program.",
+      "published": "2027-01-02T03:38:24+00:00",
+      "image": null
+    },
+    {
+      "title": "Storm Eric brings snow and ice for parts of the UK",
+      "link": "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC England",
+      "category": "england",
+      "summary": "New ice warnings are issued and the Cheltenham New Year's Day meet was cancelled as snow, wind and rain cause disruption.",
+      "published": "2027-01-02T03:28:08+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/160e/live/2adea0d0-0645-11f2-ab40-6b219c82c6e6.jpg"
+    },
+    {
+      "title": "U.S. and Israel launch new strikes against Iran after monthslong lull",
+      "link": "https://www.japantimes.co.jp/news/2027/01/02/world/iran-us-israel-attacks/",
       "source": "Japan Times",
       "category": "east-asia",
-      "summary": "A British dolphin researcher shows how a Japanese education ministry program can connect Japanese universities with foreign talent.",
-      "published": "2027-01-01T23:00:00+00:00",
-      "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2027/01/01/thumbs/400x400/581525.jpg"
+      "summary": "U.S. President Donald Trump ​warned that if Iran attacks regional energy, their infrastructure ‌and economy \"will ‌be simultaneously obliterated.\"",
+      "published": "2027-01-02T02:45:00+00:00",
+      "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2027/01/02/thumbs/400x400/582039.jpg"
+    },
+    {
+      "title": "Myanmar rings in new year with Rain, the biggest K-pop act to perform since the coup",
+      "link": "https://www.bbc.co.uk/news/articles/ck9ddqyqg8gwo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Asia",
+      "category": "east-asia",
+      "summary": "The performance has stirred controversy because Myanmar's government has been largely shunned for years.",
+      "published": "2027-01-02T02:33:52+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0362/live/e5cdcf30-05d5-11f2-8284-810c579fb08b.jpg"
+    },
+    {
+      "title": "Taiwan vice president made rare visit to Austria",
+      "link": "https://www.japantimes.co.jp/news/2027/01/02/asia-pacific/taiwan-vice-president-austria-visit/",
+      "source": "Japan Times",
+      "category": "east-asia",
+      "summary": "Vice President Hsiao Bi-khim was accompanied by Foreign Minister Lin Chia-lung, a rare trip to Europe by such senior Taiwan officials.",
+      "published": "2027-01-02T02:33:00+00:00",
+      "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2027/01/02/thumbs/400x400/582045.jpg"
+    },
+    {
+      "title": "Trump lashes out with madness and fire in Iran as his power grows weaker at home",
+      "link": "https://www.theguardian.com/us-news/2027/jan/01/trump-israel-iran-strikes-analysis",
+      "source": "The Guardian US",
+      "category": "us",
+      "summary": "Days after the missile strike on Cuba – and days before the Democratic-controlled Congress starts – the president renewed his war on Iran with an incoherent rant Middle East crisis – latest updates They used to call it the madman theory of…",
+      "published": "2027-01-02T02:24:40+00:00",
+      "image": "https://i.guim.co.uk/img/media/44c5414c59f6461d93b7f62747ff8a2580811ce9/633_0_6325_5060/master/6325.jpg?width=700&quality=85&auto=format&fit=max&s=9a1ba12a6908ef026011957981c3edb8"
+    },
+    {
+      "title": "South Korea’s annual exports rise fastest in 53 years on AI boom amid uneven growth fears",
+      "link": "https://www.scmp.com/week-asia/economics/article/3380095/south-koreas-annual-exports-rise-fastest-53-years-ai-boom-amid-uneven-growth-fears",
+      "source": "SCMP Asia",
+      "category": "east-asia",
+      "summary": "South Korea’s shipments continued to expand at a record level in December as global demand for AI-related semiconductors surged, more than a month after it became the fourth country to join the US$1 trillion export club, even as analysts…",
+      "published": "2027-01-02T02:00:19+00:00",
+      "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2027/01/01/b223d811-4417-4713-83c8-9f178d69f5ff_3ec28b7c.jpg?itok=lN4kLZnh&v=1798816546"
+    },
+    {
+      "title": "Beijing’s South China Sea outpost reports rising number of pupils in only school",
+      "link": "https://www.scmp.com/news/china/diplomacy/article/3380073/beijings-south-china-sea-outpost-reports-rising-number-pupils-only-school",
+      "source": "SCMP China",
+      "category": "east-asia",
+      "summary": "A Chinese outpost in the disputed South China Sea has shown signs of a growing population, with the number of pupils in its only school rising as the local authorities highlight their efforts to improve the supply of fresh water and 5G…",
+      "published": "2027-01-02T02:00:11+00:00",
+      "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2027/01/01/85b21fa6-d3ac-4531-9d3b-f251a32dd692_2db5cb29.jpg?itok=gEGoLB6B&v=1798798573"
+    },
+    {
+      "title": "174 new Polymarket accounts bet 18.6x normal before the Iran strike",
+      "link": "https://www.petervijeh.com/projects/iran-strike",
+      "source": "Hacker News",
+      "category": "cs",
+      "summary": "Article URL: https://www.petervijeh.com/projects/iran-strike Comments URL: https://news.ycombinator.com/item?id=51155182 Points: 150 # Comments: 65",
+      "published": "2027-01-02T01:59:26+00:00",
+      "image": null
+    },
+    {
+      "title": "New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction",
+      "link": "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html",
+      "source": "The Hacker News",
+      "category": "cybersecurity",
+      "summary": "The first known exploit chain targeting iOS 27 has emerged and threat actors are actively using it to infect targets via Apple's Safari web browser, according to new findings from iVerify and Report URI. The exploit code has been codenamed…",
+      "published": "2027-01-02T01:52:58+00:00",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEienoTZqoDvHNMTJBl2YUTBByM-WUgs8Bz8XG4m_kJRg1_u2TWpQeOj3HNiwV9WBiV9cgBBoOYnfbUdTE7vHE2usj31TlLhnphMYfNO1zgPmtsdzVCnOJ4poXbPYiJLV-n09hy1IelhtgEnKe9dYc7i67gkYApIyWauriqGKRrkFaY6FOaox62X2UFMFpgm/s1600/1000136613.jpg"
+    },
+    {
+      "title": "Trump says the U.S. has launched airstrikes against Iran",
+      "link": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html",
+      "source": "CNBC",
+      "category": "finance",
+      "summary": "President Donald Trump warned Tehran the U.S. would obliterate its infrastructure if the regime retaliates by targeting regional energy assets.",
+      "published": "2027-01-02T01:47:44+00:00",
+      "image": null
+    },
+    {
+      "title": "Avalanches kill 72 in Indian-administered Kashmir as troops battle storm",
+      "link": "https://www.scmp.com/news/asia/south-asia/article/3380100/avalanches-kill-72-indian-administered-kashmir-troops-battle-storm",
+      "source": "SCMP Asia",
+      "category": "east-asia",
+      "summary": "Indian police said on Friday that the death toll from avalanches that have buried Kashmiri mountain villages has risen to 72, with at least 10 people missing, as rescuers battle extreme weather to reach survivors. The Himalayan region has…",
+      "published": "2027-01-02T01:41:38+00:00",
+      "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2027/01/02/568ff295-5cef-4288-8d8b-50b17168bf8b_4d8d0560.jpg?itok=m5j8lTJX&v=1798854088"
+    },
+    {
+      "title": "U.S.-Israel attacks raise question over fate of Iran’s new supreme leader",
+      "link": "https://www.japantimes.co.jp/news/2027/01/02/world/us-israel-attacks-iran-supreme-leader/",
+      "source": "Japan Times",
+      "category": "east-asia",
+      "summary": "Mojtaba Khamenei has not appeared in public since he was injured in a strike that killed his father on the first day of the war.",
+      "published": "2027-01-02T01:40:00+00:00",
+      "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2027/01/02/thumbs/400x400/582044.jpg"
+    },
+    {
+      "title": "Paul West :: Nebulae EP (Eudemonia)",
+      "link": "https://igloomag.com/reviews/paul-west-nebulae-eudemonia",
+      "source": "Igloo Magazine",
+      "category": "music",
+      "summary": "Eudemonia has a tradition of searching high and wide to find talent. Their latest excursion to unearth the unheard comes from Phoenix, USA. Nestled away in the heat of Arizona lives Paul West, a stargazing practitioner who debuts on the…",
+      "published": "2027-01-02T01:18:05+00:00",
+      "image": null
+    },
+    {
+      "title": "Van Gogh’s ‘Starry Night’ Vandalized at MoMA",
+      "link": "https://news.artnet.com/art-world/van-goghs-vandalized-moma-2852841",
+      "source": "Artnet News",
+      "category": "art",
+      "summary": "A man was taken into custody. There is ‘no change’ to the painting’s condition, the museum said. The post Van Gogh’s ‘Starry Night’ Vandalized at MoMA appeared first on Artnet News .",
+      "published": "2027-01-02T01:17:47+00:00",
+      "image": null
+    },
+    {
+      "title": "Rose Bowl Game postponed as severe weather pummels Southern California",
+      "link": "https://www.npr.org/2027/01/01/nx-s1-6099053/rose-bowl-postponed-storm-california",
+      "source": "NPR News",
+      "category": "us",
+      "summary": "With more storms headed to the area, organizers decided to push the game to Saturday just hours before it was scheduled to kick off.",
+      "published": "2027-01-02T01:13:46+00:00",
+      "image": null
+    },
+    {
+      "title": "JetBlue plane slides partially off Florida runway after nose gear failure",
+      "link": "https://www.theguardian.com/us-news/2027/jan/01/jetblue-plane-florida-nose-gear-failure",
+      "source": "The Guardian US",
+      "category": "us",
+      "summary": "Passengers used slides to get off plane at Fort Lauderdale-Hollywood international airport A JetBlue plane slid partially off a Florida airport runway on Friday after landing with a nose gear failure, authorities said. Passengers aboard…",
+      "published": "2027-01-02T00:17:54+00:00",
+      "image": "https://i.guim.co.uk/img/media/2c1e85aca16b00672f0a4b9766e7defe6d7c8a7d/500_0_5000_4000/master/5000.jpg?width=700&quality=85&auto=format&fit=max&s=5659d4cbc2908b0474c8eaf30dd504b2"
+    },
+    {
+      "title": "NISA program for children to promote early asset building",
+      "link": "https://www.japantimes.co.jp/business/2027/01/02/markets/nisa-children-early-asset-building/",
+      "source": "Japan Times",
+      "category": "east-asia",
+      "summary": "The tax-exemption system for small-lot investments is expected to help prepare funds for children's education and future planning.",
+      "published": "2027-01-02T00:14:00+00:00",
+      "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2027/01/02/thumbs/400x400/582041.jpg"
+    },
+    {
+      "title": "New year, old problems: debt-laden Thais fear collectors knocking on doors",
+      "link": "https://www.scmp.com/week-asia/economics/article/3380087/new-year-old-problems-debt-laden-thais-fear-collectors-knocking-doors",
+      "source": "SCMP Asia",
+      "category": "east-asia",
+      "summary": "With a flick of his wrist, a pillion rider on the motorcycle flings business cards across the pavement into small shops along a road in Bangkok. “Get cash loans now!” – the card screams in Thai, promising anything from 10,000 baht (US$294)…",
+      "published": "2027-01-02T00:00:23+00:00",
+      "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2027/01/01/68a44e94-150b-43f0-8df8-db720a28ca90_66fbea48.jpg?itok=yPWg-tWk&v=1798806147"
+    },
+    {
+      "title": "2022 — 2022 Kazakh unrest",
+      "link": "https://en.wikipedia.org/wiki/2022_Kazakh_unrest",
+      "source": "Wikipedia",
+      "category": "on-this-day",
+      "summary": "Protests and civil unrest broke out in Kazakhstan over the surging price of liquefied petroleum gas, leading to 238 deaths and thousands of injuries across the country in the ensuing days.",
+      "published": "2027-01-02T00:00:00+00:00",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/%D0%97%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5_%D0%B0%D0%BA%D0%B8%D0%BC%D0%B0%D1%82%D0%B0_%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B.jpg/330px-%D0%97%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5_%D0%B0%D0%BA%D0%B8%D0%BC%D0%B0%D1%82%D0%B0_%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "title": "2016 — Nimr al-Nimr",
+      "link": "https://en.wikipedia.org/wiki/Nimr_al-Nimr",
+      "source": "Wikipedia",
+      "category": "on-this-day",
+      "summary": "Nimr al-Nimr, a prominent Shia cleric in Saudi Arabia, was executed by the Saudi government along with 46 other people.",
+      "published": "2027-01-02T00:00:00+00:00",
+      "image": null
+    },
+    {
+      "title": "2009 — Sri Lankan civil war",
+      "link": "https://en.wikipedia.org/wiki/Sri_Lankan_civil_war",
+      "source": "Wikipedia",
+      "category": "on-this-day",
+      "summary": "Sri Lankan civil war: The Sri Lankan army captured the town of Kilinochchi from the Liberation Tigers of Tamil Eelam, concluding the Battle of Kilinochchi.",
+      "published": "2027-01-02T00:00:00+00:00",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Sri_Lanka_North_Eastern_Province_locator_map.svg/330px-Sri_Lanka_North_Eastern_Province_locator_map.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "title": "2004 — Stardust (spacecraft)",
+      "link": "https://en.wikipedia.org/wiki/Stardust_(spacecraft)",
+      "source": "Wikipedia",
+      "category": "on-this-day",
+      "summary": "The Stardust space probe flew by the comet Wild 2 and collected particle samples from its coma, which were later returned to Earth.",
+      "published": "2027-01-02T00:00:00+00:00",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Stardust_-_Concepcao_artistica.jpg/330px-Stardust_-_Concepcao_artistica.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "title": "1991 — Sharon Pratt",
+      "link": "https://en.wikipedia.org/wiki/Sharon_Pratt",
+      "source": "Wikipedia",
+      "category": "on-this-day",
+      "summary": "Sharon Pratt Dixon was sworn in as the mayor of Washington, D.C., becoming the first African-American woman to hold the position.",
+      "published": "2027-01-02T00:00:00+00:00",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Mayor_Sharon_Pratt.jpg/330px-Mayor_Sharon_Pratt.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "title": "1976 — Gale of January 1976",
+      "link": "https://en.wikipedia.org/wiki/Gale_of_January_1976",
+      "source": "Wikipedia",
+      "category": "on-this-day",
+      "summary": "An extratropical cyclone began affecting parts of western Europe, resulting in coastal flooding around the southern portions of the North Sea and leading to at least 82 deaths.",
+      "published": "2027-01-02T00:00:00+00:00",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Capella1976.jpg/330px-Capella1976.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "title": "1967 — Ronald Reagan",
+      "link": "https://en.wikipedia.org/wiki/Ronald_Reagan",
+      "source": "Wikipedia",
+      "category": "on-this-day",
+      "summary": "Ronald Reagan began his career in government when he was sworn in as the 33rd governor of California.",
+      "published": "2027-01-02T00:00:00+00:00",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Portrait_of_President_Reagan_1981.jpg/330px-Official_Portrait_of_President_Reagan_1981.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "title": "1963 — Vietnam War",
+      "link": "https://en.wikipedia.org/wiki/Vietnam_War",
+      "source": "Wikipedia",
+      "category": "on-this-day",
+      "summary": "Vietnam War: The Viet Cong won its first major victory at the Battle of Ấp Bắc.",
+      "published": "2027-01-02T00:00:00+00:00",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/U.S._Army_UH-1H_Hueys_insert_ARVN_troops_at_Kh%C3%A2m_%C4%90%E1%BB%A9c%2C_Vietnam%2C_12_July_1970_%2879431435%29.jpg/330px-U.S._Army_UH-1H_Hueys_insert_ARVN_troops_at_Kh%C3%A2m_%C4%90%E1%BB%A9c%2C_Vietnam%2C_12_July_1970_%2879431435%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "title": "1959 — Luna 1",
+      "link": "https://en.wikipedia.org/wiki/Luna_1",
+      "source": "Wikipedia",
+      "category": "on-this-day",
+      "summary": "Luna 1 (replica pictured), the first spacecraft to reach the vicinity of the Moon, was launched by a Vostok rocket from the Baikonur Cosmodrome in the Soviet Union.",
+      "published": "2027-01-02T00:00:00+00:00",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/RIAN_archive_510848_Interplanetary_station_Luna_1_-_blacked.jpg/330px-RIAN_archive_510848_Interplanetary_station_Luna_1_-_blacked.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "title": "1944 — World War II",
+      "link": "https://en.wikipedia.org/wiki/World_War_II",
+      "source": "Wikipedia",
+      "category": "on-this-day",
+      "summary": "World War II: American and Australian forces successfully landed at Saidor in the Territory of New Guinea in an attempt to cut off a Japanese retreat.",
+      "published": "2027-01-02T00:00:00+00:00",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Bundesarchiv_Bild_101I-646-5188-17%2C_Flugzeuge_Junkers_Ju_87.jpg/330px-Bundesarchiv_Bild_101I-646-5188-17%2C_Flugzeuge_Junkers_Ju_87.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "title": "1920 — A. Mitchell Palmer",
+      "link": "https://en.wikipedia.org/wiki/A._Mitchell_Palmer",
+      "source": "Wikipedia",
+      "category": "on-this-day",
+      "summary": "Under the leadership of Attorney General A. Mitchell Palmer (pictured), U.S. Department of Justice agents launched a series of raids against radical leftists and anarchists in more than 30 cities and towns across 23 states.",
+      "published": "2027-01-02T00:00:00+00:00",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/PALMER%2C_A._MITCHELL._HONORABLE_LCCN2016857358_%28cropped%29.jpg/330px-PALMER%2C_A._MITCHELL._HONORABLE_LCCN2016857358_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "title": "1865 — Uruguayan War",
+      "link": "https://en.wikipedia.org/wiki/Uruguayan_War",
+      "source": "Wikipedia",
+      "category": "on-this-day",
+      "summary": "Uruguayan War: Brazilian and Colorado Party forces captured the city of Paysandú from its Uruguayan defenders.",
+      "published": "2027-01-02T00:00:00+00:00",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Campagne_de_l%27Uruguay%2C_prise_de_Paysandu._%E2%80%94_D%27apr%C3%A8s_un_croquis_de_notre_correspondant_sp%C3%A9cial.jpg/330px-Campagne_de_l%27Uruguay%2C_prise_de_Paysandu._%E2%80%94_D%27apr%C3%A8s_un_croquis_de_notre_correspondant_sp%C3%A9cial.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "title": "1860 — Vulcan (hypothetical planet)",
+      "link": "https://en.wikipedia.org/wiki/Vulcan_(hypothetical_planet)",
+      "source": "Wikipedia",
+      "category": "on-this-day",
+      "summary": "The putative discovery of the planet Vulcan was announced at a meeting at the French Academy of Sciences in Paris.",
+      "published": "2027-01-02T00:00:00+00:00",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Planet-Vulcan_1846_003790.jpg/330px-Planet-Vulcan_1846_003790.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "title": "1777 — American Revolutionary War",
+      "link": "https://en.wikipedia.org/wiki/American_Revolutionary_War",
+      "source": "Wikipedia",
+      "category": "on-this-day",
+      "summary": "American Revolutionary War: American forces under the command of George Washington repulsed a British attack at the Battle of the Assunpink Creek near Trenton, New Jersey.",
+      "published": "2027-01-02T00:00:00+00:00",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Surrender_of_Lord_Cornwallis.jpg/330px-Surrender_of_Lord_Cornwallis.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "title": "1680 — Trunajaya rebellion",
+      "link": "https://en.wikipedia.org/wiki/Trunajaya_rebellion",
+      "source": "Wikipedia",
+      "category": "on-this-day",
+      "summary": "Trunajaya rebellion: Amangkurat II of Mataram of Java and his courtiers stabbed Trunajaya to death a week after the rebel leader surrendered to VOC forces.",
+      "published": "2027-01-02T00:00:00+00:00",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Combat_In_Trunajaya_Rebellion_-_The_Crown_of_Mataram_%281890%29.png/330px-Combat_In_Trunajaya_Rebellion_-_The_Crown_of_Mataram_%281890%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "title": "533 — Pope John II",
+      "link": "https://en.wikipedia.org/wiki/Pope_John_II",
+      "source": "Wikipedia",
+      "category": "on-this-day",
+      "summary": "Mercurius, a Roman priest, was elected Pope John II; he was likely the first pope to adopt a new name upon elevation to the papacy.",
+      "published": "2027-01-02T00:00:00+00:00",
+      "image": null
+    },
+    {
+      "title": "Did you know? — Haru Kazashiro",
+      "link": "https://en.wikipedia.org/wiki/Haru_Kazashiro",
+      "source": "Wikipedia DYK",
+      "category": "dyk",
+      "summary": "That Haru Kazashiro became one half of the Princess Tag Team Champions at age 18?",
+      "published": "2027-01-02T00:00:00+00:00",
+      "image": null
+    },
+    {
+      "title": "Did you know? — History of Paraguay",
+      "link": "https://en.wikipedia.org/wiki/History_of_Paraguay",
+      "source": "Wikipedia DYK",
+      "category": "dyk",
+      "summary": "That the history of Paraguay has seen the country at war with every one of its neighbors?",
+      "published": "2027-01-02T00:00:00+00:00",
+      "image": null
+    },
+    {
+      "title": "Did you know? — Ligurian Sea Cetacean Sanctuary",
+      "link": "https://en.wikipedia.org/wiki/Ligurian_Sea_Cetacean_Sanctuary",
+      "source": "Wikipedia DYK",
+      "category": "dyk",
+      "summary": "That a sanctuary in the Ligurian Sea has one of the highest densities of whales and dolphins in the Mediterranean?",
+      "published": "2027-01-02T00:00:00+00:00",
+      "image": null
+    },
+    {
+      "title": "Did you know? — Bế Văn Đàn",
+      "link": "https://en.wikipedia.org/wiki/Bế_Văn_Đàn",
+      "source": "Wikipedia DYK",
+      "category": "dyk",
+      "summary": "That Bế Văn Đàn used his body to support a comrade's machine gun and instructed him to \"fire at will\"?",
+      "published": "2027-01-02T00:00:00+00:00",
+      "image": null
+    },
+    {
+      "title": "Did you know? — 1995 Kikwit Ebola outbreak",
+      "link": "https://en.wikipedia.org/wiki/1995_Kikwit_Ebola_outbreak",
+      "source": "Wikipedia DYK",
+      "category": "dyk",
+      "summary": "That 81% of cases in the 1995 Kikwit Ebola outbreak were fatal, according to the Centers for Disease Control and Prevention?",
+      "published": "2027-01-02T00:00:00+00:00",
+      "image": null
+    },
+    {
+      "title": "Did you know? — Aaryavir Sehwag",
+      "link": "https://en.wikipedia.org/wiki/Aaryavir_Sehwag",
+      "source": "Wikipedia DYK",
+      "category": "dyk",
+      "summary": "That Aaryavir Sehwag, despite suffering an elbow injury, scored a half century in the 2026 ACC Under-19 Asia Cup final and was named Player of the Tournament?",
+      "published": "2027-01-02T00:00:00+00:00",
+      "image": null
+    },
+    {
+      "title": "Did you know? — 2006 Michigan Proposal 06-3",
+      "link": "https://en.wikipedia.org/wiki/2006_Michigan_Proposal_06-3",
+      "source": "Wikipedia DYK",
+      "category": "dyk",
+      "summary": "That Michigan voted against legalizing the hunting of mourning doves?",
+      "published": "2027-01-02T00:00:00+00:00",
+      "image": null
+    },
+    {
+      "title": "Did you know? — Say the black, do the red",
+      "link": "https://en.wikipedia.org/wiki/Say_the_black,_do_the_red",
+      "source": "Wikipedia DYK",
+      "category": "dyk",
+      "summary": "That Pope Leo XIV has been described as someone who says the black and does the red?",
+      "published": "2027-01-02T00:00:00+00:00",
+      "image": null
+    },
+    {
+      "title": "Did you know? — Dubidubidu",
+      "link": "https://en.wikipedia.org/wiki/Dubidubidu",
+      "source": "Wikipedia DYK",
+      "category": "dyk",
+      "summary": "That \"Dubidubidu\" was performed on television by the Chilean singer Christell when she was only five years old?",
+      "published": "2027-01-02T00:00:00+00:00",
+      "image": null
+    },
+    {
+      "title": "History of education in Wales (1870–1939)",
+      "link": "https://en.wikipedia.org/wiki/History_of_education_in_Wales_(1870%E2%80%931939)",
+      "source": "Wikipedia Featured",
+      "category": "tfa",
+      "summary": "Education was expanded greatly in Wales, a country in the United Kingdom, between the passage of the Elementary Education Act 1870 and the outbreak of the Second World War. This included the development of compulsory and publicly funded…",
+      "published": "2027-01-02T00:00:00+00:00",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Yr_Ysgol_Gymraeg_%28Hwiangerddi%29.jpg/960px-Yr_Ysgol_Gymraeg_%28Hwiangerddi%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "title": "Cooper's hawk in Prospect Park (22513)",
+      "link": "https://commons.wikimedia.org/wiki/File:Cooper%27s_hawk_in_Prospect_Park_(22513).jpg",
+      "source": "Wikimedia Commons",
+      "category": "potd",
+      "summary": "Juvenile Cooper's hawk in Prospect Park, Brooklyn, New York",
+      "published": "2027-01-02T00:00:00+00:00",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Cooper%27s_hawk_in_Prospect_Park_%2822513%29.jpg/960px-Cooper%27s_hawk_in_Prospect_Park_%2822513%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "title": "Avengers: Doomsday",
+      "link": "https://en.wikipedia.org/wiki/Avengers%3A_Doomsday",
+      "source": "Wikipedia Most Read",
+      "category": "mostread",
+      "summary": "280,088 views today — 2026 Marvel Studios film",
+      "published": "2027-01-02T00:00:00+00:00",
+      "image": "https://upload.wikimedia.org/wikipedia/en/e/ee/Avengers_Doomsday_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+    },
+    {
+      "title": "New Year's Day",
+      "link": "https://en.wikipedia.org/wiki/New_Year's_Day",
+      "source": "Wikipedia Most Read",
+      "category": "mostread",
+      "summary": "248,016 views today — First day of the year in the Gregorian calendar",
+      "published": "2027-01-02T00:00:00+00:00",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Loz_ny_batrch3.jpg/330px-Loz_ny_batrch3.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "title": "Mary Bell",
+      "link": "https://en.wikipedia.org/wiki/Mary_Bell",
+      "source": "Wikipedia Most Read",
+      "category": "mostread",
+      "summary": "239,758 views today — English murderer (1957–2026)",
+      "published": "2027-01-02T00:00:00+00:00",
+      "image": "https://upload.wikimedia.org/wikipedia/en/d/df/Mary_Flora_Bell_ScotswoodA.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+    },
+    {
+      "title": "King (2026 film)",
+      "link": "https://en.wikipedia.org/wiki/King_(2026_film)",
+      "source": "Wikipedia Most Read",
+      "category": "mostread",
+      "summary": "196,178 views today — Indian film by Siddharth Anand",
+      "published": "2027-01-02T00:00:00+00:00",
+      "image": "https://upload.wikimedia.org/wikipedia/en/f/fd/King_%28Hindi_film%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+    },
+    {
+      "title": "Werwulf",
+      "link": "https://en.wikipedia.org/wiki/Werwulf",
+      "source": "Wikipedia Most Read",
+      "category": "mostread",
+      "summary": "183,810 views today — 2026 film by Robert Eggers",
+      "published": "2027-01-02T00:00:00+00:00",
+      "image": "https://upload.wikimedia.org/wikipedia/en/7/73/Werwulf_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+    },
+    {
+      "title": "Journey (band)",
+      "link": "https://en.wikipedia.org/wiki/Journey_(band)",
+      "source": "Wikipedia Most Read",
+      "category": "mostread",
+      "summary": "147,476 views today — American rock band",
+      "published": "2027-01-02T00:00:00+00:00",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Journey_publicity_photo_2013.jpg/330px-Journey_publicity_photo_2013.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "title": "Harry Potter (TV series)",
+      "link": "https://en.wikipedia.org/wiki/Harry_Potter_(TV_series)",
+      "source": "Wikipedia Most Read",
+      "category": "mostread",
+      "summary": "145,876 views today — HBO fantasy television series",
+      "published": "2027-01-02T00:00:00+00:00",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Harry_Potter_TV_series_logo.png/330px-Harry_Potter_TV_series_logo.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    {
+      "title": "Irandu Vaanam",
+      "link": "https://en.wikipedia.org/wiki/Irandu_Vaanam",
+      "source": "Wikipedia Most Read",
+      "category": "mostread",
+      "summary": "141,203 views today — 2026 Indian film",
+      "published": "2027-01-02T00:00:00+00:00",
+      "image": "https://upload.wikimedia.org/wikipedia/en/d/d1/Irandu_Vaanam.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+    },
+    {
+      "title": "2026 in LLMs: The year of tools in a loop",
+      "link": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+      "source": "Simon Willison",
+      "category": "ai",
+      "summary": "2026 was an extraordinary year for LLMs. The AI labs found a business model which scored Anthropic a trillion dollar IPO. Agents are a useful category of software now. The practice of software development has been transformed almost beyond…",
+      "published": "2027-01-01T23:58:18+00:00",
+      "image": "https://static.simonwillison.net/static/2027/imagination-class-models.webp"
+    },
+    {
+      "title": "Storm system brings flooding, tornadoes to Southern California",
+      "link": "https://www.pbs.org/newshour/show/storm-system-brings-flooding-tornadoes-to-southern-california",
+      "source": "PBS NewsHour",
+      "category": "us",
+      "summary": "Californians are starting the New Year with another powerful winter storm, continuing a pattern of weather that's drenched the coast, caused flooding inland and buried its mountains in snow. William Brangham reports.",
+      "published": "2027-01-01T23:55:56+00:00",
+      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2027/01/california-1024x576.jpg"
+    },
+    {
+      "title": "South Korean voting systems exporter probed over election woes",
+      "link": "https://www.japantimes.co.jp/news/2027/01/02/asia-pacific/south-korean-voting-systems-probe/",
+      "source": "Japan Times",
+      "category": "east-asia",
+      "summary": "Special prosecutors are now probing South Korea's National Election Commission after ballot paper shortages marred June's local polls.",
+      "published": "2027-01-01T23:55:00+00:00",
+      "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2027/01/02/thumbs/400x400/582042.jpg"
+    },
+    {
+      "title": "Trump’s Cuba fascination began with golf resort dreams, not politics",
+      "link": "https://www.japantimes.co.jp/news/2027/01/02/world/politics/trump-cuba-fascination-golf-resort/",
+      "source": "Japan Times",
+      "category": "east-asia",
+      "summary": "Decades before U.S. President Donald Trump ordered an attack on Cuba, he dreamed of building there.",
+      "published": "2027-01-01T23:54:00+00:00",
+      "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2027/01/02/thumbs/400x400/582043.jpg"
+    },
+    {
+      "title": "The U.S. and Israel have launched new strikes against Iran",
+      "link": "https://www.npr.org/2027/01/01/nx-s1-6099077/us-israel-strike-iran",
+      "source": "NPR News",
+      "category": "us",
+      "summary": "The United States and Israel launched new military strikes against Iran on Friday, prompting a wave of Iranian attacks in response.",
+      "published": "2027-01-01T23:48:46+00:00",
+      "image": null
+    },
+    {
+      "title": "'It's a bailout,' college basketball player criticizes Protect College Sports Act",
+      "link": "https://www.pbs.org/newshour/show/its-a-bailout-college-basketball-player-criticizes-protect-college-sports-act",
+      "source": "PBS NewsHour",
+      "category": "us",
+      "summary": "President Trump is expected to sign the Protect College Sports Act on Monday. It's a landmark piece of legislation giving the NCAA and schools antitrust protections so they can dictate how much money college players can earn and how often…",
+      "published": "2027-01-01T23:45:05+00:00",
+      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2027/01/sports2-1024x734.jpg"
+    },
+    {
+      "title": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
+      "link": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC UK",
+      "category": "uk",
+      "summary": "BBC News has been told British bases were not used in the US strikes on Friday evening.",
+      "published": "2027-01-01T23:42:46+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e1ce/live/b1c52810-0638-11f2-b462-6bbda1ac84cb.jpg"
+    },
+    {
+      "title": "Balcony solar panels offer a new way to cut utility bills",
+      "link": "https://www.pbs.org/newshour/show/balcony-solar-panels-offer-a-new-way-to-cut-utility-bills",
+      "source": "PBS NewsHour",
+      "category": "us",
+      "summary": "This year, new laws in several states will make it easier for residents to add small solar panels to their homes and potentially lower their energy bills. Since 2020, residential energy prices have surged by 30% in the U.S. As many are…",
+      "published": "2027-01-01T23:25:52+00:00",
+      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2027/01/sun-1024x576.jpg"
     },
     {
       "title": "Baldruin :: Aventüren (Kythibong)",
@@ -691,13 +1257,13 @@
       "image": null
     },
     {
-      "title": "+++ FLASH +++ Axios, Usa e Israele hanno lanciato attacco a Iran +++ FLASH +++",
-      "link": "https://www.ansa.it/sito/notizie/flash/2027/01/01/flash-axios-usa-e-israele-hanno-lanciato-attacco-a-iran-flash_81270405-63b2-45bb-ab96-0646cba54014.html",
-      "source": "ANSA Italy",
-      "category": "italy",
-      "summary": "",
-      "published": "2027-01-01T22:47:41+00:00",
-      "image": null
+      "title": "Kashmir's locals become lifeline for tourists stranded in snowfall",
+      "link": "https://www.bbc.co.uk/news/articles/c5x220xz21k4o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Asia",
+      "category": "east-asia",
+      "summary": "Tourists stranded by heavy snowfall in Indian-administered Kashmir say they found kindness and support from locals.",
+      "published": "2027-01-01T22:23:24+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7867/live/5b3e4890-04ef-11f2-b114-f7f97bf34b2c.jpg"
     },
     {
       "title": "16.6 degrees Celsius on Antarctica: Ben Horton’s alarming return to the coldest continent",
@@ -745,6 +1311,15 @@
       "image": "https://i.guim.co.uk/img/media/a2ef006f60a710a5d6c402b5662c437e29e95dea/226_0_2645_2117/master/2645.jpg?width=700&quality=85&auto=format&fit=max&s=92028fbd41833d14f2c0c887c85553dc"
     },
     {
+      "title": "Five-year-old boy dies in parents' arms after developing sepsis",
+      "link": "https://www.bbc.co.uk/news/articles/cvwy0dr4rrwko?at_medium=RSS&at_campaign=rss",
+      "source": "BBC UK",
+      "category": "uk",
+      "summary": "Archer Silver, from Wrexham, was diagnosed with sepsis and type 1 diabetes after having a mild fever.",
+      "published": "2027-01-01T21:48:58+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3050/live/960754c0-02ac-11f2-842d-97e6dbca8917.jpg"
+    },
+    {
       "title": "Rose Bowl halted for first time ever as tornado and heavy rain slam Los Angeles",
       "link": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
       "source": "BBC US & Canada",
@@ -767,7 +1342,7 @@
       "link": "https://www.theguardian.com/us-news/2027/jan/01/california-supreme-court-gavin-newsom-mass-commutations-death-row",
       "source": "The Guardian US",
       "category": "us",
-      "summary": "Governor responds by resubmitting request to commute death sentences of all 548 people on state’s death row California’s supreme court has blocked the outgoing governor, Gavin Newsom, from carrying out mass commutations for hundreds of…",
+      "summary": "Governor responds by resubmitting request to commute death sentences of all 548 people on state’s death row California ’s supreme court has blocked the outgoing governor, Gavin Newsom , from carrying out mass commutations for hundreds of…",
       "published": "2027-01-01T21:32:45+00:00",
       "image": "https://i.guim.co.uk/img/media/248b745f75ca59277855b92689db47d59cda7bd4/420_994_4351_3481/master/4351.jpg?width=700&quality=85&auto=format&fit=max&s=c939628d24fddef9d40413aca8d17070"
     },
@@ -808,15 +1383,6 @@
       "image": "https://lede-admin.stereogum.com/wp-content/uploads/sites/64/2027/01/a3806671177_10.jpg?w=564"
     },
     {
-      "title": "UK withdraws embassy staff from Iran as Trump weighs major military strikes",
-      "link": "https://www.cnbc.com/2027/01/01/iran-war-uk-embassy-trump-strait-hormuz-oil.html",
-      "source": "CNBC",
-      "category": "finance",
-      "summary": "President Donald Trump is expected to meet with his national security team Friday to discuss Iran, a U.S. official told Axios.",
-      "published": "2027-01-01T21:01:48+00:00",
-      "image": null
-    },
-    {
       "title": "You can now apply to be on the next series of ‘The Traitors’ – do you have what it takes to play the ultimate game of trust and treachery?",
       "link": "https://secretmanchester.com/the-traitors-applications-open-series-6/",
       "source": "Secret Manchester",
@@ -826,13 +1392,13 @@
       "image": null
     },
     {
-      "title": "Staff temporarily pulled out of UK embassy in Iran, says Foreign Office",
-      "link": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC UK",
-      "category": "uk",
-      "summary": "US President Donald Trump has said there was \"nothing imminent\" planned against Iran following reports he was considering renewed strikes against the country.",
-      "published": "2027-01-01T20:52:08+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/07c4/live/37e377f0-0619-11f2-9cac-438565e350c9.jpg"
+      "title": "Detecting speech without AI in just 18 KiB of C",
+      "link": "https://arxiv.org/abs/2612.49265",
+      "source": "Hacker News",
+      "category": "cs",
+      "summary": "Article URL: https://arxiv.org/abs/2612.49265 Comments URL: https://news.ycombinator.com/item?id=51152038 Points: 170 # Comments: 31",
+      "published": "2027-01-01T20:54:03+00:00",
+      "image": null
     },
     {
       "title": "It Looks Like Hanson Quietly Broke Up",
@@ -880,6 +1446,15 @@
       "image": "https://d3i6fh83elv35t.cloudfront.net/static/2027/01/GettyImages-2266649117-1024x683.jpg"
     },
     {
+      "title": "The 1931 Joy of Cooking’s ePub is ready for your phone or e-reader",
+      "link": "https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/",
+      "source": "Hacker News",
+      "category": "cs",
+      "summary": "Article URL: https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/ Comments URL: https://news.ycombinator.com/item?id=51151577 Points: 176 # Comments: 58",
+      "published": "2027-01-01T20:14:16+00:00",
+      "image": null
+    },
+    {
       "title": "Murder of 9-year-old Roma girl shocks Hungary",
       "link": "https://www.dw.com/en/murder-of-9-year-old-roma-girl-shocks-hungary/a-80332706?maca=en-rss-en-eu-2092-rdf",
       "source": "DW Europe",
@@ -907,15 +1482,6 @@
       "image": "https://storage.ghost.io/c/51/f8/51f871d8-b6be-4a73-b958-0ca4fff0110a/content/images/2026/12/1985.327_web.jpg"
     },
     {
-      "title": "Mike Waltz becomes White House press secretary as Trump weighs escalation in Cuba, Iran",
-      "link": "https://www.pbs.org/newshour/politics/mike-waltz-becomes-white-house-press-secretary-as-trump-weighs-escalation-in-cuba-iran",
-      "source": "PBS NewsHour",
-      "category": "us",
-      "summary": "WEST PALM BEACH, Florida (AP) — Mike Waltz wasn't President Donald Trump's official spokesperson yet, but there he was at the microphone, cameras rolling, fiercely defending the administration. Facing global uproar over Trump's military…",
-      "published": "2027-01-01T19:56:35+00:00",
-      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2027/01/2026-12-22T235149Z_922333448_HP1EMCM1UAA17_RTRMADP_3_USA-TRUMP-1-1024x720.jpg"
-    },
-    {
       "title": "Nigel Farage marries long-term partner Laure Ferrari",
       "link": "https://www.bbc.co.uk/news/articles/c6pww7dl7ldgo?at_medium=RSS&at_campaign=rss",
       "source": "BBC UK",
@@ -923,15 +1489,6 @@
       "summary": "The couple have been in a relationship for a number of years but had not previously announced their engagement.",
       "published": "2027-01-01T19:33:30+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/72a4/live/aa5127d0-0612-11f2-9442-7bcd45367936.jpg"
-    },
-    {
-      "title": "Storm Eric brings snow and ice for parts of the UK",
-      "link": "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC England",
-      "category": "england",
-      "summary": "New ice warnings are issued and the Cheltenham New Year's Day meet is cancelled as snow, wind and rain cause disruption.",
-      "published": "2027-01-01T19:31:21+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/eb3b/live/1c4d96f0-061a-11f2-9cac-438565e350c9.jpg"
     },
     {
       "title": "California starts new year drenched by powerful winter storm",
@@ -943,15 +1500,6 @@
       "image": "https://i.guim.co.uk/img/media/055452fc165b650bc72805846467ac69b9fe63d4/794_0_4383_3507/master/4383.jpg?width=700&quality=85&auto=format&fit=max&s=74c14a2fe2444c1d5c5d958d44e107a6"
     },
     {
-      "title": "Rose Bowl postponed until Saturday due to Southern California storms and flooding",
-      "link": "https://www.pbs.org/newshour/nation/rose-bowl-postponed-until-saturday-due-to-southern-california-storms-and-flooding",
-      "source": "PBS NewsHour",
-      "category": "us",
-      "summary": "The Rose Bowl Game has been postponed for the first time, with organizers moving the game from Friday to Saturday due to the powerful rainstorm raging across Southern California.",
-      "published": "2027-01-01T19:20:29+00:00",
-      "image": null
-    },
-    {
       "title": "Meno auto e più mobilità sostenibile: Ascoli si mette alla prova",
       "link": "https://www.cronachepicene.it/2027/01/01/meno-auto-e-piu-mobilita-sostenibile-ascoli-si-mette-alla-prova/637249/",
       "source": "Cronache Picene",
@@ -959,15 +1507,6 @@
       "summary": "ASCOLI - Ridurre del 16% gli spostamenti con mezzi privati e aumentare del 38% quelli sostenibili. Il Comune avvia il monitoraggio del Pums decennale, con il tram-treno individuato come scenario di riferimento",
       "published": "2027-01-01T19:18:35+00:00",
       "image": "https://www.cronachepicene.it/wp-content/uploads/2019/02/traffico-ascoli-porta-romana11.jpg"
-    },
-    {
-      "title": "Wisconsin governor shortens prison sentence of 'Making a Murderer' subject Brendan Dassey",
-      "link": "https://www.pbs.org/newshour/nation/wisconsin-governor-shortens-prison-sentence-of-making-a-murderer-subject-brendan-dassey",
-      "source": "PBS NewsHour",
-      "category": "us",
-      "summary": "Advocates have clamored for years to free Dassey, but he ran out of options in the courts after the U.S. Supreme Court refused to hear his latest appeal.",
-      "published": "2027-01-01T19:05:26+00:00",
-      "image": null
     },
     {
       "title": "The extraordinary bravery of one young girl battling the odds and her incredible parents",
@@ -986,6 +1525,15 @@
       "summary": "The post The Smile Are Working On A New Album appeared first on Stereogum .",
       "published": "2027-01-01T18:52:01+00:00",
       "image": "https://lede-admin.stereogum.com/wp-content/uploads/sites/64/2027/01/FL_The-Smile_10.23_1v_AB_F03_credit-Frank-Lebon.jpg?w=564"
+    },
+    {
+      "title": "Tell HN: Travis CI shutting down by July 2027",
+      "link": "https://news.ycombinator.com/item?id=51150413",
+      "source": "Hacker News",
+      "category": "cs",
+      "summary": "I've been using Travis CI for a while now. Yesterday I got this notification: Dear Customer, First, thank you for your continued support over the years. The Travis CI team has cherished the opportunity to work with our developer community…",
+      "published": "2027-01-01T18:48:35+00:00",
+      "image": null
     },
     {
       "title": "Kashmir avalanches kill at least 72 people",
@@ -1078,15 +1626,6 @@
       "image": null
     },
     {
-      "title": "Virginia governor declares state of emergency to tackle cyber threats",
-      "link": "https://www.theguardian.com/us-news/2027/jan/01/virginia-state-of-emergency-cyber-threats",
-      "source": "The Guardian US",
-      "category": "us",
-      "summary": "Abigail Spanberger makes Virginia fifth state to move to combat AI-powered attacks on agencies in past month Virginia’s governor, Abigail Spanberger, has declared a state of emergency in response to “escalating cyber threats”, making it…",
-      "published": "2027-01-01T17:41:06+00:00",
-      "image": "https://i.guim.co.uk/img/media/48c56a811bf6d62062d36dff2069cf0cbc155856/250_0_2500_2000/master/2500.jpg?width=700&quality=85&auto=format&fit=max&s=290895d8008de44d9d3283959d9c17ef"
-    },
-    {
       "title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
       "link": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
       "source": "BBC Asia",
@@ -1139,6 +1678,15 @@
       "summary": "An eight-month-old girl is among five people taken to hospital with serious injuries after a crash on the main motorway linking Scotland and England.",
       "published": "2027-01-01T17:17:04+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ba36/live/39480ba0-0606-11f2-83aa-1be806eb3ef7.jpg"
+    },
+    {
+      "title": "TRELLIS.3",
+      "link": "https://microsoft.github.io/TRELLIS.3/",
+      "source": "Hacker News",
+      "category": "cs",
+      "summary": "Article URL: https://microsoft.github.io/TRELLIS.3/ Comments URL: https://news.ycombinator.com/item?id=51148915 Points: 725 # Comments: 240",
+      "published": "2027-01-01T17:06:58+00:00",
+      "image": null
     },
     {
       "title": "Reform UK rapidly increases online ads and goes on hiring spree after £72m donation",
@@ -1249,6 +1797,15 @@
       "image": "https://www.jazztimes.com/wp-content/uploads/2026/12/collage-top-of-2027-scaled.webp"
     },
     {
+      "title": "Newer Claude seems more willing to implement user tracking",
+      "link": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
+      "source": "Hacker News",
+      "category": "cs",
+      "summary": "Article URL: https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking Comments URL: https://news.ycombinator.com/item?id=51148557 Points: 277 # Comments: 99",
+      "published": "2027-01-01T16:38:30+00:00",
+      "image": null
+    },
+    {
       "title": "Glasgow mum 'can only afford to heat home for an hour a day' amid high energy prices",
       "link": "https://www.glasgowlive.co.uk/news/glasgow-news/glasgow-mum-can-only-afford-35127035",
       "source": "Glasgow Live",
@@ -1256,15 +1813,6 @@
       "summary": "\"Sometimes I have to make the choice between heating and eating.\"",
       "published": "2027-01-01T16:36:33+00:00",
       "image": "https://i2-prod.glasgowlive.co.uk/incoming/article35127058.ece/ALTERNATES/s615/0_JS427759992.jpg"
-    },
-    {
-      "title": "Outcry after Trump seeks use of cold war-era anti-communist law",
-      "link": "https://www.theguardian.com/us-news/2027/jan/01/trump-anti-communist-law-reaction",
-      "source": "The Guardian US",
-      "category": "us",
-      "summary": "DSA supporters push back after president directs officials to use 1954 Communist Control Act The authorization of a cold war-era anti-communist law that could potentially be used to investigate leftists and members of the Democratic…",
-      "published": "2027-01-01T16:36:22+00:00",
-      "image": "https://i.guim.co.uk/img/media/5ccc0c41554e89fafb7511ffad1a47cc3e8e36ec/408_0_4080_3264/master/4080.jpg?width=700&quality=85&auto=format&fit=max&s=85fe7bf579399aafee261e3ee3310d29"
     },
     {
       "title": "No Machine Could Build St. Peter’s Basilica",
@@ -1618,6 +2166,15 @@
       "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2027/01/01/08efdd50-e72c-4351-baa1-c25f3ab50772_ced77cc8.jpg?itok=C-cV9RNe&v=1798785479"
     },
     {
+      "title": "The Unlikely Friendship Between David Bowie and Damien Hirst",
+      "link": "https://news.artnet.com/art-world/david-bowie-damien-hirst-2804231",
+      "source": "Artnet News",
+      "category": "art",
+      "summary": "The two even collaborated on one of Hirst’s signature spin paintings. The post The Unlikely Friendship Between David Bowie and Damien Hirst appeared first on Artnet News .",
+      "published": "2027-01-01T14:00:17+00:00",
+      "image": null
+    },
+    {
       "title": "ICE detainee speaks, Jacky Liang funeral, Labubu under fire: 7 US-China relations reads",
       "link": "https://www.scmp.com/news/china/diplomacy/article/3379472/ice-detainee-speaks-jacky-liang-funeral-labubu-under-fire-7-us-china-relations-reads",
       "source": "SCMP China",
@@ -1634,6 +2191,15 @@
       "summary": "A chain of wine bars is offering something wine bars rarely offer - free booze. Read more ›",
       "published": "2027-01-01T14:00:10+00:00",
       "image": null
+    },
+    {
+      "title": "The Trillion-Dollar Dead Heat in R&D Spending",
+      "link": "https://spectrum.ieee.org/rd-spending",
+      "source": "IEEE Spectrum",
+      "category": "cs",
+      "summary": "The two largest economies in the world are those of the United States and China, whose economy overtook Japan’s around 2010. Not surprisingly, the U.S. and China are the two largest spenders on research and development. In fact, the two…",
+      "published": "2027-01-01T14:00:02+00:00",
+      "image": "https://spectrum.ieee.org/media-library/colorful-upward-arrows-behind-bold-r-d-letters-on-a-black-chart-background.png?id=68976372&width=980"
     },
     {
       "title": "In 2014, a Brixton steam laundry that cleaned and pressed the linen of some of London’s most luxurious hotels closed after over a century; today, a beautiful bistro offering…",
@@ -1861,15 +2427,6 @@
       "image": "https://i2-prod.glasgowlive.co.uk/news/article35125898.ece/ALTERNATES/s615/0_Screenshot-2027-01-01-091623.jpg"
     },
     {
-      "title": "Pope urges peace and salvation for world dominated by 'worship of power'",
-      "link": "https://www.npr.org/2027/01/01/g-s1-162028/pope-new-year-message",
-      "source": "NPR News",
-      "category": "us",
-      "summary": "Pope Leo XIV opened the new year on Friday by calling for peace and salvation for a world dominated by the \"worship of power\" and thirst for technological progress.",
-      "published": "2027-01-01T11:50:49+00:00",
-      "image": null
-    },
-    {
       "title": "Six civilians killed in Ukraine truce",
       "link": "https://www.france24.com/en/six-civilians-killed-in-ukraine-truce",
       "source": "France 24 Europe",
@@ -1969,15 +2526,6 @@
       "image": "https://cdn.sanity.io/images/cxgd3urn/production/2219b810f69fd68e7a218956099ff5f647726890-1124x842.jpg?w=460"
     },
     {
-      "title": "China to keep up energy aid to Cuba in aftermath of US air strikes",
-      "link": "https://www.scmp.com/news/china/diplomacy/article/3380078/china-keep-energy-aid-cuba-aftermath-us-air-strikes",
-      "source": "SCMP China",
-      "category": "east-asia",
-      "summary": "China will continue to help Cuba tackle power shortages and offer other aid, Beijing’s top man in Havana said, following the surprise US strikes against the Caribbean nation. In an embassy statement on Friday, Hua Xin, China’s ambassador…",
-      "published": "2027-01-01T11:05:47+00:00",
-      "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2027/01/01/730f0863-80d2-41ac-b80b-29c39749aa3b_15c89286.jpg?itok=meHPmRQK&v=1798801544"
-    },
-    {
       "title": "Pimlico Plumbers used workaround to avoid classing engineers as workers, tribunal finds",
       "link": "https://www.theguardian.com/law/2027/jan/01/pimlico-plumbers-mischief-avoid-classing-engineers-as-workers-supreme-court-rules",
       "source": "The Guardian Business",
@@ -1985,15 +2533,6 @@
       "summary": "Judge says in newly emerged ruling that firm sought to avoid liability for rights that would have entitled engineers to sick pay and holiday Hundreds of Pimlico Plumbers engineers may have been deprived of benefits such as holiday and…",
       "published": "2027-01-01T11:00:17+00:00",
       "image": "https://i.guim.co.uk/img/media/bcf148ecfd652da6411370ca4774a5431862079c/0_0_3333_2667/master/3333.jpg?width=700&quality=85&auto=format&fit=max&s=4d8910432bf191746a8e8a7278e7b5a0"
-    },
-    {
-      "title": "How the US Porcupine Act will fast-track Taiwan arms sales and allied transfers",
-      "link": "https://www.scmp.com/news/china/diplomacy/article/3380031/how-us-porcupine-act-will-fast-track-taiwan-arms-sales-and-allied-transfers",
-      "source": "SCMP China",
-      "category": "east-asia",
-      "summary": "Bipartisan legislation signed into law by US President Donald Trump on December 30 is expected to add further tension to the already fragile relationship between Beijing and Washington over the issue of arms sales to Taiwan. The Providing…",
-      "published": "2027-01-01T11:00:10+00:00",
-      "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2027/01/01/3f29d1a2-2942-4a4e-876c-edda0d77cfc0_9c66f673.jpg?itok=UzoJieq3&v=1798782320"
     },
     {
       "title": "Capodanno nel Fermano: due ragazzi feriti con i botti, auto contro un albero. Sos senza sosta",
@@ -2140,24 +2679,6 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7a0c/live/89193430-c301-11f1-9955-5d2e13ff2bea.jpg"
     },
     {
-      "title": "Planning commission advances Trump projects in a marathon New Year's Eve meeting",
-      "link": "https://www.npr.org/2027/01/01/nx-s1-6097410/federal-planning-panel-approves-trumps-d-c-golf-course-plans",
-      "source": "NPR News",
-      "category": "us",
-      "summary": "The National Capital Planning Commission advanced Trump's construction agenda, despite hours of public pushback, just days before Democrats gain seats on the panel and a majority in Congress.",
-      "published": "2027-01-01T09:17:40+00:00",
-      "image": null
-    },
-    {
-      "title": "New year, new chapter",
-      "link": "https://www.npr.org/2027/01/01/nx-s1-6087782/new-year-new-chapter",
-      "source": "NPR News",
-      "category": "us",
-      "summary": "On this New Year's Day, StoryCorps presents two stories about beginnings.",
-      "published": "2027-01-01T09:17:05+00:00",
-      "image": null
-    },
-    {
       "title": "Celtic and Rangers players should join same 'all star' team, minister suggested",
       "link": "https://www.bbc.co.uk/news/articles/crp334z7vk04o?at_medium=RSS&at_campaign=rss",
       "source": "BBC Glasgow",
@@ -2221,24 +2742,6 @@
       "image": null
     },
     {
-      "title": "April local elections to test resilience of Takaichi and ruling bloc",
-      "link": "https://www.japantimes.co.jp/news/2027/01/01/japan/politics/spring-local-elections/",
-      "source": "Japan Times",
-      "category": "east-asia",
-      "summary": "Voters' financial woes are seen as a key issue, but attention may fall on the challenges surrounding more foreign nationals in the country.",
-      "published": "2027-01-01T08:08:00+00:00",
-      "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2027/01/01/thumbs/400x400/580957.jpg"
-    },
-    {
-      "title": "Will the Iran war end in 2027? Why experts see a prolonged standoff",
-      "link": "https://www.cnbc.com/2027/01/01/will-the-iran-war-end-in-2027.html",
-      "source": "CNBC",
-      "category": "finance",
-      "summary": "A June deal unraveled. The U.S. and Iran are at odds over sanctions and a naval blockade, and analysts differ on the prospects for a ceasefire in 2027",
-      "published": "2027-01-01T08:05:30+00:00",
-      "image": null
-    },
-    {
       "title": "‘I’ve completely stopped using the oven’: how British households cope with ever-higher energy bills",
       "link": "https://www.theguardian.com/money/2027/jan/01/how-readers-cope-with-ever-higher-energy-bills",
       "source": "The Guardian Business",
@@ -2275,6 +2778,15 @@
       "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhuabpgWW_P8VyF_uVYeygyI5lNKB6wkjg_yOjtwMrpdc6TZ6ehnpPXfgOPgkR7RwYwOROtN96BbIF-UhxklIsOmjbRr5tBTpoByHb2_d5yvOCF7fyKUSUth9BgaH1Gz0bow2pF2TEQu0cp1mo8fxAT_2AJyLy0QWqmZWSW1_Tp9bHp6OXnU775w00e_xBI/s1600/1000136494.png"
     },
     {
+      "title": "10 New Museums Set to Make a Splash in 2027",
+      "link": "https://news.artnet.com/art-world/new-museums-opening-2027-2845236",
+      "source": "Artnet News",
+      "category": "art",
+      "summary": "The new year is bringing new experiential art palaces, intimate spaces, and at least one venue dedicated to Dalí. The post 10 New Museums Set to Make a Splash in 2027 appeared first on Artnet News .",
+      "published": "2027-01-01T07:00:19+00:00",
+      "image": null
+    },
+    {
       "title": "Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens",
       "link": "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html",
       "source": "The Hacker News",
@@ -2293,24 +2805,6 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/06cd/live/bce4bab0-05db-11f2-8a05-a59d269f810f.jpg"
     },
     {
-      "title": "Hackers race to weaponize recently discovered iOS vulnerabilities, researchers say",
-      "link": "https://www.japantimes.co.jp/business/2027/01/01/tech/hackers-ios-vulnerabilities/",
-      "source": "Japan Times",
-      "category": "east-asia",
-      "summary": "One exploit could steal web traffic data that might allow hackers to log into a target's accounts without a password or additional authentication.",
-      "published": "2027-01-01T06:30:00+00:00",
-      "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2027/01/01/thumbs/400x400/582037.jpg"
-    },
-    {
-      "title": "Rescuers search for avalanche survivors in Kashmir where dozens are feared dead",
-      "link": "https://www.scmp.com/news/asia/south-asia/article/3380034/rescuers-search-avalanche-survivors-kashmir-where-dozens-are-feared-dead",
-      "source": "SCMP Asia",
-      "category": "east-asia",
-      "summary": "Rescuers were searching through thick layers of snow Friday for survivors and bodies, a day after authorities in Indian-controlled Kashmir said at least 65 people were feared dead in an avalanche that buried a remote Himalayan village…",
-      "published": "2027-01-01T06:18:54+00:00",
-      "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2027/01/01/804a7814-800d-4dd6-a071-a9531727a2d5_a901f7f5.jpg?itok=1qvX6_3U&v=1798784333"
-    },
-    {
       "title": "Turkey: LGBTQ+ community under pressure expects worse in 2027",
       "link": "https://www.dw.com/en/turkey-lgbtq-community-under-pressure-expects-worse-in-2027/a-80066324?maca=en-rss-en-eu-2092-rdf",
       "source": "DW Europe",
@@ -2320,15 +2814,6 @@
       "image": null
     },
     {
-      "title": "CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation",
-      "link": "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html",
-      "source": "The Hacker News",
-      "category": "cybersecurity",
-      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that threat actors are actively exploiting a newly patched security flaw in the HaloPSA platform. The agency, on Thursday, added CVE-2026-160777 (CVSS v4 score…",
-      "published": "2027-01-01T05:47:13+00:00",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi7O1aGK3luR-c9ly2jscK75gsqDt-J8Qy82kUw_dK_hIdKvrmHNvqv4rXaE3Fqx7q7hIFStSaXE6dUl-LJNF68dflpclMXD8fxHhxVIF27yULXvrTw0DeFY8ecsy5q8BjDLeHV2UrkT39GZ51-SDfiC0r6xd-bQ321z0ccXVOclXZjx2dJMTcVJLJ9Gwoh/s1600/1000136446.jpg"
-    },
-    {
       "title": "Beijing vows 'countermeasures' after US bans Chinese car sales",
       "link": "https://www.channelnewsasia.com/east-asia/us-chinese-car-sales-ban-beijing-countermeasures-6745651",
       "source": "CNA Asia",
@@ -2336,15 +2821,6 @@
       "summary": "US President Donald Trump signed legislation earlier this week banning the sale of Chinese vehicles in the domestic market until at least 2042.",
       "published": "2027-01-01T05:43:00+00:00",
       "image": "https://dam.mediacorp.sg/image/upload/s--le_jL4fi--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2023-11:afp_watermark_14112023,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/mediacorp/cna/image/2027/01/01/afp-20270101-e3rf763-v1-highres-fileschinauseconomytrade.jpg?itok=t4m1Hwb9"
-    },
-    {
-      "title": "AI and chip demand seen continuing to support Japanese economy in 2027",
-      "link": "https://www.japantimes.co.jp/business/2027/01/01/economy/ai-chips-demand-japanese-economy/",
-      "source": "Japan Times",
-      "category": "east-asia",
-      "summary": "It remains to be seen whether a planned tax cut can boost inflation-hurt private consumption.",
-      "published": "2027-01-01T05:19:00+00:00",
-      "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2027/01/01/thumbs/400x400/582036.jpg"
     },
     {
       "title": "The strongest El Niño in decades is set to push up shipping and food prices in 2027",
@@ -2374,51 +2850,6 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f9a0/live/ce48cbe0-0570-11f2-ae76-e99a99eb498d.jpg"
     },
     {
-      "title": "North Korea’s Kim vows ‘all possible support’ for Putin – at what price?",
-      "link": "https://www.scmp.com/week-asia/politics/article/3380018/north-koreas-kim-vows-all-possible-support-putin-what-price",
-      "source": "SCMP Asia",
-      "category": "east-asia",
-      "summary": "Despite renewed pledges of solidarity, the scale of North Korea’s continued backing for Russia’s war in Ukraine in 2027 will hinge on what Moscow delivers in return, analysts say. In a New Year message to Russian President Vladimir Putin…",
-      "published": "2027-01-01T03:58:20+00:00",
-      "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2027/01/01/86804e12-0080-4a04-99fc-eebaa0244239_b028aef4.jpg?itok=ErBMATGt&v=1798775898"
-    },
-    {
-      "title": "Trump says ‘nothing imminent’ on Iran strikes as Tehran seeks regional talks",
-      "link": "https://www.japantimes.co.jp/news/2027/01/01/world/politics/trump-iran-strikes-talks/",
-      "source": "Japan Times",
-      "category": "east-asia",
-      "summary": "Trump has repeatedly said he could resume strikes on Iran. At his Mar-a-Lago club on Wednesday, national security officials discussed options.",
-      "published": "2027-01-01T03:22:00+00:00",
-      "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2027/01/01/thumbs/400x400/582035.jpg"
-    },
-    {
-      "title": "Taiwan’s leader says relations with U.S. remain ‘strong and robust’",
-      "link": "https://www.japantimes.co.jp/news/2027/01/01/asia-pacific/politics/taiwan-lai-us-trump-china/",
-      "source": "Japan Times",
-      "category": "east-asia",
-      "summary": "Taiwanese President Lai Ching-te's remarks come after U.S. President Donald Trump sparked alarm over Washington's commitment to Taipei.",
-      "published": "2027-01-01T03:22:00+00:00",
-      "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2027/01/01/thumbs/400x400/582034.jpg"
-    },
-    {
-      "title": "Australian ex-minister questions whether plane hit Pentagon on 9/11",
-      "link": "https://www.scmp.com/news/asia/australasia/article/3380013/australian-ex-minister-questions-whether-plane-hit-pentagon-9/11",
-      "source": "SCMP Asia",
-      "category": "east-asia",
-      "summary": "Australia’s former finance minister has questioned whether a plane actually hit the Pentagon during the September 11, 2001 attacks on the United States, in comments released Friday quickly disavowed by the country’s ex-leader. Nick…",
-      "published": "2027-01-01T03:12:06+00:00",
-      "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2027/01/01/5f815191-b1b8-4a38-bd8e-0a1d46d16bf8_bc48cb9a.jpg?itok=HWnkPw_Z&v=1798773122"
-    },
-    {
-      "title": "Pakistan says 18 soldiers killed in clashes with militants in flashpoint province",
-      "link": "https://www.scmp.com/news/asia/south-asia/article/3380008/pakistan-says-18-soldiers-killed-clashes-militants-flashpoint-province",
-      "source": "SCMP Asia",
-      "category": "east-asia",
-      "summary": "Eighteen Pakistani soldiers and 23 militants were killed in fighting in the country’s southwestern Balochistan province near the border with Afghanistan, the military said in a statement Thursday. Following operations in Noshki and…",
-      "published": "2027-01-01T02:01:57+00:00",
-      "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2027/01/01/6499607f-e622-4fdb-b00c-20aa1bf441e4_2e50d3b9.jpg?itok=FUwM6TZC&v=1798768915"
-    },
-    {
       "title": "Quoting Ben Collins",
       "link": "https://simonwillison.net/2027/Jan/1/ben-collins/",
       "source": "Simon Willison",
@@ -2426,456 +2857,6 @@
       "summary": "The best New Years Resolution I ever had was the year when I vowed if an article, song, joke, painting, TV show, movie, or anything moved me in some new or real way, I'd make a real effort to reach out to that person and let them know it…",
       "published": "2027-01-01T01:39:12+00:00",
       "image": null
-    },
-    {
-      "title": "Lifelong smoking ban for under-18s starts in UK",
-      "link": "https://www.bbc.co.uk/news/articles/cvy0ee88rwpxo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC UK",
-      "category": "uk",
-      "summary": "Anyone who turns 18 from Friday onwards will never be sold cigarettes or tobacco legally as the government aims to create a generation of non-smokers.",
-      "published": "2027-01-01T00:03:29+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e723/live/6b5bc150-03c6-11f2-857b-116d6e26972c.jpg"
-    },
-    {
-      "title": "2019 — NASA",
-      "link": "https://en.wikipedia.org/wiki/NASA",
-      "source": "Wikipedia",
-      "category": "on-this-day",
-      "summary": "The NASA space probe New Horizons flew by the trans-Neptunian object Arrokoth, making it the farthest object visited by a spacecraft.",
-      "published": "2027-01-01T00:00:00+00:00",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/NASA_seal.svg/330px-NASA_seal.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
-    },
-    {
-      "title": "2017 — Istanbul nightclub shooting",
-      "link": "https://en.wikipedia.org/wiki/Istanbul_nightclub_shooting",
-      "source": "Wikipedia",
-      "category": "on-this-day",
-      "summary": "An attack on a nightclub in Istanbul, Turkey, during New Year's celebrations, killed 39 people and injured 79 others.",
-      "published": "2027-01-01T00:00:00+00:00",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Reina_restaurant_Istanbul.JPG/330px-Reina_restaurant_Istanbul.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
-    },
-    {
-      "title": "2011 — 2011 Alexandria bombing",
-      "link": "https://en.wikipedia.org/wiki/2011_Alexandria_bombing",
-      "source": "Wikipedia",
-      "category": "on-this-day",
-      "summary": "A suicide bombing took place outside a Coptic Orthodox Church in Alexandria, Egypt, following a New Year service, killing 23 people.",
-      "published": "2027-01-01T00:00:00+00:00",
-      "image": null
-    },
-    {
-      "title": "2010 — 2010 Lakki Marwat suicide bombing",
-      "link": "https://en.wikipedia.org/wiki/2010_Lakki_Marwat_suicide_bombing",
-      "source": "Wikipedia",
-      "category": "on-this-day",
-      "summary": "A suicide bomber killed 105 spectators at a volleyball game in the Lakki Marwat District of Pakistan.",
-      "published": "2027-01-01T00:00:00+00:00",
-      "image": null
-    },
-    {
-      "title": "2005 — Jeanna Giese",
-      "link": "https://en.wikipedia.org/wiki/Jeanna_Giese",
-      "source": "Wikipedia",
-      "category": "on-this-day",
-      "summary": "Jeanna Giese, the first known rabies survivor who did not receive the vaccine, was discharged from Children's Wisconsin.",
-      "published": "2027-01-01T00:00:00+00:00",
-      "image": null
-    },
-    {
-      "title": "1998 — Juan Maldacena",
-      "link": "https://en.wikipedia.org/wiki/Juan_Maldacena",
-      "source": "Wikipedia",
-      "category": "on-this-day",
-      "summary": "Argentinian physicist Juan Maldacena published a landmark paper initiating the study of AdS/CFT correspondence, which links string theory and quantum gravity.",
-      "published": "2027-01-01T00:00:00+00:00",
-      "image": "https://upload.wikimedia.org/wikipedia/commons/b/bc/JuanMaldacena.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
-    },
-    {
-      "title": "1995 — World Trade Organization",
-      "link": "https://en.wikipedia.org/wiki/World_Trade_Organization",
-      "source": "Wikipedia",
-      "category": "on-this-day",
-      "summary": "The World Trade Organization, the international organization designed to supervise and liberalize international trade, came into being, replacing the General Agreement on Tariffs and Trade.",
-      "published": "2027-01-01T00:00:00+00:00",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/WTO_members_and_observers.svg/330px-WTO_members_and_observers.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
-    },
-    {
-      "title": "1994 — Far-left politics",
-      "link": "https://en.wikipedia.org/wiki/Far-left_politics",
-      "source": "Wikipedia",
-      "category": "on-this-day",
-      "summary": "The revolutionary leftist Zapatista Army of National Liberation initiated twelve days of armed conflict in the Mexican state of Chiapas.",
-      "published": "2027-01-01T00:00:00+00:00",
-      "image": null
-    },
-    {
-      "title": "1978 — Air India Flight 855",
-      "link": "https://en.wikipedia.org/wiki/Air_India_Flight_855",
-      "source": "Wikipedia",
-      "category": "on-this-day",
-      "summary": "Air India Flight 855 (aircraft pictured) crashed into the Arabian Sea seconds after take-off, killing all 213 people.",
-      "published": "2027-01-01T00:00:00+00:00",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/VT-EBD_Heathrow_27-2-1977.jpg/330px-VT-EBD_Heathrow_27-2-1977.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
-    },
-    {
-      "title": "1965 — People's Democratic Party of Afghanistan",
-      "link": "https://en.wikipedia.org/wiki/People's_Democratic_Party_of_Afghanistan",
-      "source": "Wikipedia",
-      "category": "on-this-day",
-      "summary": "The People's Democratic Party of Afghanistan, which later helped the country become a republic, was founded.",
-      "published": "2027-01-01T00:00:00+00:00",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Emblem_of_the_People%27s_Democratic_Party_of_Afghanistan.svg/330px-Emblem_of_the_People%27s_Democratic_Party_of_Afghanistan.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
-    },
-    {
-      "title": "1960 — East House mass shooting",
-      "link": "https://en.wikipedia.org/wiki/East_House_mass_shooting",
-      "source": "Wikipedia",
-      "category": "on-this-day",
-      "summary": "Three men were killed and two wounded in a mass shooting at a public house in Sheffield, England.",
-      "published": "2027-01-01T00:00:00+00:00",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Spital_Hill_-_%22The_East_House%22_public_house_-_geograph.org.uk_-_2147295_%28cropped%29.jpg/330px-Spital_Hill_-_%22The_East_House%22_public_house_-_geograph.org.uk_-_2147295_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
-    },
-    {
-      "title": "1957 — Lèse-majesté in Thailand",
-      "link": "https://en.wikipedia.org/wiki/L%C3%A8se-majest%C3%A9_in_Thailand",
-      "source": "Wikipedia",
-      "category": "on-this-day",
-      "summary": "The revised Thai criminal code came into force, strengthening the law on lèse-majesté in Thailand to include insult and treating it as a crime against national security.",
-      "published": "2027-01-01T00:00:00+00:00",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/%E0%B8%84%E0%B8%B3%E0%B8%AA%E0%B8%B1%E0%B9%88%E0%B8%87%E0%B8%82%E0%B8%AD%E0%B8%87%E0%B8%99%E0%B8%B2%E0%B8%A2%E0%B8%81%E0%B8%A3%E0%B8%B1%E0%B8%90%E0%B8%A1%E0%B8%99%E0%B8%95%E0%B8%A3%E0%B8%B5_%28%E0%B9%92%E0%B9%95%E0%B9%90%E0%B9%94-%E0%B9%90%E0%B9%95-%E0%B9%93%E0%B9%90%29.pdf/page1-330px-%E0%B8%84%E0%B8%B3%E0%B8%AA%E0%B8%B1%E0%B9%88%E0%B8%87%E0%B8%82%E0%B8%AD%E0%B8%87%E0%B8%99%E0%B8%B2%E0%B8%A2%E0%B8%81%E0%B8%A3%E0%B8%B1%E0%B8%90%E0%B8%A1%E0%B8%99%E0%B8%95%E0%B8%A3%E0%B8%B5_%28%E0%B9%92%E0%B9%95%E0%B9%90%E0%B9%94-%E0%B9%90%E0%B9%95-%E0%B9%93%E0%B9%90%29.pdf.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
-    },
-    {
-      "title": "1948 — British Rail",
-      "link": "https://en.wikipedia.org/wiki/British_Rail",
-      "source": "Wikipedia",
-      "category": "on-this-day",
-      "summary": "British Railways came into existence when the \"Big Four\" railway companies were nationalised.",
-      "published": "2027-01-01T00:00:00+00:00",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/70013_Oliver_Cromwell_Carlisle_Kingmoor.jpg/330px-70013_Oliver_Cromwell_Carlisle_Kingmoor.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
-    },
-    {
-      "title": "1945 — World War II",
-      "link": "https://en.wikipedia.org/wiki/World_War_II",
-      "source": "Wikipedia",
-      "category": "on-this-day",
-      "summary": "World War II: In retaliation for the massacre of captured Americans by Waffen SS soldiers, U.S. Army personnel killed an estimated 80 Wehrmacht prisoners near Chenogne, Belgium.",
-      "published": "2027-01-01T00:00:00+00:00",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Bundesarchiv_Bild_101I-646-5188-17%2C_Flugzeuge_Junkers_Ju_87.jpg/330px-Bundesarchiv_Bild_101I-646-5188-17%2C_Flugzeuge_Junkers_Ju_87.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
-    },
-    {
-      "title": "1928 — Joseph Stalin",
-      "link": "https://en.wikipedia.org/wiki/Joseph_Stalin",
-      "source": "Wikipedia",
-      "category": "on-this-day",
-      "summary": "Joseph Stalin's personal secretary, Boris Bazhanov, crossed the Iranian border and defected from the Soviet Union.",
-      "published": "2027-01-01T00:00:00+00:00",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/StalinCropped1943.jpg/330px-StalinCropped1943.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
-    },
-    {
-      "title": "1926 — 2RN",
-      "link": "https://en.wikipedia.org/wiki/2RN",
-      "source": "Wikipedia",
-      "category": "on-this-day",
-      "summary": "Ireland's first broadcaster, 2RN, began broadcasting.",
-      "published": "2027-01-01T00:00:00+00:00",
-      "image": null
-    },
-    {
-      "title": "1915 — Sayfo",
-      "link": "https://en.wikipedia.org/wiki/Sayfo",
-      "source": "Wikipedia",
-      "category": "on-this-day",
-      "summary": "Russia withdraws from its occupation of northwestern Iran, enabling a subsequent Ottoman invasion and massacres of Assyrians and Armenians.",
-      "published": "2027-01-01T00:00:00+00:00",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Jilu_Assyrians_coming_over_the_Asadabad_Pass.jpg/330px-Jilu_Assyrians_coming_over_the_Asadabad_Pass.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
-    },
-    {
-      "title": "1914 — St. Petersburg–Tampa Airboat Line",
-      "link": "https://en.wikipedia.org/wiki/St._Petersburg%E2%80%93Tampa_Airboat_Line",
-      "source": "Wikipedia",
-      "category": "on-this-day",
-      "summary": "The St. Petersburg–Tampa Airboat Line in the U.S. state of Florida became the first scheduled airline using a winged aircraft.",
-      "published": "2027-01-01T00:00:00+00:00",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Airboat4.JPG/330px-Airboat4.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
-    },
-    {
-      "title": "1892 — Ellis Island",
-      "link": "https://en.wikipedia.org/wiki/Ellis_Island",
-      "source": "Wikipedia",
-      "category": "on-this-day",
-      "summary": "The immigration station on Ellis Island in New York Harbor opened, and would process almost 12 million immigrants to the United States over the course of its existence.",
-      "published": "2027-01-01T00:00:00+00:00",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Aerial_view_of_Ellis_Island%2C_Jersey_City%2C_New_Jersey_LCCN2011635626_-_cropped_balance.jpg/330px-Aerial_view_of_Ellis_Island%2C_Jersey_City%2C_New_Jersey_LCCN2011635626_-_cropped_balance.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
-    },
-    {
-      "title": "1818 — Frankenstein",
-      "link": "https://en.wikipedia.org/wiki/Frankenstein",
-      "source": "Wikipedia",
-      "category": "on-this-day",
-      "summary": "Frankenstein; or, The Modern Prometheus, a novel by the British author Mary Shelley (pictured), was first published anonymously in London.",
-      "published": "2027-01-01T00:00:00+00:00",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Christie%27s_auction_scan_of_Frankenstein_1818.jpg/330px-Christie%27s_auction_scan_of_Frankenstein_1818.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
-    },
-    {
-      "title": "1810 — Lachlan Macquarie",
-      "link": "https://en.wikipedia.org/wiki/Lachlan_Macquarie",
-      "source": "Wikipedia",
-      "category": "on-this-day",
-      "summary": "Lachlan Macquarie (pictured) became Governor of New South Wales, eventually playing a major role in the social, economic and architectural development of the colony in Australia.",
-      "published": "2027-01-01T00:00:00+00:00",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Ln-Governor-Lachlan_macquarie.jpg/330px-Ln-Governor-Lachlan_macquarie.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
-    },
-    {
-      "title": "1808 — Abolitionism",
-      "link": "https://en.wikipedia.org/wiki/Abolitionism",
-      "source": "Wikipedia",
-      "category": "on-this-day",
-      "summary": "As a result of the lobbying efforts by the abolitionist movement (emblem pictured), the importation of slaves into the United States was officially banned, although slavery itself remained permitted.",
-      "published": "2027-01-01T00:00:00+00:00",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Slavezanzibar2.JPG/330px-Slavezanzibar2.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
-    },
-    {
-      "title": "1801 — Giuseppe Piazzi",
-      "link": "https://en.wikipedia.org/wiki/Giuseppe_Piazzi",
-      "source": "Wikipedia",
-      "category": "on-this-day",
-      "summary": "Italian astronomer Giuseppe Piazzi discovered the dwarf planet Ceres, naming it after the Roman goddess of agriculture and of motherly love.",
-      "published": "2027-01-01T00:00:00+00:00",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Costanzo_Angelini%2C_L%27astronomo_Piazzi_1825_ca.jpg/330px-Costanzo_Angelini%2C_L%27astronomo_Piazzi_1825_ca.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
-    },
-    {
-      "title": "1800 — Quasi-War",
-      "link": "https://en.wikipedia.org/wiki/Quasi-War",
-      "source": "Wikipedia",
-      "category": "on-this-day",
-      "summary": "Quasi-War: An American convoy of four merchant vessels escorted by a schooner was attacked by a squadron of armed barges manned by Haitians.",
-      "published": "2027-01-01T00:00:00+00:00",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/USSConstellationVsInsurgente.jpg/330px-USSConstellationVsInsurgente.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
-    },
-    {
-      "title": "1785 — The Times",
-      "link": "https://en.wikipedia.org/wiki/The_Times",
-      "source": "Wikipedia",
-      "category": "on-this-day",
-      "summary": "The Times began publication in London as The Daily Universal Register.",
-      "published": "2027-01-01T00:00:00+00:00",
-      "image": "https://upload.wikimedia.org/wikipedia/en/e/e1/Thetimespapercover.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
-    },
-    {
-      "title": "1776 — American Revolutionary War",
-      "link": "https://en.wikipedia.org/wiki/American_Revolutionary_War",
-      "source": "Wikipedia",
-      "category": "on-this-day",
-      "summary": "American Revolutionary War: The town of Norfolk, Virginia, was burned and destroyed by the combined actions of British and Whig forces.",
-      "published": "2027-01-01T00:00:00+00:00",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Surrender_of_Lord_Cornwallis.jpg/330px-Surrender_of_Lord_Cornwallis.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
-    },
-    {
-      "title": "1773 — Hymn",
-      "link": "https://en.wikipedia.org/wiki/Hymn",
-      "source": "Wikipedia",
-      "category": "on-this-day",
-      "summary": "The hymn \"Amazing Grace\" was probably first used in a prayer meeting in Olney, England, without the music familiar to modern listeners.",
-      "published": "2027-01-01T00:00:00+00:00",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Arvid_Liljelund_-_Man_Singing_Hymn_-_A_I_187_-_Finnish_National_Gallery.jpg/330px-Arvid_Liljelund_-_Man_Singing_Hymn_-_A_I_187_-_Finnish_National_Gallery.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
-    },
-    {
-      "title": "1739 — Bouvet Island",
-      "link": "https://en.wikipedia.org/wiki/Bouvet_Island",
-      "source": "Wikipedia",
-      "category": "on-this-day",
-      "summary": "Bouvet Island in the South Atlantic Ocean, the most remote island in the world, was discovered by French explorer Jean-Baptiste Charles Bouvet de Lozier.",
-      "published": "2027-01-01T00:00:00+00:00",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Bouvet_Island_on_the_globe_%28Antarctica_centered%29.svg/330px-Bouvet_Island_on_the_globe_%28Antarctica_centered%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
-    },
-    {
-      "title": "1726 — Johann Sebastian Bach",
-      "link": "https://en.wikipedia.org/wiki/Johann_Sebastian_Bach",
-      "source": "Wikipedia",
-      "category": "on-this-day",
-      "summary": "J. S. Bach led the first performance of Herr Gott, dich loben wir, BWV 16, his church cantata for New Year's Day to a libretto by Georg Christian Lehms (pictured).",
-      "published": "2027-01-01T00:00:00+00:00",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Johann_Sebastian_Bach.jpg/330px-Johann_Sebastian_Bach.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
-    },
-    {
-      "title": "1068 — Eudokia Makrembolitissa",
-      "link": "https://en.wikipedia.org/wiki/Eudokia_Makrembolitissa",
-      "source": "Wikipedia",
-      "category": "on-this-day",
-      "summary": "Having been pardoned by Eudokia Makrembolitissa, the regent of the Byzantine Empire, for attempting to usurp the throne, Romanos IV Diogenes married her to become Byzantine emperor.",
-      "published": "2027-01-01T00:00:00+00:00",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Eudokia_Makrembolitissa_portrait_%282%29.jpg/330px-Eudokia_Makrembolitissa_portrait_%282%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
-    },
-    {
-      "title": "Did you know? — Guaranty Building (Buffalo, New York)",
-      "link": "https://en.wikipedia.org/wiki/Guaranty_Building_(Buffalo,_New_York)",
-      "source": "Wikipedia DYK",
-      "category": "dyk",
-      "summary": "That the Guaranty Building, once praised for its \"wealth of ornamentation\", later had its lobby compared to the set of a horror movie?",
-      "published": "2027-01-01T00:00:00+00:00",
-      "image": null
-    },
-    {
-      "title": "Did you know? — Greek Constitution of 1952",
-      "link": "https://en.wikipedia.org/wiki/Greek_Constitution_of_1952",
-      "source": "Wikipedia DYK",
-      "category": "dyk",
-      "summary": "That the Greek Constitution of 1952 included provisions giving women the right to vote and hold office?",
-      "published": "2027-01-01T00:00:00+00:00",
-      "image": null
-    },
-    {
-      "title": "Did you know? — Brett Ratcliffe",
-      "link": "https://en.wikipedia.org/wiki/Brett_Ratcliffe",
-      "source": "Wikipedia DYK",
-      "category": "dyk",
-      "summary": "That Brett Ratcliffe named three beetle species after the dragons of Daenerys Targaryen?",
-      "published": "2027-01-01T00:00:00+00:00",
-      "image": null
-    },
-    {
-      "title": "Did you know? — The Private Diary of Pope Francis",
-      "link": "https://en.wikipedia.org/wiki/The_Private_Diary_of_Pope_Francis",
-      "source": "Wikipedia DYK",
-      "category": "dyk",
-      "summary": "That according to The Private Diary of Pope Francis, the pope saw the Devil after defending a bishop accused of covering up sexual abuse?",
-      "published": "2027-01-01T00:00:00+00:00",
-      "image": null
-    },
-    {
-      "title": "Did you know? — Elizaveta Levkovich",
-      "link": "https://en.wikipedia.org/wiki/Elizaveta_Levkovich",
-      "source": "Wikipedia DYK",
-      "category": "dyk",
-      "summary": "That Elizaveta Levkovich's research into tick-borne encephalitis virus lost researchers not just to the disease, but also to the Gulag?",
-      "published": "2027-01-01T00:00:00+00:00",
-      "image": null
-    },
-    {
-      "title": "Did you know? — Ilo Ilo",
-      "link": "https://en.wikipedia.org/wiki/Ilo_Ilo",
-      "source": "Wikipedia DYK",
-      "category": "dyk",
-      "summary": "That the first Singaporean film to win an award at the Cannes Film Festival led to its director's reunion with his nanny after 16 years?",
-      "published": "2027-01-01T00:00:00+00:00",
-      "image": null
-    },
-    {
-      "title": "Did you know? — Wernher von Braun",
-      "link": "https://en.wikipedia.org/wiki/Wernher_von_Braun",
-      "source": "Wikipedia DYK",
-      "category": "dyk",
-      "summary": "That Wernher von Braun introduced his secretary Bonnie Holmes to visitors as \"my real boss\"?",
-      "published": "2027-01-01T00:00:00+00:00",
-      "image": null
-    },
-    {
-      "title": "Did you know? — Bumi Tarung",
-      "link": "https://en.wikipedia.org/wiki/Bumi_Tarung",
-      "source": "Wikipedia DYK",
-      "category": "dyk",
-      "summary": "That an Indonesian artist collective held its second exhibition 46 years after its first?",
-      "published": "2027-01-01T00:00:00+00:00",
-      "image": null
-    },
-    {
-      "title": "Did you know? — Betty Ford",
-      "link": "https://en.wikipedia.org/wiki/Betty_Ford",
-      "source": "Wikipedia DYK",
-      "category": "dyk",
-      "summary": "That Betty Ford said she would have told journalists how often she and President Gerald Ford had sex had they asked?",
-      "published": "2027-01-01T00:00:00+00:00",
-      "image": null
-    },
-    {
-      "title": "York Park",
-      "link": "https://en.wikipedia.org/wiki/York_Park",
-      "source": "Wikipedia Featured",
-      "category": "tfa",
-      "summary": "York Park is an oval-shaped stadium located in the Inveresk and York Park Precinct in Launceston, Tasmania, Australia. The stadium is primarily used as an Australian rules football ground and hosts regular matches in the Australian…",
-      "published": "2027-01-01T00:00:00+00:00",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/York_Park_2018.jpg/960px-York_Park_2018.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
-    },
-    {
-      "title": "Porto Covo January 2014-10a",
-      "link": "https://commons.wikimedia.org/wiki/File:Porto_Covo_January_2014-10a.jpg",
-      "source": "Wikimedia Commons",
-      "category": "potd",
-      "summary": "Surf and foam in a stormy sea at Porto Covo, Portugal",
-      "published": "2027-01-01T00:00:00+00:00",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Porto_Covo_January_2014-10a.jpg/960px-Porto_Covo_January_2014-10a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-    },
-    {
-      "title": "Avengers: Doomsday",
-      "link": "https://en.wikipedia.org/wiki/Avengers%3A_Doomsday",
-      "source": "Wikipedia Most Read",
-      "category": "mostread",
-      "summary": "274,387 views today — 2026 Marvel Studios film",
-      "published": "2027-01-01T00:00:00+00:00",
-      "image": "https://upload.wikimedia.org/wikipedia/en/e/ee/Avengers_Doomsday_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
-    },
-    {
-      "title": "King (2026 film)",
-      "link": "https://en.wikipedia.org/wiki/King_(2026_film)",
-      "source": "Wikipedia Most Read",
-      "category": "mostread",
-      "summary": "220,669 views today — Indian film by Siddharth Anand",
-      "published": "2027-01-01T00:00:00+00:00",
-      "image": "https://upload.wikimedia.org/wikipedia/en/f/fd/King_%28Hindi_film%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
-    },
-    {
-      "title": "Werwulf",
-      "link": "https://en.wikipedia.org/wiki/Werwulf",
-      "source": "Wikipedia Most Read",
-      "category": "mostread",
-      "summary": "184,047 views today — 2026 film by Robert Eggers",
-      "published": "2027-01-01T00:00:00+00:00",
-      "image": "https://upload.wikimedia.org/wikipedia/en/7/73/Werwulf_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
-    },
-    {
-      "title": "Lists of deaths by year",
-      "link": "https://en.wikipedia.org/wiki/Lists_of_deaths_by_year",
-      "source": "Wikipedia Most Read",
-      "category": "mostread",
-      "summary": "154,974 views today — This is a list of lists of deaths of notable people, organized by year. New deaths articles are added to their respective month and then linked below.",
-      "published": "2027-01-01T00:00:00+00:00",
-      "image": null
-    },
-    {
-      "title": "Irandu Vaanam",
-      "link": "https://en.wikipedia.org/wiki/Irandu_Vaanam",
-      "source": "Wikipedia Most Read",
-      "category": "mostread",
-      "summary": "147,504 views today — 2026 Indian film",
-      "published": "2027-01-01T00:00:00+00:00",
-      "image": "https://upload.wikimedia.org/wikipedia/en/d/d1/Irandu_Vaanam.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
-    },
-    {
-      "title": "Harry Potter (TV series)",
-      "link": "https://en.wikipedia.org/wiki/Harry_Potter_(TV_series)",
-      "source": "Wikipedia Most Read",
-      "category": "mostread",
-      "summary": "125,013 views today — HBO fantasy television series",
-      "published": "2027-01-01T00:00:00+00:00",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Harry_Potter_TV_series_logo.png/330px-Harry_Potter_TV_series_logo.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
-    },
-    {
-      "title": "Dune: Part Three",
-      "link": "https://en.wikipedia.org/wiki/Dune%3A_Part_Three",
-      "source": "Wikipedia Most Read",
-      "category": "mostread",
-      "summary": "115,905 views today — 2026 film by Denis Villeneuve",
-      "published": "2027-01-01T00:00:00+00:00",
-      "image": "https://upload.wikimedia.org/wikipedia/en/7/7b/Dune_Part_Three_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
-    },
-    {
-      "title": "Mary Bell",
-      "link": "https://en.wikipedia.org/wiki/Mary_Bell",
-      "source": "Wikipedia Most Read",
-      "category": "mostread",
-      "summary": "98,033 views today — English murderer (1957–2026)",
-      "published": "2027-01-01T00:00:00+00:00",
-      "image": "https://upload.wikimedia.org/wikipedia/en/d/df/Mary_Flora_Bell_ScotswoodA.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
     },
     {
       "title": "unkernel",
@@ -2959,13 +2940,13 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/14d4/live/be93ab60-05a8-11f2-8af9-4b6c6cc2187e.jpg"
     },
     {
-      "title": "Man who retired at 35, Singapore’s hidden youth and more: 10 CNA stories from 2026",
-      "link": "https://www.channelnewsasia.com/cna-insider/insider/10-stories-2026-retired-35-singapore-hidden-youth-trauma-6741426",
+      "title": "Swimming 3km in crocodile-inhabited waters: The Indonesian women risking their lives to make a living",
+      "link": "https://www.channelnewsasia.com/asia/indonesia-women-water-gatherers-passauq-wai-sulawesi-6738436",
       "source": "CNA Asia",
       "category": "east-asia",
-      "summary": "From the safety of children’s toys to the habits leaving young adults exhausted, CNA explored everyday concerns, extraordinary personal journeys and the challenges facing communities across Asia and beyond.",
+      "summary": "For generations, women in Indonesia’s West Sulawesi have made a living collecting and selling river water. But the physically demanding tradition could soon disappear.",
       "published": "2026-12-31T22:00:00+00:00",
-      "image": "https://dam.mediacorp.sg/image/upload/s--pH6aqL3P--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2021-08:cna,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/mediacorp/cna/image/2026/09/23/otrd_textless_finding_ep4.00_17_10_14.still005.jpg?itok=MGMhgtuV"
+      "image": "https://dam.mediacorp.sg/image/upload/s--27Zzo-xr--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2021-08:cna,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/mediacorp/cna/image/2026/12/23/indonesia_majene_water-gatherer_passauq-wai-27.jpg?itok=4AHpJh4h"
     },
     {
       "title": "A Pennsylvania butcher shop gets creative to deal with high costs",
@@ -3508,6 +3489,15 @@
       "image": null
     },
     {
+      "title": "Booming pharma stocks face a testing year of cheaper GLP-1s, cancer trials, and patent cliffs",
+      "link": "https://www.cnbc.com/2026/12/31/pharma-2027-obesity-drugs-cancer.html",
+      "source": "CNBC",
+      "category": "finance",
+      "summary": "Pharma stocks enter 2027 with lofty valuations and looming patent cliffs, as cheaper obesity drugs and promising new cancer treatments put growth to the test.",
+      "published": "2026-12-31T06:00:01+00:00",
+      "image": null
+    },
+    {
       "title": "When Jeff Koons Met Salvador Dalí",
       "link": "https://news.artnet.com/art-world/art-bites-jeff-koons-salvador-dali-2803405",
       "source": "Artnet News",
@@ -3560,24 +3550,6 @@
       "summary": "We ranked 15 agent harnesses on cost per solved task, permissions, model choice, license and prompt size. With the same model, one harness can cost 4 times more than another. Codex CLI comes 1st. The post 15 Best Agent Harnesses Compared…",
       "published": "2026-12-30T22:40:23+00:00",
       "image": "https://www.marktechpost.com/wp-content/uploads/2026/12/best-agent-harnesses-01-ranking-150x150.png"
-    },
-    {
-      "title": "Our Favorite Episodes of the Art Angle in 2026",
-      "link": "https://news.artnet.com/multimedia/favorite-episodes-the-art-angle-2026-2829576",
-      "source": "Artnet News",
-      "category": "art",
-      "summary": "From a history of how Raphael made the Renaissance, to Trevor Paglen's 'Society of the Psyop,' it was a big year on the Art Angle podcast. The post Our Favorite Episodes of the Art Angle in 2026 appeared first on Artnet News .",
-      "published": "2026-12-30T22:34:15+00:00",
-      "image": null
-    },
-    {
-      "title": "Re-Air: Roberta Smith Still Has Notes",
-      "link": "https://news.artnet.com/art-world/re-air-roberta-smith-still-has-notes-2850927",
-      "source": "Artnet News",
-      "category": "art",
-      "summary": "Roberta Smith is the exemplar of popular art criticism. For almost four decades, Smith was a familiar voice on the arts pages of the New York Times, serving for many of those years as co-lead art critic. Both feared and revered, she is…",
-      "published": "2026-12-30T20:03:10+00:00",
-      "image": null
     },
     {
       "title": "Guitars of 2026: Pat Metheny, Sebastian Noelle, Brandon Seabrook Paint Landscapes with New Lineups",
@@ -3658,6 +3630,15 @@
       "category": "philosophy",
       "summary": "The fundraising competition among philosophy departments to raise funds to fight malaria, launched at the start of this month, has come to an end. Malte […] The post Philosophers Against Malaria 2026: Competition Results appeared first on…",
       "published": "2026-12-30T16:07:29+00:00",
+      "image": null
+    },
+    {
+      "title": "Le mostre di Capodanno, da Miró all'Arte Povera",
+      "link": "https://www.ansa.it/canale_viaggi/notizie/arte/2026/12/30/le-mostre-di-capodanno-da-miro-allarte-povera_48564e38-e8df-4458-be11-fc604ec2e20d.html",
+      "source": "ANSA Italy",
+      "category": "italy",
+      "summary": "Ai Capitolini opere tra Rinascimento e Novecento, a Venezia Alice Springs e Helmut Newton",
+      "published": "2026-12-30T16:04:51+00:00",
       "image": null
     },
     {
@@ -3760,30 +3741,12 @@
       "image": null
     },
     {
-      "title": "New Dune film to be released in China despite cancellation of premiere",
-      "link": "https://www.bbc.co.uk/news/articles/cvzeede52dldo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Asia",
-      "category": "east-asia",
-      "summary": "The premiere was reportedly cancelled after the costume designer said an outfit was inspired by the exiled Tibetan leader, the Dalai Lama.",
-      "published": "2026-12-30T12:51:21+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/590f/live/9961bcb0-0454-11f2-b858-7d969661e661.jpg"
-    },
-    {
       "title": "Quoting Helen Toner",
       "link": "https://simonwillison.net/2026/Dec/30/helen-toner/",
       "source": "Simon Willison",
       "category": "ai",
       "summary": "If Google's model weights were not stolen, they should make that crystal clear immediately. The current announcement makes it sound like the weights might indeed have been taken, which would be the first known case of this happening to a…",
       "published": "2026-12-30T12:44:22+00:00",
-      "image": null
-    },
-    {
-      "title": "The Time a Casino Mogul Put His Elbow Through a $139M Picasso",
-      "link": "https://news.artnet.com/art-world/art-bites-le-reve-picasso-steve-wynn-2803430",
-      "source": "Artnet News",
-      "category": "art",
-      "summary": "Steve Wynn accidentally damaged the priceless painting a day before he was supposed to sell it. The post The Time a Casino Mogul Put His Elbow Through a $139M Picasso appeared first on Artnet News .",
-      "published": "2026-12-30T12:00:43+00:00",
       "image": null
     },
     {
@@ -3904,15 +3867,6 @@
       "image": null
     },
     {
-      "title": "Quoting Amos Wenger",
-      "link": "https://simonwillison.net/2026/Dec/30/amos-wenger/",
-      "source": "Simon Willison",
-      "category": "ai",
-      "summary": "I did enjoy writing code by hand, just like I enjoyed arguing over the merits of zero-based indexing over one-based indexing, in my twenties. Your mileage may vary: you’re entitled to your own deeply held convictions no matter your age…",
-      "published": "2026-12-30T01:19:23+00:00",
-      "image": null
-    },
-    {
       "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
       "link": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
       "source": "TechCrunch AI",
@@ -3956,15 +3910,6 @@
       "summary": "Chemistry professor Radomir Saicic won a decisive victory in Serbia's presidential election. Now, the student-led protest movement faces its first real test: governing.",
       "published": "2026-12-29T20:04:00+00:00",
       "image": null
-    },
-    {
-      "title": "Teen Mentors Open the Door to STEM Research",
-      "link": "https://spectrum.ieee.org/teen-mentors-stem-research",
-      "source": "IEEE Spectrum",
-      "category": "cs",
-      "summary": "Seventh-grader Tejaswini Adivi stood in front of a crowded Stata Center room in October and presented a research paper she’d co-authored on axonal degeneration at the IEEE MIT Undergraduate Research Technology Conference . Her mentor and…",
-      "published": "2026-12-29T19:00:03+00:00",
-      "image": "https://spectrum.ieee.org/media-library/a-classroom-of-middle-school-students-working-on-origami-at-their-desks.jpg?id=69028399&width=980"
     },
     {
       "title": "Echo & The Bunnymen Live at Glasgow Barrowland (December 2026) Review",
@@ -4120,15 +4065,6 @@
       "image": null
     },
     {
-      "title": "gintas k :: Power Glitch (moon musiq)",
-      "link": "https://igloomag.com/reviews/gintas-k-power-glitch-moon-musiq",
-      "source": "Igloo Magazine",
-      "category": "music",
-      "summary": "Strip it down and Power Glitch is a collection of glitch tracks. Some of it is repetitive. There are a lot of pauses, hard stops and small tweaks, and the stops do as much rhythmic work as the noise around them. With no beat to hold onto…",
-      "published": "2026-12-28T23:15:13+00:00",
-      "image": null
-    },
-    {
       "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
       "link": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
       "source": "The Verge AI",
@@ -4187,9 +4123,9 @@
       "link": "https://edinburghguide.com/news/22200-four-day-hogmanay-festival-2026-2027-gets-ready-to-fire-up-the-torchlights",
       "source": "Edinburgh Guide",
       "category": "events-edinburgh",
-      "summary": "Teviot House Image Image Jo Clarke Wed, 11 Jul '07 9.28am Street 13 Bristo Pl Postcode EH8 9AJ Large Edinburgh University Union building, aka Teviot Row House, but locally just referred to as \"Teviot\", with rambling stairs and…",
+      "summary": "Four-Day Hogmanay Festival 2026-2027 Gets Ready to Fire Up the Torchlights Image edg Mon, 28 Dec '26 9.00am The vikings from Shetland’s South Mainland Up Helly Aa' Jarl Squad will be polishing up their helmets and unfurling their chain…",
       "published": "2026-12-28T09:00:19+00:00",
-      "image": "https://edinburghguide.com/sites/default/files/styles/max_870/public/2022/gilded_ed.JPG?itok=sPmCNnCV"
+      "image": "https://edinburghguide.com/sites/default/files/styles/max_870/public/2026/20231231_EdHogmanay_02-Fireworks-10pm11pm_HR003-ed.jpg?itok=KWTzwpWy"
     },
     {
       "title": "Juan Atkins on the Birth of Techno & the Cycle of Motor City Music",
@@ -4691,9 +4627,9 @@
       "link": "https://edinburghguide.com/reviews/circus/la-clique-noel-palais-du-variete-edinburgh-review-22199",
       "source": "Edinburgh Guide",
       "category": "events-edinburgh",
-      "summary": "Teviot House Image Image Jo Clarke Wed, 11 Jul '07 9.28am Street 13 Bristo Pl Postcode EH8 9AJ Large Edinburgh University Union building, aka Teviot Row House, but locally just referred to as \"Teviot\", with rambling stairs and…",
+      "summary": "Four-Day Hogmanay Festival 2026-2027 Gets Ready to Fire Up the Torchlights Image edg Mon, 28 Dec '26 9.00am The vikings from Shetland’s South Mainland Up Helly Aa' Jarl Squad will be polishing up their helmets and unfurling their chain…",
       "published": "2026-12-21T19:19:13+00:00",
-      "image": "https://edinburghguide.com/sites/default/files/styles/max_870/public/2022/gilded_ed.JPG?itok=sPmCNnCV"
+      "image": "https://edinburghguide.com/sites/default/files/styles/max_870/public/2026/20231231_EdHogmanay_02-Fireworks-10pm11pm_HR003-ed.jpg?itok=KWTzwpWy"
     },
     {
       "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
@@ -4781,9 +4717,9 @@
       "link": "https://edinburghguide.com/reviews/dance/cinders-scottish-ballet-2026-part-2-festival-theatre-edinburgh-review-22198",
       "source": "Edinburgh Guide",
       "category": "events-edinburgh",
-      "summary": "Teviot House Image Image Jo Clarke Wed, 11 Jul '07 9.28am Street 13 Bristo Pl Postcode EH8 9AJ Large Edinburgh University Union building, aka Teviot Row House, but locally just referred to as \"Teviot\", with rambling stairs and…",
+      "summary": "Four-Day Hogmanay Festival 2026-2027 Gets Ready to Fire Up the Torchlights Image edg Mon, 28 Dec '26 9.00am The vikings from Shetland’s South Mainland Up Helly Aa' Jarl Squad will be polishing up their helmets and unfurling their chain…",
       "published": "2026-12-19T16:04:58+00:00",
-      "image": "https://edinburghguide.com/sites/default/files/styles/max_870/public/2022/gilded_ed.JPG?itok=sPmCNnCV"
+      "image": "https://edinburghguide.com/sites/default/files/styles/max_870/public/2026/20231231_EdHogmanay_02-Fireworks-10pm11pm_HR003-ed.jpg?itok=KWTzwpWy"
     },
     {
       "title": "A 72-year-old invention could unlock more powerful quantum computers",
@@ -5051,9 +4987,9 @@
       "link": "https://edinburghguide.com/news/22197-close-up-and-mind-bending-experiments-on-17th-magicfest-menu",
       "source": "Edinburgh Guide",
       "category": "events-edinburgh",
-      "summary": "Teviot House Image Image Jo Clarke Wed, 11 Jul '07 9.28am Street 13 Bristo Pl Postcode EH8 9AJ Large Edinburgh University Union building, aka Teviot Row House, but locally just referred to as \"Teviot\", with rambling stairs and…",
+      "summary": "Four-Day Hogmanay Festival 2026-2027 Gets Ready to Fire Up the Torchlights Image edg Mon, 28 Dec '26 9.00am The vikings from Shetland’s South Mainland Up Helly Aa' Jarl Squad will be polishing up their helmets and unfurling their chain…",
       "published": "2026-12-15T21:06:16+00:00",
-      "image": "https://edinburghguide.com/sites/default/files/styles/max_870/public/2022/gilded_ed.JPG?itok=sPmCNnCV"
+      "image": "https://edinburghguide.com/sites/default/files/styles/max_870/public/2026/20231231_EdHogmanay_02-Fireworks-10pm11pm_HR003-ed.jpg?itok=KWTzwpWy"
     },
     {
       "title": "Yo La Tengo announce 2027 North American tour",
@@ -5069,9 +5005,9 @@
       "link": "https://edinburghguide.com/reviews/theatre/cinders-scottish-ballet-2026-festival-theatre-edinburgh-review-22196",
       "source": "Edinburgh Guide",
       "category": "events-edinburgh",
-      "summary": "Teviot House Image Image Jo Clarke Wed, 11 Jul '07 9.28am Street 13 Bristo Pl Postcode EH8 9AJ Large Edinburgh University Union building, aka Teviot Row House, but locally just referred to as \"Teviot\", with rambling stairs and…",
+      "summary": "Four-Day Hogmanay Festival 2026-2027 Gets Ready to Fire Up the Torchlights Image edg Mon, 28 Dec '26 9.00am The vikings from Shetland’s South Mainland Up Helly Aa' Jarl Squad will be polishing up their helmets and unfurling their chain…",
       "published": "2026-12-15T15:32:55+00:00",
-      "image": "https://edinburghguide.com/sites/default/files/styles/max_870/public/2022/gilded_ed.JPG?itok=sPmCNnCV"
+      "image": "https://edinburghguide.com/sites/default/files/styles/max_870/public/2026/20231231_EdHogmanay_02-Fireworks-10pm11pm_HR003-ed.jpg?itok=KWTzwpWy"
     },
     {
       "title": "One of the most critical Windows vulnerabilities ever keeps getting hammered",
@@ -5123,9 +5059,9 @@
       "link": "https://edinburghguide.com/reviews/music/rsno-pictures-at-an-exhibition-usher-hall-review-22195",
       "source": "Edinburgh Guide",
       "category": "events-edinburgh",
-      "summary": "Teviot House Image Image Jo Clarke Wed, 11 Jul '07 9.28am Street 13 Bristo Pl Postcode EH8 9AJ Large Edinburgh University Union building, aka Teviot Row House, but locally just referred to as \"Teviot\", with rambling stairs and…",
+      "summary": "Four-Day Hogmanay Festival 2026-2027 Gets Ready to Fire Up the Torchlights Image edg Mon, 28 Dec '26 9.00am The vikings from Shetland’s South Mainland Up Helly Aa' Jarl Squad will be polishing up their helmets and unfurling their chain…",
       "published": "2026-12-12T21:40:04+00:00",
-      "image": "https://edinburghguide.com/sites/default/files/styles/max_870/public/2022/gilded_ed.JPG?itok=sPmCNnCV"
+      "image": "https://edinburghguide.com/sites/default/files/styles/max_870/public/2026/20231231_EdHogmanay_02-Fireworks-10pm11pm_HR003-ed.jpg?itok=KWTzwpWy"
     },
     {
       "title": "Granite Noir Announces 2027 Programme",
